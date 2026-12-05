@@ -1,0 +1,520 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127234283672887296"
+      ],
+      "media_source_tweet_id": [
+        "2127234288089465065"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2127643392725401844",
+    "created_at": "2026-12-01T05:58:09.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:58:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127643392725401844"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 22,
+          "tag": "madoka_magica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1188566980795592704",
+          "start": 3,
+          "username": "kylerius_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HhNJTqWKlt",
+          "end": 60,
+          "expanded_url": "https://x.com/kylerius_/status/2127234288089465065/photo/1",
+          "media_key": "3_2127234283672887296",
+          "start": 37,
+          "url": "https://t.co/HhNJTqWKlt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127643392725401844",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "3_2127234283672887296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 822
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127234288089465065",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kylerius_: Homura #madoka_magica https://t.co/HhNJTqWKlt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3600,
+        "media_key": "3_2127234283672887296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYV0T3ha4AAAuS2.jpg",
+        "width": 2700
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127234283672887296"
+          ],
+          "media_source_tweet_id": [
+            "2127234288089465065"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127643392725401844",
+        "created_at": "2026-12-01T05:58:09.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:58:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127643392725401844"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 22,
+              "tag": "madoka_magica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1188566980795592704",
+              "start": 3,
+              "username": "kylerius_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhNJTqWKlt",
+              "end": 60,
+              "expanded_url": "https://x.com/kylerius_/status/2127234288089465065/photo/1",
+              "media_key": "3_2127234283672887296",
+              "start": 37,
+              "url": "https://t.co/HhNJTqWKlt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127643392725401844",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2127234283672887296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 822
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127234288089465065",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kylerius_: Homura #madoka_magica https://t.co/HhNJTqWKlt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127234283672887296"
+          ]
+        },
+        "author_id": "1188566980795592704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127234288089465065",
+        "created_at": "2026-11-30T02:52:31.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T03:52:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127234288089465065"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 7,
+              "tag": "madoka_magica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhNJTqWKlt",
+              "end": 45,
+              "expanded_url": "https://x.com/kylerius_/status/2127234288089465065/photo/1",
+              "media_key": "3_2127234283672887296",
+              "start": 22,
+              "url": "https://t.co/HhNJTqWKlt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127234288089465065",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2127234283672887296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 455,
+          "impression_count": 21269,
+          "like_count": 4325,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 822
+        },
+        "reply_settings": "everyone",
+        "text": "Homura #madoka_magica https://t.co/HhNJTqWKlt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127643392725401844",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 1225,
+          "like_count": 32871,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5373
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-27T21:23:52.000Z",
+        "description": "Everyday is a new day\n| world cup design team @osugame |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 46,
+                "username": "osugame"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/kylerius_",
+                "end": 23,
+                "expanded_url": "https://instagram.com/kylerius_",
+                "start": 0,
+                "url": "https://t.co/J5uyM7z1d7"
+              }
+            ]
+          }
+        },
+        "id": "1188566980795592704",
+        "is_identity_verified": false,
+        "location": "Canada",
+        "most_recent_tweet_id": "2127248552250548594",
+        "name": "kylerius",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1188566980795592704/1723404748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1822809493081833472/iPPfKmUs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 201,
+          "like_count": 4112,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 60
+        },
+        "url": "https://t.co/J5uyM7z1d7",
+        "username": "kylerius_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

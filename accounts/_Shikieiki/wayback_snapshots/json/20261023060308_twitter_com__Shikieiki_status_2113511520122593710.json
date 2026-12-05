@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113498970995744768"
+      ],
+      "media_source_tweet_id": [
+        "2113499051597672906"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2113511520122593710",
+    "created_at": "2026-10-23T06:03:08.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T07:03:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113511520122593710"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 18,
+          "tag": "杏さや"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1268754704403582978",
+          "start": 3,
+          "username": "kumo98138410"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MsI9cGMhPW",
+          "end": 46,
+          "expanded_url": "https://x.com/kumo98138410/status/2113499051597672906/video/1",
+          "media_key": "13_2113498970995744768",
+          "start": 23,
+          "url": "https://t.co/MsI9cGMhPW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113511520122593710",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2113498970995744768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113499051597672906",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kumo98138410: #杏さや https://t.co/MsI9cGMhPW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24288,
+        "height": 1080,
+        "media_key": "13_2113498970995744768",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113498970995744768/img/gixA8tJm_ZHRLrZg.jpg",
+        "public_metrics": {
+          "view_count": 462
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113498970995744768/vid/avc1/480x270/Xq-kZvgBCSR7pi1j.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113498970995744768/vid/avc1/640x360/Tfa7YH6CzwGVRvdQ.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113498970995744768/vid/avc1/1280x720/Uu7P_Fo7H5akyt5O.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113498970995744768/pl/q5I7O28JWq93uPNy.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113498970995744768"
+          ],
+          "media_source_tweet_id": [
+            "2113499051597672906"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2113511520122593710",
+        "created_at": "2026-10-23T06:03:08.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:03:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113511520122593710"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 18,
+              "tag": "杏さや"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1268754704403582978",
+              "start": 3,
+              "username": "kumo98138410"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MsI9cGMhPW",
+              "end": 46,
+              "expanded_url": "https://x.com/kumo98138410/status/2113499051597672906/video/1",
+              "media_key": "13_2113498970995744768",
+              "start": 23,
+              "url": "https://t.co/MsI9cGMhPW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113511520122593710",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2113498970995744768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113499051597672906",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kumo98138410: #杏さや https://t.co/MsI9cGMhPW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113498970995744768"
+          ]
+        },
+        "author_id": "1268754704403582978",
+        "conversation_id": "2113499051597672906",
+        "created_at": "2026-10-23T05:13:35.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113499051597672906"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "杏さや"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MsI9cGMhPW",
+              "end": 28,
+              "expanded_url": "https://x.com/kumo98138410/status/2113499051597672906/video/1",
+              "media_key": "13_2113498970995744768",
+              "start": 5,
+              "url": "https://t.co/MsI9cGMhPW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113499051597672906",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2113498970995744768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 1091,
+          "like_count": 203,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "#杏さや https://t.co/MsI9cGMhPW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "目标是成为最棒的魔法少女^^\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2113511520122593710",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1200,
+          "following_count": 971,
+          "like_count": 28861,
+          "listed_count": 0,
+          "media_count": 499,
+          "tweet_count": 4454
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-05T04:01:25.000Z",
+        "description": "pop云/大便精灵030💩\n能熟练的使用各种翻译器\n🍎🐟杏沙耶／沙耶杏🐟🍎无差，其实更喜欢沙耶杏一点但是怎样都好吃。\n其实什么都喜欢，百合杂食。\n❗❗no AI 🚫❗❗\n不怎么上线，偶尔上来看看",
+        "id": "1268754704403582978",
+        "is_identity_verified": false,
+        "location": "肛门",
+        "most_recent_tweet_id": "2113499051597672906",
+        "name": "大便精灵030",
+        "pinned_tweet_id": "2113284022600376650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1268754704403582978/1790181285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100641583515545601/axiXA8G0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 743,
+          "following_count": 278,
+          "like_count": 1364,
+          "listed_count": 7,
+          "media_count": 116,
+          "tweet_count": 664
+        },
+        "url": "",
+        "username": "kumo98138410",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120553979763716096"
+      ],
+      "media_source_tweet_id": [
+        "2120553987271426206"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2120782403195252974",
+    "created_at": "2026-11-12T07:35:01.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:35:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120782403195252974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1317155995324350465",
+          "start": 3,
+          "username": "stupidnguynowo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LyQOjLQTFT",
+          "end": 55,
+          "expanded_url": "https://x.com/stupidnguynowo/status/2120553987271426206/photo/1",
+          "media_key": "3_2120553979763716096",
+          "start": 32,
+          "url": "https://t.co/LyQOjLQTFT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120782403195252974",
+    "lang": "tl",
+    "media_metadata": [
+      {
+        "media_key": "3_2120553979763716096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120553987271426206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @stupidnguynowo: also madoka https://t.co/LyQOjLQTFT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2036,
+        "media_key": "3_2120553979763716096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW24nALbcAAlrAK.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120553979763716096"
+          ],
+          "media_source_tweet_id": [
+            "2120553987271426206"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2120782403195252974",
+        "created_at": "2026-11-12T07:35:01.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:35:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120782403195252974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1317155995324350465",
+              "start": 3,
+              "username": "stupidnguynowo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LyQOjLQTFT",
+              "end": 55,
+              "expanded_url": "https://x.com/stupidnguynowo/status/2120553987271426206/photo/1",
+              "media_key": "3_2120553979763716096",
+              "start": 32,
+              "url": "https://t.co/LyQOjLQTFT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120782403195252974",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2120553979763716096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120553987271426206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @stupidnguynowo: also madoka https://t.co/LyQOjLQTFT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120553979763716096"
+          ]
+        },
+        "author_id": "1317155995324350465",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2120553987271426206",
+        "created_at": "2026-11-11T16:27:23.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T17:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120553987271426206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LyQOjLQTFT",
+              "end": 35,
+              "expanded_url": "https://x.com/stupidnguynowo/status/2120553987271426206/photo/1",
+              "media_key": "3_2120553979763716096",
+              "start": 12,
+              "url": "https://t.co/LyQOjLQTFT"
+            },
+            {
+              "display_url": "x.com/stupidnguynowo…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/stupidnguynowo/status/2120393127135735817",
+              "start": 36,
+              "url": "https://t.co/I6GoNls6sL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120553987271426206",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2120553979763716096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 607,
+          "like_count": 109,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120393127135735817",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "also madoka https://t.co/LyQOjLQTFT https://t.co/I6GoNls6sL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2120782403195252974",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1298,
+          "following_count": 1024,
+          "like_count": 30452,
+          "listed_count": 1,
+          "media_count": 506,
+          "tweet_count": 4767
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-16T17:30:50.000Z",
+        "description": "i dont use x usually but thank to your supporting \nvie/eng/gg trans free to talk",
+        "id": "1317155995324350465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120736962214867208",
+        "name": "nnyung",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1612854295602548736/I3viC-cz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 578,
+          "like_count": 9000,
+          "listed_count": 6,
+          "media_count": 556,
+          "tweet_count": 1057
+        },
+        "url": "",
+        "username": "stupidnguynowo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,479 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113598159947788288"
+      ],
+      "media_source_tweet_id": [
+        "2113598170731356527"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2113753501763588365",
+    "created_at": "2026-10-23T22:04:41.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T23:04:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113753501763588365"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1525352490467663872",
+          "start": 3,
+          "username": "RuinedBeauty_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3eVIax8PYL",
+          "end": 49,
+          "expanded_url": "https://x.com/RuinedBeauty_/status/2113598170731356527/photo/1",
+          "media_key": "3_2113598159947788288",
+          "start": 26,
+          "url": "https://t.co/3eVIax8PYL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113753501763588365",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2113598159947788288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113598170731356527",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RuinedBeauty_: 鹿目 まどか https://t.co/3eVIax8PYL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113598159947788288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVUCVAGbcAAtOaN.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113598159947788288"
+          ],
+          "media_source_tweet_id": [
+            "2113598170731356527"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2113753501763588365",
+        "created_at": "2026-10-23T22:04:41.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T23:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113753501763588365"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1525352490467663872",
+              "start": 3,
+              "username": "RuinedBeauty_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3eVIax8PYL",
+              "end": 49,
+              "expanded_url": "https://x.com/RuinedBeauty_/status/2113598170731356527/photo/1",
+              "media_key": "3_2113598159947788288",
+              "start": 26,
+              "url": "https://t.co/3eVIax8PYL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113753501763588365",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113598159947788288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113598170731356527",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RuinedBeauty_: 鹿目 まどか https://t.co/3eVIax8PYL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113598159947788288"
+          ]
+        },
+        "author_id": "1525352490467663872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2113598170731356527",
+        "created_at": "2026-10-23T11:47:27.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:47:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113598170731356527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3eVIax8PYL",
+              "end": 30,
+              "expanded_url": "https://x.com/RuinedBeauty_/status/2113598170731356527/photo/1",
+              "media_key": "3_2113598159947788288",
+              "start": 7,
+              "url": "https://t.co/3eVIax8PYL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113598170731356527",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113598159947788288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 6530,
+          "like_count": 966,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "鹿目 まどか https://t.co/3eVIax8PYL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "目标是成为最棒的魔法少女^^\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2113753501763588365",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1199,
+          "following_count": 970,
+          "like_count": 28877,
+          "listed_count": 0,
+          "media_count": 499,
+          "tweet_count": 4463
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-14T05:49:23.000Z",
+        "description": "佐藤 腐敗 / Fuhai Sato Gore × Dark surreal × Memory distortion",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/ruinedbeauty_?…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/ruinedbeauty_?mdxt=MXN4eWZwZm5lc3dndw%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/pssryPUQT9"
+              }
+            ]
+          }
+        },
+        "id": "1525352490467663872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113611835509465391",
+        "name": "佐藤 腐敗 / Fuhai Sato@2027 5月 祝福された異物 高円寺個展",
+        "pinned_tweet_id": "2110522936096629113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1525352490467663872/1788951418",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993972386107117570/spXnw4pS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22298,
+          "following_count": 958,
+          "like_count": 23759,
+          "listed_count": 115,
+          "media_count": 378,
+          "tweet_count": 4582
+        },
+        "url": "https://t.co/pssryPUQT9",
+        "username": "RuinedBeauty_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

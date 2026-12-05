@@ -1,0 +1,528 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2121130321429340305",
+    "created_at": "2026-11-13T06:37:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T07:37:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121130321429340305"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 113,
+          "start": 102,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 124,
+          "start": 114,
+          "tag": "ワルプルギスの廻天"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1055896044121157632",
+          "start": 3,
+          "username": "rosemoon0044"
+        }
+      ],
+      "urls": [
+        {
+          "description": "one day, They will take this account from me.",
+          "display_url": "x.com/rx",
+          "end": 139,
+          "expanded_url": "https://x.com/rx",
+          "images": [
+            {
+              "height": 500,
+              "url": "https://pbs.twimg.com/news_img/2115829075164213248/IWz3557a?format=jpg&name=orig",
+              "width": 1499
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2115829075164213248/IWz3557a?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 125,
+          "status": 200,
+          "title": "Thomas (@rx) on X",
+          "unwound_url": "https://x.com/rx",
+          "url": "https://t.co/T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121130321429340305",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120974738499760484",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rosemoon0044: もう一度だけ廻天を観に行きたかった\nでも叶いそうにない　遺憾です🥲\nまどかちゃん……あの涙にはどんな意味があったの\nあのとき何て呟いたの\nずっと考えてるけどわからない\n#魔法少女まどかマギカ　#ワルプルギスの廻天 https://t.co/T…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 948,
+        "media_key": "3_2120973851773509632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW82exTaIAAokER.jpg",
+        "width": 868
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2121130321429340305",
+        "created_at": "2026-11-13T06:37:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:37:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121130321429340305"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 113,
+              "start": 102,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 124,
+              "start": 114,
+              "tag": "ワルプルギスの廻天"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1055896044121157632",
+              "start": 3,
+              "username": "rosemoon0044"
+            }
+          ],
+          "urls": [
+            {
+              "description": "one day, They will take this account from me.",
+              "display_url": "x.com/rx",
+              "end": 139,
+              "expanded_url": "https://x.com/rx",
+              "images": [
+                {
+                  "height": 500,
+                  "url": "https://pbs.twimg.com/news_img/2115829075164213248/IWz3557a?format=jpg&name=orig",
+                  "width": 1499
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2115829075164213248/IWz3557a?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 125,
+              "status": 200,
+              "title": "Thomas (@rx) on X",
+              "unwound_url": "https://x.com/rx",
+              "url": "https://t.co/T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121130321429340305",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120974738499760484",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rosemoon0044: もう一度だけ廻天を観に行きたかった\nでも叶いそうにない　遺憾です🥲\nまどかちゃん……あの涙にはどんな意味があったの\nあのとき何て呟いたの\nずっと考えてるけどわからない\n#魔法少女まどかマギカ　#ワルプルギスの廻天 https://t.co/T…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120973851773509632"
+          ]
+        },
+        "author_id": "1055896044121157632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2120974738499760484",
+        "created_at": "2026-11-12T20:19:18.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:19:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120974738499760484"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 95,
+              "start": 84,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 106,
+              "start": 96,
+              "tag": "ワルプルギスの廻天"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TBKPe2ILNi",
+              "end": 130,
+              "expanded_url": "https://x.com/rosemoon0044/status/2120974738499760484/photo/1",
+              "media_key": "3_2120973851773509632",
+              "start": 107,
+              "url": "https://t.co/TBKPe2ILNi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120974738499760484",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120973851773509632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1339,
+          "like_count": 79,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "もう一度だけ廻天を観に行きたかった\nでも叶いそうにない　遺憾です🥲\nまどかちゃん……あの涙にはどんな意味があったの\nあのとき何て呟いたの\nずっと考えてるけどわからない\n#魔法少女まどかマギカ　#ワルプルギスの廻天 https://t.co/TBKPe2ILNi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121130321429340305",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 1035,
+          "like_count": 30663,
+          "listed_count": 1,
+          "media_count": 508,
+          "tweet_count": 4805
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-26T18:56:49.000Z",
+        "description": "伊藤深雪◆漫画家\nPN復活しました\nMMORPGレッドストーン・幻想神域が生涯の友\nそして「マジカミ」の女の子が大好きです\nhttps://t.co/oVaHAOpWAr　☆雑記イラストブログ\nデジタルイラストを勉強しながらアナログのよさも見直しています\n現在◇甲状腺機能低下症の治療中",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "orientalrose4.blog.fc2.com",
+                "end": 85,
+                "expanded_url": "https://orientalrose4.blog.fc2.com/",
+                "start": 62,
+                "url": "https://t.co/oVaHAOpWAr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/5542520",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/5542520",
+                "start": 0,
+                "url": "https://t.co/vIsyENU3Jy"
+              }
+            ]
+          }
+        },
+        "id": "1055896044121157632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121084766242173181",
+        "name": "Rose Moon",
+        "pinned_tweet_id": "2121064345018958279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1055896044121157632/1763982104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097666446440673280/oQ0e1VLe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 503,
+          "like_count": 122355,
+          "listed_count": 4,
+          "media_count": 564,
+          "tweet_count": 4056
+        },
+        "url": "https://t.co/vIsyENU3Jy",
+        "username": "rosemoon0044",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

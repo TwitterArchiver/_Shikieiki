@@ -1,0 +1,553 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127393519295746048"
+      ],
+      "media_source_tweet_id": [
+        "2127393607715786766"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596656304128",
+          "name": "Beverage - CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Yakult",
+          "id": "1058007738112868352",
+          "name": "Yakult"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Drinks",
+          "id": "834828264786898945",
+          "name": "Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Generic Drinks",
+          "id": "834828445238431744",
+          "name": "Generic Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Yakult",
+          "id": "1058007738112868352",
+          "name": "Yakult"
+        }
+      }
+    ],
+    "conversation_id": "2127686294969123143",
+    "created_at": "2026-12-01T08:48:37.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T09:48:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127686294969123143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2085392995226902528",
+          "start": 3,
+          "username": "homuraplush"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ciJmy9yzVf",
+          "end": 43,
+          "expanded_url": "https://x.com/homuraplush/status/2127393607715786766/photo/1",
+          "media_key": "3_2127393519295746048",
+          "start": 20,
+          "url": "https://t.co/ciJmy9yzVf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127686294969123143",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2127393519295746048"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 106
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127393607715786766",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @homuraplush: 💔💔 https://t.co/ciJmy9yzVf"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3020,
+        "media_key": "3_2127393519295746048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYFImcXUAA-D3i.jpg",
+        "width": 2731
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127393519295746048"
+          ],
+          "media_source_tweet_id": [
+            "2127393607715786766"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596656304128",
+              "name": "Beverage - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Yakult",
+              "id": "1058007738112868352",
+              "name": "Yakult"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Yakult",
+              "id": "1058007738112868352",
+              "name": "Yakult"
+            }
+          }
+        ],
+        "conversation_id": "2127686294969123143",
+        "created_at": "2026-12-01T08:48:37.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127686294969123143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2085392995226902528",
+              "start": 3,
+              "username": "homuraplush"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ciJmy9yzVf",
+              "end": 43,
+              "expanded_url": "https://x.com/homuraplush/status/2127393607715786766/photo/1",
+              "media_key": "3_2127393519295746048",
+              "start": 20,
+              "url": "https://t.co/ciJmy9yzVf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127686294969123143",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2127393519295746048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 106
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127393607715786766",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @homuraplush: 💔💔 https://t.co/ciJmy9yzVf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127393519295746048"
+          ]
+        },
+        "author_id": "2085392995226902528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596656304128",
+              "name": "Beverage - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Yakult",
+              "id": "1058007738112868352",
+              "name": "Yakult"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Yakult",
+              "id": "1058007738112868352",
+              "name": "Yakult"
+            }
+          }
+        ],
+        "conversation_id": "2127393607715786766",
+        "created_at": "2026-11-30T13:25:35.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:25:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127393607715786766"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ciJmy9yzVf",
+              "end": 26,
+              "expanded_url": "https://x.com/homuraplush/status/2127393607715786766/photo/1",
+              "media_key": "3_2127393519295746048",
+              "start": 3,
+              "url": "https://t.co/ciJmy9yzVf"
+            },
+            {
+              "display_url": "x.com/homuraplush/st…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/homuraplush/status/2127331194496745627",
+              "start": 27,
+              "url": "https://t.co/MDw7EN1XsA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127393607715786766",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2127393519295746048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 3483,
+          "like_count": 559,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 106
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127331194496745627",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "💔💔 https://t.co/ciJmy9yzVf https://t.co/MDw7EN1XsA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127686294969123143",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 1250,
+          "like_count": 32998,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5423
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T15:51:05.000Z",
+        "description": "gosto de coisas bobas, perfil daily homura plush, o laço do passarinheiro, trabalhadora de postinho de saúde",
+        "id": "2085392995226902528",
+        "is_identity_verified": false,
+        "location": "⚢ | ☭ | 21 ",
+        "most_recent_tweet_id": "2127512288194101732",
+        "name": "gay homura plush",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085392995226902528/1792755234",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123392506264002560/lqaTTH1t_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 163,
+          "like_count": 3292,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 620
+        },
+        "url": "",
+        "username": "homuraplush",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

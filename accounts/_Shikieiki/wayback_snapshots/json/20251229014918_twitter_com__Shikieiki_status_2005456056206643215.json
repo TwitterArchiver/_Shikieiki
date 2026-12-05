@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2005283011638460416"
+      ],
+      "media_source_tweet_id": [
+        "2005283019448582255"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2005456056206643215",
+    "created_at": "2025-12-29T01:49:18.000Z",
+    "edit_controls": {
+      "editable_until": "2025-12-29T02:49:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2005456056206643215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "946262897075765248",
+          "start": 3,
+          "username": "iirode0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bFSE8a5pgm",
+          "end": 36,
+          "expanded_url": "https://x.com/iirode0/status/2005283019448582255/photo/1",
+          "media_key": "3_2005283011638460416",
+          "start": 13,
+          "url": "https://t.co/bFSE8a5pgm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2005456056206643215",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3496
+    },
+    "referenced_tweets": [
+      {
+        "id": "2005283019448582255",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iirode0: https://t.co/bFSE8a5pgm"
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with edit_history_tweet_ids: [2005456056206643215].",
+      "parameter": "edit_history_tweet_ids",
+      "resource_id": "2005456056206643215",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.twitter.com/2/problems/resource-not-found",
+      "value": "2005456056206643215"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1053,
+        "media_key": "3_2005283011638460416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G9QyRk7WAAAzJiR.jpg",
+        "width": 911
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2005283011638460416"
+          ]
+        },
+        "author_id": "946262897075765248",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2005283019448582255",
+        "created_at": "2025-12-28T14:21:42.000Z",
+        "edit_controls": {
+          "editable_until": "2025-12-28T15:21:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2005283019448582255"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bFSE8a5pgm",
+              "end": 23,
+              "expanded_url": "https://x.com/iirode0/status/2005283019448582255/photo/1",
+              "media_key": "3_2005283011638460416",
+              "start": 0,
+              "url": "https://t.co/bFSE8a5pgm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2005283019448582255",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2370,
+          "impression_count": 3736711,
+          "like_count": 47203,
+          "quote_count": 154,
+          "reply_count": 145,
+          "retweet_count": 3496
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/bFSE8a5pgm"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "四季大人我有罪啊啊啊啊",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shikieiki1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shikieiki1",
+                "start": 0,
+                "url": "https://t.co/Qn6EHYtmpP"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "location": "彼岸",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2003496567303766495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 436,
+          "like_count": 8957,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 414
+        },
+        "url": "https://t.co/Qn6EHYtmpP",
+        "username": "_Shikieiki",
+        "verified": false
+      },
+      {
+        "created_at": "2017-12-28T06:13:50.000Z",
+        "description": "أنقل أخبار وتغطيات ومنوعات من شتى بقاع العالم || في ابرز اللحظات ستجد ابرز تغريداتي || للاعلانات التواصل عبر الخاص📩",
+        "id": "946262897075765248",
+        "name": "TRAVIS | تراڤس",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1624504451934613504/cEvSspmK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744137,
+          "following_count": 1006,
+          "like_count": 1185,
+          "listed_count": 1002,
+          "media_count": 16405,
+          "tweet_count": 107360
+        },
+        "username": "iirode0",
+        "verified": true
+      }
+    ]
+  }
+}

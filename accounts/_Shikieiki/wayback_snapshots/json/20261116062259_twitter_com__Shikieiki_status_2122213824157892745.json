@@ -1,0 +1,479 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122074097307865088"
+      ],
+      "media_source_tweet_id": [
+        "2122074105856016534"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2122213824157892745",
+    "created_at": "2026-11-16T06:22:59.000Z",
+    "display_text_range": [
+      0,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:22:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122213824157892745"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 25,
+          "tag": "Homura"
+        },
+        {
+          "end": 46,
+          "start": 33,
+          "tag": "MadokaMagica"
+        },
+        {
+          "end": 54,
+          "start": 47,
+          "tag": "doodle"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1407545338706137090",
+          "start": 3,
+          "username": "kaothiq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bzOFClo5W5",
+          "end": 78,
+          "expanded_url": "https://x.com/kaothiq/status/2122074105856016534/photo/1",
+          "media_key": "3_2122074097307865088",
+          "start": 55,
+          "url": "https://t.co/bzOFClo5W5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122213824157892745",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2122074097307865088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 93
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122074105856016534",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kaothiq: :;(∩´﹏`∩);:\n#Homura #MadokaMagica #doodle https://t.co/bzOFClo5W5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122074097307865088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXMfJfUX0AA8leS.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122074097307865088"
+          ],
+          "media_source_tweet_id": [
+            "2122074105856016534"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2122213824157892745",
+        "created_at": "2026-11-16T06:22:59.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:22:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122213824157892745"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 25,
+              "tag": "Homura"
+            },
+            {
+              "end": 46,
+              "start": 33,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 54,
+              "start": 47,
+              "tag": "doodle"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1407545338706137090",
+              "start": 3,
+              "username": "kaothiq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bzOFClo5W5",
+              "end": 78,
+              "expanded_url": "https://x.com/kaothiq/status/2122074105856016534/photo/1",
+              "media_key": "3_2122074097307865088",
+              "start": 55,
+              "url": "https://t.co/bzOFClo5W5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122213824157892745",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2122074097307865088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 93
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122074105856016534",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kaothiq: :;(∩´﹏`∩);:\n#Homura #MadokaMagica #doodle https://t.co/bzOFClo5W5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122074097307865088"
+          ]
+        },
+        "author_id": "1407545338706137090",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2122074105856016534",
+        "created_at": "2026-11-15T21:07:47.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T22:07:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122074105856016534"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 12,
+              "tag": "Homura"
+            },
+            {
+              "end": 33,
+              "start": 20,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 41,
+              "start": 34,
+              "tag": "doodle"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bzOFClo5W5",
+              "end": 65,
+              "expanded_url": "https://x.com/kaothiq/status/2122074105856016534/photo/1",
+              "media_key": "3_2122074097307865088",
+              "start": 42,
+              "url": "https://t.co/bzOFClo5W5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122074105856016534",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2122074097307865088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 2211,
+          "like_count": 469,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 93
+        },
+        "reply_settings": "everyone",
+        "text": ":;(∩´﹏`∩);:\n#Homura #MadokaMagica #doodle https://t.co/bzOFClo5W5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2122213824157892745",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1307,
+          "following_count": 1062,
+          "like_count": 31106,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 4869
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-23T03:49:32.000Z",
+        "description": "esp/eng ☆",
+        "id": "1407545338706137090",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122074105856016534",
+        "name": "shioi ^_^",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1407545338706137090/1793496156",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115299131300200448/xsr_edlf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 142,
+          "like_count": 865,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 118
+        },
+        "url": "",
+        "username": "kaothiq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

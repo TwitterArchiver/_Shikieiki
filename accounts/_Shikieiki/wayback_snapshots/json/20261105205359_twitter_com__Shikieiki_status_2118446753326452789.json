@@ -1,0 +1,514 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118403503211282432"
+      ],
+      "media_source_tweet_id": [
+        "2118403512463999416"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2118446753326452789",
+    "created_at": "2026-11-05T20:53:59.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T21:53:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118446753326452789"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 24,
+          "tag": "madoka_magica"
+        },
+        {
+          "end": 52,
+          "start": 39,
+          "tag": "MadokaMagica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1354482768365801473",
+          "start": 3,
+          "username": "lea_orris"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jLCqDFFT5y",
+          "end": 76,
+          "expanded_url": "https://x.com/lea_orris/status/2118403512463999416/photo/1",
+          "media_key": "3_2118403503211282432",
+          "start": 53,
+          "url": "https://t.co/jLCqDFFT5y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118446753326452789",
+    "lang": "tl",
+    "media_metadata": [
+      {
+        "media_key": "3_2118403503211282432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118403512463999416",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lea_orris: Madoka.\n\n#madoka_magica #MadokaMagica https://t.co/jLCqDFFT5y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2992,
+        "media_key": "3_2118403503211282432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYUwyvaAAAw8a1.jpg",
+        "width": 2992
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118403503211282432"
+          ],
+          "media_source_tweet_id": [
+            "2118403512463999416"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2118446753326452789",
+        "created_at": "2026-11-05T20:53:59.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:53:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118446753326452789"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 24,
+              "tag": "madoka_magica"
+            },
+            {
+              "end": 52,
+              "start": 39,
+              "tag": "MadokaMagica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1354482768365801473",
+              "start": 3,
+              "username": "lea_orris"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jLCqDFFT5y",
+              "end": 76,
+              "expanded_url": "https://x.com/lea_orris/status/2118403512463999416/photo/1",
+              "media_key": "3_2118403503211282432",
+              "start": 53,
+              "url": "https://t.co/jLCqDFFT5y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118446753326452789",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2118403503211282432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118403512463999416",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lea_orris: Madoka.\n\n#madoka_magica #MadokaMagica https://t.co/jLCqDFFT5y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118403503211282432"
+          ]
+        },
+        "author_id": "1354482768365801473",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2118403512463999416",
+        "created_at": "2026-11-05T18:02:10.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T19:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118403512463999416"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 9,
+              "tag": "madoka_magica"
+            },
+            {
+              "end": 37,
+              "start": 24,
+              "tag": "MadokaMagica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jLCqDFFT5y",
+              "end": 61,
+              "expanded_url": "https://x.com/lea_orris/status/2118403512463999416/photo/1",
+              "media_key": "3_2118403503211282432",
+              "start": 38,
+              "url": "https://t.co/jLCqDFFT5y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118403512463999416",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2118403503211282432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 1129,
+          "like_count": 199,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "Madoka.\n\n#madoka_magica #MadokaMagica https://t.co/jLCqDFFT5y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2118446753326452789",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1267,
+          "following_count": 1000,
+          "like_count": 29761,
+          "listed_count": 0,
+          "media_count": 503,
+          "tweet_count": 4656
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-27T17:34:19.000Z",
+        "description": "I draw fandom stuffs.",
+        "id": "1354482768365801473",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2118403512463999416",
+        "name": "Ｃｅｃｉｌｉä",
+        "pinned_tweet_id": "2108228279480304089",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1354482768365801473/1788631514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1593790447029084160/bQk2rqhJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1116,
+          "following_count": 517,
+          "like_count": 6535,
+          "listed_count": 3,
+          "media_count": 75,
+          "tweet_count": 383
+        },
+        "url": "",
+        "username": "lea_orris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

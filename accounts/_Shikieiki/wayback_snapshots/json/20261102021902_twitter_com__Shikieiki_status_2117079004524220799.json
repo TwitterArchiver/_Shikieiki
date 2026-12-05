@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116806494041821184"
+      ],
+      "media_source_tweet_id": [
+        "2116840093180887496"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1334945143208611841",
+          "name": "GL"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      }
+    ],
+    "conversation_id": "2117079004524220799",
+    "created_at": "2026-11-02T02:19:02.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T03:19:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117079004524220799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1003173859585978368",
+          "start": 3,
+          "username": "kirisimaerisu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cjtSbEcUwC",
+          "end": 95,
+          "expanded_url": "https://x.com/kirisimaerisu/status/2116840093180887496/photo/1",
+          "media_key": "3_2116806494041821184",
+          "start": 72,
+          "url": "https://t.co/cjtSbEcUwC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117079004524220799",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2116806494041821184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 150
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116840093180887496",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kirisimaerisu: 11/8㈰リリマジ42\nまな板の上の百合・なのは10\n新刊なのフェイ百合漫画サンプルです～！\n（1/4） https://t.co/cjtSbEcUwC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2894,
+        "media_key": "3_2116806494041821184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBoSn-aUAAene5.jpg",
+        "width": 2039
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116806494041821184"
+          ],
+          "media_source_tweet_id": [
+            "2116840093180887496"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1334945143208611841",
+              "name": "GL"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2117079004524220799",
+        "created_at": "2026-11-02T02:19:02.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T03:19:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117079004524220799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1003173859585978368",
+              "start": 3,
+              "username": "kirisimaerisu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjtSbEcUwC",
+              "end": 95,
+              "expanded_url": "https://x.com/kirisimaerisu/status/2116840093180887496/photo/1",
+              "media_key": "3_2116806494041821184",
+              "start": 72,
+              "url": "https://t.co/cjtSbEcUwC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117079004524220799",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116806494041821184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 150
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116840093180887496",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kirisimaerisu: 11/8㈰リリマジ42\nまな板の上の百合・なのは10\n新刊なのフェイ百合漫画サンプルです～！\n（1/4） https://t.co/cjtSbEcUwC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116806494041821184"
+          ]
+        },
+        "author_id": "1003173859585978368",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1334945143208611841",
+              "name": "GL"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2116840093180887496",
+        "created_at": "2026-11-01T10:29:41.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:29:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116840093180887496"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjtSbEcUwC",
+              "end": 76,
+              "expanded_url": "https://x.com/kirisimaerisu/status/2116840093180887496/photo/1",
+              "media_key": "3_2116806494041821184",
+              "start": 53,
+              "url": "https://t.co/cjtSbEcUwC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116840093180887496",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2116806494041821184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 113,
+          "impression_count": 9519,
+          "like_count": 788,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 150
+        },
+        "reply_settings": "everyone",
+        "text": "11/8㈰リリマジ42\nまな板の上の百合・なのは10\n新刊なのフェイ百合漫画サンプルです～！\n（1/4） https://t.co/cjtSbEcUwC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "目标是成为最棒的魔法少女^^\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2117079004524220799",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 985,
+          "like_count": 29383,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 4580
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-03T07:17:40.000Z",
+        "description": "百合好き。 二次・創作百合落描きします。生成AI・無断転載NG、お仕事依頼・ご連絡は「DMまたはmanaitayuri@gmail.com」までお願いします。 マシュマロや通販等各種URL下記",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/kiri-yuri",
+                "end": 23,
+                "expanded_url": "https://lit.link/kiri-yuri",
+                "start": 0,
+                "url": "https://t.co/IPfUFiBpDW"
+              }
+            ]
+          }
+        },
+        "id": "1003173859585978368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116905626110665054",
+        "name": "霧島たまぽ",
+        "pinned_tweet_id": "1974087653579763795",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1003173859585978368/1732936437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1825871938889330688/sacGAyy3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11312,
+          "following_count": 754,
+          "like_count": 24756,
+          "listed_count": 90,
+          "media_count": 2611,
+          "tweet_count": 21997
+        },
+        "url": "https://t.co/IPfUFiBpDW",
+        "username": "kirisimaerisu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

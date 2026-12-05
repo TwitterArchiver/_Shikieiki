@@ -1,0 +1,1331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121108190737960960",
+        "3_2121108190322647040",
+        "3_2121108190314348544",
+        "3_2121108190746263552",
+        "3_2121108190750507008",
+        "3_2121108190750441472",
+        "3_2121108190758879232",
+        "3_2121108190746329088",
+        "3_2121108190779891712",
+        "3_2121108190331101185",
+        "3_2121108190763053058",
+        "3_2121108190775623681",
+        "3_2121108191077695488",
+        "3_2121108191073460225",
+        "3_2121108191086043137",
+        "3_2121108190335209472",
+        "3_2121108190322696192",
+        "3_2121108190331035649",
+        "3_2121108191086055424",
+        "3_2121108191081877504"
+      ],
+      "media_source_tweet_id": [
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505",
+        "2121110299776528505"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2121146888657441247",
+    "created_at": "2026-11-13T07:43:21.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T08:43:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121146888657441247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2894819701",
+          "start": 3,
+          "username": "patato141"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/1",
+          "media_key": "3_2121108190737960960",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/2",
+          "media_key": "3_2121108190322647040",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/3",
+          "media_key": "3_2121108190314348544",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/4",
+          "media_key": "3_2121108190746263552",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/5",
+          "media_key": "3_2121108190750507008",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/6",
+          "media_key": "3_2121108190750441472",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/7",
+          "media_key": "3_2121108190758879232",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/8",
+          "media_key": "3_2121108190746329088",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/9",
+          "media_key": "3_2121108190779891712",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/10",
+          "media_key": "3_2121108190331101185",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/11",
+          "media_key": "3_2121108190763053058",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/12",
+          "media_key": "3_2121108190775623681",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/13",
+          "media_key": "3_2121108191077695488",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/14",
+          "media_key": "3_2121108191073460225",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/15",
+          "media_key": "3_2121108191086043137",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/16",
+          "media_key": "3_2121108190335209472",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/17",
+          "media_key": "3_2121108190322696192",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/18",
+          "media_key": "3_2121108190331035649",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/19",
+          "media_key": "3_2121108191086055424",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        },
+        {
+          "display_url": "pic.x.com/EoC3jgNRIn",
+          "end": 43,
+          "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/20",
+          "media_key": "3_2121108191081877504",
+          "start": 20,
+          "url": "https://t.co/EoC3jgNRIn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121146888657441247",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121108190737960960"
+      },
+      {
+        "media_key": "3_2121108190322647040"
+      },
+      {
+        "media_key": "3_2121108190314348544"
+      },
+      {
+        "media_key": "3_2121108190746263552"
+      },
+      {
+        "media_key": "3_2121108190750507008"
+      },
+      {
+        "media_key": "3_2121108190750441472"
+      },
+      {
+        "media_key": "3_2121108190758879232"
+      },
+      {
+        "media_key": "3_2121108190746329088"
+      },
+      {
+        "media_key": "3_2121108190779891712"
+      },
+      {
+        "media_key": "3_2121108190331101185"
+      },
+      {
+        "media_key": "3_2121108190763053058"
+      },
+      {
+        "media_key": "3_2121108190775623681"
+      },
+      {
+        "media_key": "3_2121108191077695488"
+      },
+      {
+        "media_key": "3_2121108191073460225"
+      },
+      {
+        "media_key": "3_2121108191086043137"
+      },
+      {
+        "media_key": "3_2121108190335209472"
+      },
+      {
+        "media_key": "3_2121108190322696192"
+      },
+      {
+        "media_key": "3_2121108190331035649"
+      },
+      {
+        "media_key": "3_2121108191086055424"
+      },
+      {
+        "media_key": "3_2121108191081877504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 45
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121110299776528505",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @patato141: マギレコ https://t.co/EoC3jgNRIn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3169,
+        "media_key": "3_2121108190737960960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqU8bkAAVwp4.jpg",
+        "width": 138
+      },
+      {
+        "height": 870,
+        "media_key": "3_2121108190322647040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTZaYAARvuP.png",
+        "width": 39
+      },
+      {
+        "height": 3169,
+        "media_key": "3_2121108190314348544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTXbwAAYZNC.jpg",
+        "width": 142
+      },
+      {
+        "height": 872,
+        "media_key": "3_2121108190746263552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqU-aQAAHWjn.png",
+        "width": 37
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190750507008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqU_bAAAaLNM.png",
+        "width": 39
+      },
+      {
+        "height": 3169,
+        "media_key": "3_2121108190750441472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqU_aAAAqCgT.jpg",
+        "width": 141
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190758879232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqVBawAA0P0r.png",
+        "width": 38
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190746329088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqU-bQAAyX9G.png",
+        "width": 41
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2121108190779891712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqVGbYAAmvdJ.jpg",
+        "width": 178
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190331101185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTbbYAEebEJ.png",
+        "width": 38
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190763053058",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqVCacAI6d1X.png",
+        "width": 38
+      },
+      {
+        "height": 3170,
+        "media_key": "3_2121108190775623681",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqVFaQAEazYi.jpg",
+        "width": 140
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108191077695488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqWNbgAAGxgj.png",
+        "width": 38
+      },
+      {
+        "height": 870,
+        "media_key": "3_2121108191073460225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqWMa4AE_TYp.png",
+        "width": 38
+      },
+      {
+        "height": 870,
+        "media_key": "3_2121108191086043137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqWPa4AEjyKG.png",
+        "width": 38
+      },
+      {
+        "height": 3170,
+        "media_key": "3_2121108190335209472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTcaEAAG74e.jpg",
+        "width": 138
+      },
+      {
+        "height": 3169,
+        "media_key": "3_2121108190322696192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTZbIAABQ3a.jpg",
+        "width": 138
+      },
+      {
+        "height": 869,
+        "media_key": "3_2121108190331035649",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqTbaYAEBq63.png",
+        "width": 38
+      },
+      {
+        "height": 3169,
+        "media_key": "3_2121108191086055424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqWPbEAAKF5P.jpg",
+        "width": 137
+      },
+      {
+        "height": 3170,
+        "media_key": "3_2121108191081877504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-wqWObUAA7Es5.jpg",
+        "width": 137
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121108190737960960",
+            "3_2121108190322647040",
+            "3_2121108190314348544",
+            "3_2121108190746263552",
+            "3_2121108190750507008",
+            "3_2121108190750441472",
+            "3_2121108190758879232",
+            "3_2121108190746329088",
+            "3_2121108190779891712",
+            "3_2121108190331101185",
+            "3_2121108190763053058",
+            "3_2121108190775623681",
+            "3_2121108191077695488",
+            "3_2121108191073460225",
+            "3_2121108191086043137",
+            "3_2121108190335209472",
+            "3_2121108190322696192",
+            "3_2121108190331035649",
+            "3_2121108191086055424",
+            "3_2121108191081877504"
+          ],
+          "media_source_tweet_id": [
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505",
+            "2121110299776528505"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2121146888657441247",
+        "created_at": "2026-11-13T07:43:21.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:43:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121146888657441247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2894819701",
+              "start": 3,
+              "username": "patato141"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/1",
+              "media_key": "3_2121108190737960960",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/2",
+              "media_key": "3_2121108190322647040",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/3",
+              "media_key": "3_2121108190314348544",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/4",
+              "media_key": "3_2121108190746263552",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/5",
+              "media_key": "3_2121108190750507008",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/6",
+              "media_key": "3_2121108190750441472",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/7",
+              "media_key": "3_2121108190758879232",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/8",
+              "media_key": "3_2121108190746329088",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/9",
+              "media_key": "3_2121108190779891712",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/10",
+              "media_key": "3_2121108190331101185",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/11",
+              "media_key": "3_2121108190763053058",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/12",
+              "media_key": "3_2121108190775623681",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/13",
+              "media_key": "3_2121108191077695488",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/14",
+              "media_key": "3_2121108191073460225",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/15",
+              "media_key": "3_2121108191086043137",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/16",
+              "media_key": "3_2121108190335209472",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/17",
+              "media_key": "3_2121108190322696192",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/18",
+              "media_key": "3_2121108190331035649",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/19",
+              "media_key": "3_2121108191086055424",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 43,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/20",
+              "media_key": "3_2121108191081877504",
+              "start": 20,
+              "url": "https://t.co/EoC3jgNRIn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121146888657441247",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121108190737960960"
+          },
+          {
+            "media_key": "3_2121108190322647040"
+          },
+          {
+            "media_key": "3_2121108190314348544"
+          },
+          {
+            "media_key": "3_2121108190746263552"
+          },
+          {
+            "media_key": "3_2121108190750507008"
+          },
+          {
+            "media_key": "3_2121108190750441472"
+          },
+          {
+            "media_key": "3_2121108190758879232"
+          },
+          {
+            "media_key": "3_2121108190746329088"
+          },
+          {
+            "media_key": "3_2121108190779891712"
+          },
+          {
+            "media_key": "3_2121108190331101185"
+          },
+          {
+            "media_key": "3_2121108190763053058"
+          },
+          {
+            "media_key": "3_2121108190775623681"
+          },
+          {
+            "media_key": "3_2121108191077695488"
+          },
+          {
+            "media_key": "3_2121108191073460225"
+          },
+          {
+            "media_key": "3_2121108191086043137"
+          },
+          {
+            "media_key": "3_2121108190335209472"
+          },
+          {
+            "media_key": "3_2121108190322696192"
+          },
+          {
+            "media_key": "3_2121108190331035649"
+          },
+          {
+            "media_key": "3_2121108191086055424"
+          },
+          {
+            "media_key": "3_2121108191081877504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 45
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121110299776528505",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @patato141: マギレコ https://t.co/EoC3jgNRIn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121108190737960960",
+            "3_2121108190322647040",
+            "3_2121108190314348544",
+            "3_2121108190746263552",
+            "3_2121108190750507008",
+            "3_2121108190750441472",
+            "3_2121108190758879232",
+            "3_2121108190746329088",
+            "3_2121108190779891712",
+            "3_2121108190331101185",
+            "3_2121108190763053058",
+            "3_2121108190775623681",
+            "3_2121108191077695488",
+            "3_2121108191073460225",
+            "3_2121108191086043137",
+            "3_2121108190335209472",
+            "3_2121108190322696192",
+            "3_2121108190331035649",
+            "3_2121108191086055424",
+            "3_2121108191081877504"
+          ]
+        },
+        "author_id": "2894819701",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2121110299776528505",
+        "created_at": "2026-11-13T05:17:58.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:17:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121110299776528505"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/1",
+              "media_key": "3_2121108190737960960",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/2",
+              "media_key": "3_2121108190322647040",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/3",
+              "media_key": "3_2121108190314348544",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/4",
+              "media_key": "3_2121108190746263552",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/5",
+              "media_key": "3_2121108190750507008",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/6",
+              "media_key": "3_2121108190750441472",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/7",
+              "media_key": "3_2121108190758879232",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/8",
+              "media_key": "3_2121108190746329088",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/9",
+              "media_key": "3_2121108190779891712",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/10",
+              "media_key": "3_2121108190331101185",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/11",
+              "media_key": "3_2121108190763053058",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/12",
+              "media_key": "3_2121108190775623681",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/13",
+              "media_key": "3_2121108191077695488",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/14",
+              "media_key": "3_2121108191073460225",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/15",
+              "media_key": "3_2121108191086043137",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/16",
+              "media_key": "3_2121108190335209472",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/17",
+              "media_key": "3_2121108190322696192",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/18",
+              "media_key": "3_2121108190331035649",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/19",
+              "media_key": "3_2121108191086055424",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            },
+            {
+              "display_url": "pic.x.com/EoC3jgNRIn",
+              "end": 28,
+              "expanded_url": "https://x.com/patato141/status/2121110299776528505/photo/20",
+              "media_key": "3_2121108191081877504",
+              "start": 5,
+              "url": "https://t.co/EoC3jgNRIn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121110299776528505",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121108190737960960"
+          },
+          {
+            "media_key": "3_2121108190322647040"
+          },
+          {
+            "media_key": "3_2121108190314348544"
+          },
+          {
+            "media_key": "3_2121108190746263552"
+          },
+          {
+            "media_key": "3_2121108190750507008"
+          },
+          {
+            "media_key": "3_2121108190750441472"
+          },
+          {
+            "media_key": "3_2121108190758879232"
+          },
+          {
+            "media_key": "3_2121108190746329088"
+          },
+          {
+            "media_key": "3_2121108190779891712"
+          },
+          {
+            "media_key": "3_2121108190331101185"
+          },
+          {
+            "media_key": "3_2121108190763053058"
+          },
+          {
+            "media_key": "3_2121108190775623681"
+          },
+          {
+            "media_key": "3_2121108191077695488"
+          },
+          {
+            "media_key": "3_2121108191073460225"
+          },
+          {
+            "media_key": "3_2121108191086043137"
+          },
+          {
+            "media_key": "3_2121108190335209472"
+          },
+          {
+            "media_key": "3_2121108190322696192"
+          },
+          {
+            "media_key": "3_2121108190331035649"
+          },
+          {
+            "media_key": "3_2121108191086055424"
+          },
+          {
+            "media_key": "3_2121108191081877504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 3497,
+          "like_count": 206,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "マギレコ https://t.co/EoC3jgNRIn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121146888657441247",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 1037,
+          "like_count": 30684,
+          "listed_count": 1,
+          "media_count": 508,
+          "tweet_count": 4808
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-11-09T13:45:57.000Z",
+        "description": "インターネット・(お絵かき)おじさん　サンキューマギレコ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/2891851",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/2891851",
+                "start": 0,
+                "url": "https://t.co/k6YuuZX1SS"
+              }
+            ]
+          }
+        },
+        "id": "2894819701",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121124847254454400",
+        "name": "ぱたと",
+        "pinned_tweet_id": "2076679157724193037",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2894819701/1723257753",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1401326899108868096/zSleSI1l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1192,
+          "following_count": 746,
+          "like_count": 37591,
+          "listed_count": 23,
+          "media_count": 859,
+          "tweet_count": 17451
+        },
+        "url": "https://t.co/k6YuuZX1SS",
+        "username": "patato141",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

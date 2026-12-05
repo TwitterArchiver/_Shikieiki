@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124468930563678209"
+      ],
+      "media_source_tweet_id": [
+        "2124468936158884346"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2124609472635269335",
+    "created_at": "2026-11-22T21:02:26.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T22:02:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124609472635269335"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1860662818594537472",
+          "start": 3,
+          "username": "dd4987483326854"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OnjVbPD6y0",
+          "end": 60,
+          "expanded_url": "https://x.com/dd4987483326854/status/2124468936158884346/photo/1",
+          "media_key": "3_2124468930563678209",
+          "start": 37,
+          "url": "https://t.co/OnjVbPD6y0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124609472635269335",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2124468930563678209"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124468936158884346",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dd4987483326854: Fate·T·Harlaown https://t.co/OnjVbPD6y0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "3_2124468930563678209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXuhPIaaIAEUUyV.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124468930563678209"
+          ],
+          "media_source_tweet_id": [
+            "2124468936158884346"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2124609472635269335",
+        "created_at": "2026-11-22T21:02:26.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T22:02:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124609472635269335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1860662818594537472",
+              "start": 3,
+              "username": "dd4987483326854"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OnjVbPD6y0",
+              "end": 60,
+              "expanded_url": "https://x.com/dd4987483326854/status/2124468936158884346/photo/1",
+              "media_key": "3_2124468930563678209",
+              "start": 37,
+              "url": "https://t.co/OnjVbPD6y0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124609472635269335",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124468930563678209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124468936158884346",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dd4987483326854: Fate·T·Harlaown https://t.co/OnjVbPD6y0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124468930563678209"
+          ]
+        },
+        "author_id": "1860662818594537472",
+        "conversation_id": "2124468936158884346",
+        "created_at": "2026-11-22T11:43:59.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:43:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124468936158884346"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OnjVbPD6y0",
+              "end": 39,
+              "expanded_url": "https://x.com/dd4987483326854/status/2124468936158884346/photo/1",
+              "media_key": "3_2124468930563678209",
+              "start": 16,
+              "url": "https://t.co/OnjVbPD6y0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124468936158884346",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2124468930563678209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 574,
+          "like_count": 78,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "Fate·T·Harlaown https://t.co/OnjVbPD6y0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2124609472635269335",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1319,
+          "following_count": 1111,
+          "like_count": 31786,
+          "listed_count": 1,
+          "media_count": 514,
+          "tweet_count": 5045
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-24T12:32:55.000Z",
+        "description": "본계(였던 것) : @KKI99149981 / 인생이라는 무색의 실뭉치에는 역경이라는 새빨간 실이 얽혀 있지.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 11,
+                "username": "KKI99149981"
+              }
+            ]
+          }
+        },
+        "id": "1860662818594537472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124483028944863495",
+        "name": "러버",
+        "pinned_tweet_id": "2086853334338781264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1860662818594537472/1787224468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090396860473372673/mKOWD0rT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 129,
+          "like_count": 912,
+          "listed_count": 2,
+          "media_count": 358,
+          "tweet_count": 1297
+        },
+        "url": "",
+        "username": "dd4987483326854",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

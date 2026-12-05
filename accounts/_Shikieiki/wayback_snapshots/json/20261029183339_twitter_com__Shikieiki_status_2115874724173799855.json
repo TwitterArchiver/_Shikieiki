@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115806557749567488",
+        "3_2115806557116219392"
+      ],
+      "media_source_tweet_id": [
+        "2115806572303749206",
+        "2115806572303749206"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2115874724173799855",
+    "created_at": "2026-10-29T18:33:39.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T19:33:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115874724173799855"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1423902743538724867",
+          "start": 3,
+          "username": "kore_inu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gw8CL3bTHl",
+          "end": 56,
+          "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+          "media_key": "3_2115806557749567488",
+          "start": 33,
+          "url": "https://t.co/gw8CL3bTHl"
+        },
+        {
+          "display_url": "pic.x.com/gw8CL3bTHl",
+          "end": 56,
+          "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+          "media_key": "3_2115806557116219392",
+          "start": 33,
+          "url": "https://t.co/gw8CL3bTHl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115874724173799855",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115806557749567488"
+      },
+      {
+        "media_key": "3_2115806557116219392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 49
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115806572303749206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kore_inu: あとめっちゃ可愛く描けてる猫柊ちゃん https://t.co/gw8CL3bTHl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115806557749567488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVza2rAa4AAcEyh.jpg",
+        "width": 1631
+      },
+      {
+        "height": 1334,
+        "media_key": "3_2115806557116219392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVza2opawAADbCG.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115806557749567488",
+            "3_2115806557116219392"
+          ],
+          "media_source_tweet_id": [
+            "2115806572303749206",
+            "2115806572303749206"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2115874724173799855",
+        "created_at": "2026-10-29T18:33:39.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T19:33:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115874724173799855"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1423902743538724867",
+              "start": 3,
+              "username": "kore_inu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gw8CL3bTHl",
+              "end": 56,
+              "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+              "media_key": "3_2115806557749567488",
+              "start": 33,
+              "url": "https://t.co/gw8CL3bTHl"
+            },
+            {
+              "display_url": "pic.x.com/gw8CL3bTHl",
+              "end": 56,
+              "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+              "media_key": "3_2115806557116219392",
+              "start": 33,
+              "url": "https://t.co/gw8CL3bTHl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115874724173799855",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115806557749567488"
+          },
+          {
+            "media_key": "3_2115806557116219392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115806572303749206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kore_inu: あとめっちゃ可愛く描けてる猫柊ちゃん https://t.co/gw8CL3bTHl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115806557749567488",
+            "3_2115806557116219392"
+          ]
+        },
+        "author_id": "1423902743538724867",
+        "conversation_id": "2115806572303749206",
+        "created_at": "2026-10-29T14:02:51.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T15:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115806572303749206"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gw8CL3bTHl",
+              "end": 42,
+              "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+              "media_key": "3_2115806557749567488",
+              "start": 19,
+              "url": "https://t.co/gw8CL3bTHl"
+            },
+            {
+              "display_url": "pic.x.com/gw8CL3bTHl",
+              "end": 42,
+              "expanded_url": "https://x.com/kore_inu/status/2115806572303749206/photo/1",
+              "media_key": "3_2115806557116219392",
+              "start": 19,
+              "url": "https://t.co/gw8CL3bTHl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115806572303749206",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115806557749567488"
+          },
+          {
+            "media_key": "3_2115806557116219392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 63,
+          "impression_count": 5385,
+          "like_count": 881,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "あとめっちゃ可愛く描けてる猫柊ちゃん https://t.co/gw8CL3bTHl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "目标是成为最棒的魔法少女^^\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2115874724173799855",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1228,
+          "following_count": 980,
+          "like_count": 29224,
+          "listed_count": 0,
+          "media_count": 500,
+          "tweet_count": 4566
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-07T07:05:00.000Z",
+        "description": "鬱百合漫画 #柊ちゃんと富川ちゃん\n/ Fan Box(https://t.co/SvQcHWAV4O)\n/@kore_inu / @kore_inu2 / @kore_inu3",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 17,
+                "start": 6,
+                "tag": "柊ちゃんと富川ちゃん"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 63,
+                "start": 54,
+                "username": "kore_inu"
+              },
+              {
+                "end": 76,
+                "start": 66,
+                "username": "kore_inu2"
+              },
+              {
+                "end": 89,
+                "start": 79,
+                "username": "kore_inu3"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.gd/6c6kA",
+                "end": 51,
+                "expanded_url": "https://x.gd/6c6kA",
+                "start": 28,
+                "url": "https://t.co/SvQcHWAV4O"
+              }
+            ]
+          }
+        },
+        "id": "1423902743538724867",
+        "is_identity_verified": false,
+        "location": "FAを除く二次創作&無断転載禁止",
+        "most_recent_tweet_id": "2115809054547460184",
+        "name": "犬山あむ🐄コミティア158【ち24a】",
+        "pinned_tweet_id": "2075888958622650686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1423902743538724867/1757253233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884955348324528128/uKrN00qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35675,
+          "following_count": 342,
+          "like_count": 18129,
+          "listed_count": 172,
+          "media_count": 707,
+          "tweet_count": 3162
+        },
+        "url": "",
+        "username": "kore_inu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

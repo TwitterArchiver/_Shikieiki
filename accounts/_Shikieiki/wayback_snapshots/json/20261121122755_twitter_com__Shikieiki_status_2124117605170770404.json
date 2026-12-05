@@ -1,0 +1,449 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124110375482519552"
+      ],
+      "media_source_tweet_id": [
+        "2124110381979447497"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2124117605170770404",
+    "created_at": "2026-11-21T12:27:55.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:27:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124117605170770404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2023048593234669568",
+          "start": 3,
+          "username": "ajesta_info"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/e2lotooPbu",
+          "end": 83,
+          "expanded_url": "https://x.com/ajesta_info/status/2124110381979447497/photo/1",
+          "media_key": "3_2124110375482519552",
+          "start": 60,
+          "url": "https://t.co/e2lotooPbu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124117605170770404",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124110375482519552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124110381979447497",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ajesta_info: 【A1イラストボード制作過程⑤】\n\n一通りワスは終わりました！\n次は悪魔ほむらです！ https://t.co/e2lotooPbu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3207,
+        "media_key": "3_2124110375482519552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpbIepbcAAM5aZ.jpg",
+        "width": 2306
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124110375482519552"
+          ],
+          "media_source_tweet_id": [
+            "2124110381979447497"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2124117605170770404",
+        "created_at": "2026-11-21T12:27:55.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:27:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124117605170770404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2023048593234669568",
+              "start": 3,
+              "username": "ajesta_info"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/e2lotooPbu",
+              "end": 83,
+              "expanded_url": "https://x.com/ajesta_info/status/2124110381979447497/photo/1",
+              "media_key": "3_2124110375482519552",
+              "start": 60,
+              "url": "https://t.co/e2lotooPbu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124117605170770404",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124110375482519552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124110381979447497",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ajesta_info: 【A1イラストボード制作過程⑤】\n\n一通りワスは終わりました！\n次は悪魔ほむらです！ https://t.co/e2lotooPbu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124110375482519552"
+          ]
+        },
+        "author_id": "2023048593234669568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2124110381979447497",
+        "created_at": "2026-11-21T11:59:13.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:59:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124110381979447497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e2lotooPbu",
+              "end": 66,
+              "expanded_url": "https://x.com/ajesta_info/status/2124110381979447497/photo/1",
+              "media_key": "3_2124110375482519552",
+              "start": 43,
+              "url": "https://t.co/e2lotooPbu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124110381979447497",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124110375482519552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 601,
+          "like_count": 88,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "【A1イラストボード制作過程⑤】\n\n一通りワスは終わりました！\n次は悪魔ほむらです！ https://t.co/e2lotooPbu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2124117605170770404",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1310,
+          "following_count": 1102,
+          "like_count": 31569,
+          "listed_count": 1,
+          "media_count": 512,
+          "tweet_count": 4986
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-15T15:07:03.000Z",
+        "description": "コピックでオリジナルアナログイラストを描いてます。\n髪の毛を描くのが好きです。\n【コピックアワード2026 Kage 審査員賞受賞】\nBOOTH https://t.co/akOiOuCZhT",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ajesta.booth.pm",
+                "end": 96,
+                "expanded_url": "https://ajesta.booth.pm",
+                "start": 73,
+                "url": "https://t.co/akOiOuCZhT"
+              }
+            ]
+          }
+        },
+        "id": "2023048593234669568",
+        "is_identity_verified": false,
+        "location": "ajesta fan art → #ajestart",
+        "most_recent_tweet_id": "2124110381979447497",
+        "name": "mio",
+        "pinned_tweet_id": "2120002615639769276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2023048593234669568/1778129386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109608462904905728/8ZRQYErA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4391,
+          "following_count": 399,
+          "like_count": 1731,
+          "listed_count": 25,
+          "media_count": 171,
+          "tweet_count": 375
+        },
+        "url": "",
+        "username": "ajesta_info",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

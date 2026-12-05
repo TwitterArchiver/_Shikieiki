@@ -1,0 +1,512 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125216492648005632"
+      ],
+      "media_source_tweet_id": [
+        "2125216500717912274"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2125347736019234993",
+    "created_at": "2026-11-24T21:56:01.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T22:56:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125347736019234993"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 56,
+          "start": 43,
+          "tag": "MadokaMagica"
+        },
+        {
+          "end": 62,
+          "start": 57,
+          "tag": "pmmm"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1796233230967779329",
+          "start": 3,
+          "username": "ShallowEmoti0ns"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/d6oxTaFhyq",
+          "end": 86,
+          "expanded_url": "https://x.com/ShallowEmoti0ns/status/2125216500717912274/photo/1",
+          "media_key": "3_2125216492648005632",
+          "start": 63,
+          "url": "https://t.co/d6oxTaFhyq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125347736019234993",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2125216492648005632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 272
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125216500717912274",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ShallowEmoti0ns: Desenho da Madoka! 🩷\n\n#MadokaMagica #pmmm https://t.co/d6oxTaFhyq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1000,
+        "media_key": "3_2125216492648005632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5JI-MWAAAPnBy.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125216492648005632"
+          ],
+          "media_source_tweet_id": [
+            "2125216500717912274"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2125347736019234993",
+        "created_at": "2026-11-24T21:56:01.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T22:56:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125347736019234993"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 56,
+              "start": 43,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 62,
+              "start": 57,
+              "tag": "pmmm"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1796233230967779329",
+              "start": 3,
+              "username": "ShallowEmoti0ns"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d6oxTaFhyq",
+              "end": 86,
+              "expanded_url": "https://x.com/ShallowEmoti0ns/status/2125216500717912274/photo/1",
+              "media_key": "3_2125216492648005632",
+              "start": 63,
+              "url": "https://t.co/d6oxTaFhyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125347736019234993",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2125216492648005632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 272
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125216500717912274",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ShallowEmoti0ns: Desenho da Madoka! 🩷\n\n#MadokaMagica #pmmm https://t.co/d6oxTaFhyq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125216492648005632"
+          ]
+        },
+        "author_id": "1796233230967779329",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2125216500717912274",
+        "created_at": "2026-11-24T13:14:33.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:14:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125216500717912274"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 22,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 41,
+              "start": 36,
+              "tag": "pmmm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/d6oxTaFhyq",
+              "end": 65,
+              "expanded_url": "https://x.com/ShallowEmoti0ns/status/2125216500717912274/photo/1",
+              "media_key": "3_2125216492648005632",
+              "start": 42,
+              "url": "https://t.co/d6oxTaFhyq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125216500717912274",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2125216492648005632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 90,
+          "impression_count": 5728,
+          "like_count": 1323,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 272
+        },
+        "reply_settings": "everyone",
+        "text": "Desenho da Madoka! 🩷\n\n#MadokaMagica #pmmm https://t.co/d6oxTaFhyq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2125347736019234993",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1321,
+          "following_count": 1116,
+          "like_count": 31945,
+          "listed_count": 1,
+          "media_count": 515,
+          "tweet_count": 5080
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-30T17:32:53.000Z",
+        "description": "Fã de #ALNST #PMMM #ARCANE #DN #NGE #FRIEREN #TBHK e #SU",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 12,
+                "start": 6,
+                "tag": "ALNST"
+              },
+              {
+                "end": 18,
+                "start": 13,
+                "tag": "PMMM"
+              },
+              {
+                "end": 26,
+                "start": 19,
+                "tag": "ARCANE"
+              },
+              {
+                "end": 30,
+                "start": 27,
+                "tag": "DN"
+              },
+              {
+                "end": 35,
+                "start": 31,
+                "tag": "NGE"
+              },
+              {
+                "end": 44,
+                "start": 36,
+                "tag": "FRIEREN"
+              },
+              {
+                "end": 50,
+                "start": 45,
+                "tag": "TBHK"
+              },
+              {
+                "end": 56,
+                "start": 53,
+                "tag": "SU"
+              }
+            ]
+          }
+        },
+        "id": "1796233230967779329",
+        "is_identity_verified": false,
+        "location": "he/him| 18y | 🇧🇷",
+        "most_recent_tweet_id": "2125328064771129734",
+        "name": "Asher",
+        "pinned_tweet_id": "2096642053912358957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1796233230967779329/1795012068",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123948745259659264/xp-udZ1s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 508,
+          "following_count": 296,
+          "like_count": 3824,
+          "listed_count": 0,
+          "media_count": 276,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "ShallowEmoti0ns",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

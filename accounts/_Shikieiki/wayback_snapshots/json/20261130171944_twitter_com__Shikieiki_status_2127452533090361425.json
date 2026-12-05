@@ -1,0 +1,473 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127298528460546049"
+      ],
+      "media_source_tweet_id": [
+        "2127298608831824109"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "description": "2012年から始まった人気シリーズの第5期。主人公・立花響を中心に、人類の脅威と戦う少女たちの物語。人を飲み込み、炭素に変えてしまう未知の生命体・ノイズや敵対する存在に対し、響たちは歌声を力に変える鎧(よろい)型武装・シンフォギアを装着して立ち向かう。シリーズ最大スケールのドラマとバトルで、物語はXV(エクシヴ)に収束していく。",
+          "id": "10038571606",
+          "name": "戦姫絶唱シンフォギアXV"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1296307498547212288",
+          "name": "Symphogear"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1296307498547212288",
+          "name": "Symphogear"
+        }
+      }
+    ],
+    "conversation_id": "2127452533090361425",
+    "created_at": "2026-11-30T17:19:44.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T18:19:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127452533090361425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2820941283",
+          "start": 3,
+          "username": "kanahibidaisuki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cSSzdSI0i6",
+          "end": 106,
+          "expanded_url": "https://x.com/kanahibidaisuki/status/2127298608831824109/video/1",
+          "media_key": "13_2127298528460546049",
+          "start": 83,
+          "url": "https://t.co/cSSzdSI0i6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127452533090361425",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2127298528460546049"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127298608831824109",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kanahibidaisuki: 为了勾引我朋友来看Symphogear\n我又开始制作一些视频切片\n欸…？这个世界上还会有不喜欢立花響的人吗…？不可能吧…… https://t.co/cSSzdSI0i6"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 57433,
+        "height": 720,
+        "media_key": "13_2127298528460546049",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127298528460546049/img/S5K1TPoZPQS2lGo5.jpg",
+        "public_metrics": {
+          "view_count": 22238
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127298528460546049/vid/avc1/480x270/xqZm3tv9X8s6VZj4.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127298528460546049/vid/avc1/640x360/q3j9n5i2xz5RTY6Q.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127298528460546049/vid/avc1/1280x720/suLtzKGzEWds8FNK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127298528460546049/pl/1QCmemVmrv8lTizc.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127298528460546049"
+          ],
+          "media_source_tweet_id": [
+            "2127298608831824109"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "2012年から始まった人気シリーズの第5期。主人公・立花響を中心に、人類の脅威と戦う少女たちの物語。人を飲み込み、炭素に変えてしまう未知の生命体・ノイズや敵対する存在に対し、響たちは歌声を力に変える鎧(よろい)型武装・シンフォギアを装着して立ち向かう。シリーズ最大スケールのドラマとバトルで、物語はXV(エクシヴ)に収束していく。",
+              "id": "10038571606",
+              "name": "戦姫絶唱シンフォギアXV"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1296307498547212288",
+              "name": "Symphogear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296307498547212288",
+              "name": "Symphogear"
+            }
+          }
+        ],
+        "conversation_id": "2127452533090361425",
+        "created_at": "2026-11-30T17:19:44.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T18:19:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127452533090361425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2820941283",
+              "start": 3,
+              "username": "kanahibidaisuki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSSzdSI0i6",
+              "end": 106,
+              "expanded_url": "https://x.com/kanahibidaisuki/status/2127298608831824109/video/1",
+              "media_key": "13_2127298528460546049",
+              "start": 83,
+              "url": "https://t.co/cSSzdSI0i6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127452533090361425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127298528460546049"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127298608831824109",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kanahibidaisuki: 为了勾引我朋友来看Symphogear\n我又开始制作一些视频切片\n欸…？这个世界上还会有不喜欢立花響的人吗…？不可能吧…… https://t.co/cSSzdSI0i6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127298528460546049"
+          ]
+        },
+        "author_id": "2820941283",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "2012年から始まった人気シリーズの第5期。主人公・立花響を中心に、人類の脅威と戦う少女たちの物語。人を飲み込み、炭素に変えてしまう未知の生命体・ノイズや敵対する存在に対し、響たちは歌声を力に変える鎧(よろい)型武装・シンフォギアを装着して立ち向かう。シリーズ最大スケールのドラマとバトルで、物語はXV(エクシヴ)に収束していく。",
+              "id": "10038571606",
+              "name": "戦姫絶唱シンフォギアXV"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1296307498547212288",
+              "name": "Symphogear"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296307498547212288",
+              "name": "Symphogear"
+            }
+          }
+        ],
+        "conversation_id": "2127298608831824109",
+        "created_at": "2026-11-30T07:08:06.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127298608831824109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSSzdSI0i6",
+              "end": 85,
+              "expanded_url": "https://x.com/kanahibidaisuki/status/2127298608831824109/video/1",
+              "media_key": "13_2127298528460546049",
+              "start": 62,
+              "url": "https://t.co/cSSzdSI0i6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127298608831824109",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127298528460546049"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 282,
+          "impression_count": 37675,
+          "like_count": 1007,
+          "quote_count": 6,
+          "reply_count": 11,
+          "retweet_count": 164
+        },
+        "reply_settings": "everyone",
+        "text": "为了勾引我朋友来看Symphogear\n我又开始制作一些视频切片\n欸…？这个世界上还会有不喜欢立花響的人吗…？不可能吧…… https://t.co/cSSzdSI0i6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127452533090361425",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1342,
+          "following_count": 1221,
+          "like_count": 32854,
+          "listed_count": 1,
+          "media_count": 517,
+          "tweet_count": 5363
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-10T01:14:04.000Z",
+        "description": "20⬆️/中文/日本語少し/適合者/立花響推し/響への愛を持つ何でも描きます/FUBご自由に",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "twpf.jp/kanahibidaisuki",
+                "end": 23,
+                "expanded_url": "https://twpf.jp/kanahibidaisuki",
+                "start": 0,
+                "url": "https://t.co/gvu9uvynlA"
+              }
+            ]
+          }
+        },
+        "id": "2820941283",
+        "is_identity_verified": false,
+        "location": "Zweiwingのライブ会場",
+        "most_recent_tweet_id": "2127441059500433898",
+        "name": "カガヨ",
+        "pinned_tweet_id": "2124142994643456043",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2820941283/1794912345",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090283289693294592/cYhXb3kN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2659,
+          "following_count": 227,
+          "like_count": 4807,
+          "listed_count": 18,
+          "media_count": 4266,
+          "tweet_count": 12226
+        },
+        "url": "https://t.co/gvu9uvynlA",
+        "username": "kanahibidaisuki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

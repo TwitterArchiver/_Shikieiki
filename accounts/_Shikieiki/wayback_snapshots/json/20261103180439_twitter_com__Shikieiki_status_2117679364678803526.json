@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117473283771965440"
+      ],
+      "media_source_tweet_id": [
+        "2117473290080162229"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2117679364678803526",
+    "created_at": "2026-11-03T18:04:39.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T19:04:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117679364678803526"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1045553043142402048",
+          "start": 3,
+          "username": "ktntkp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UhNSVIaDme",
+          "end": 55,
+          "expanded_url": "https://x.com/ktntkp/status/2117473290080162229/photo/1",
+          "media_key": "3_2117473283771965440",
+          "start": 32,
+          "url": "https://t.co/UhNSVIaDme"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117679364678803526",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117473283771965440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 189
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117473290080162229",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ktntkp: 高層ビルに映る自分に威嚇する円環ちゃん https://t.co/UhNSVIaDme"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2117473283771965440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLGu5SboAAfLQK.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117473283771965440"
+          ],
+          "media_source_tweet_id": [
+            "2117473290080162229"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2117679364678803526",
+        "created_at": "2026-11-03T18:04:39.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117679364678803526"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1045553043142402048",
+              "start": 3,
+              "username": "ktntkp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UhNSVIaDme",
+              "end": 55,
+              "expanded_url": "https://x.com/ktntkp/status/2117473290080162229/photo/1",
+              "media_key": "3_2117473283771965440",
+              "start": 32,
+              "url": "https://t.co/UhNSVIaDme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117679364678803526",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117473283771965440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 189
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117473290080162229",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ktntkp: 高層ビルに映る自分に威嚇する円環ちゃん https://t.co/UhNSVIaDme"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117473283771965440"
+          ]
+        },
+        "author_id": "1045553043142402048",
+        "conversation_id": "2117473290080162229",
+        "created_at": "2026-11-03T04:25:47.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:25:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117473290080162229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UhNSVIaDme",
+              "end": 43,
+              "expanded_url": "https://x.com/ktntkp/status/2117473290080162229/photo/1",
+              "media_key": "3_2117473283771965440",
+              "start": 20,
+              "url": "https://t.co/UhNSVIaDme"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117473290080162229",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117473283771965440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 10092,
+          "like_count": 1366,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 189
+        },
+        "reply_settings": "everyone",
+        "text": "高層ビルに映る自分に威嚇する円環ちゃん https://t.co/UhNSVIaDme"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2117679364678803526",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 989,
+          "like_count": 29484,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 4599
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-28T05:57:25.000Z",
+        "description": "ﾌｫﾛｰﾘﾑｰﾌﾞﾌﾞﾛｯｸﾐｭｰﾄご自由に",
+        "id": "1045553043142402048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117622575060967792",
+        "name": "尽",
+        "pinned_tweet_id": "1452638957519310850",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1045553043142402048/1649739116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1509819144539045892/e6N9jaEi_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 554,
+          "following_count": 578,
+          "like_count": 27722,
+          "listed_count": 10,
+          "media_count": 5027,
+          "tweet_count": 27609
+        },
+        "url": "",
+        "username": "ktntkp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

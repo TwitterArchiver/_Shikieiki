@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125191577001771008"
+      ],
+      "media_source_tweet_id": [
+        "2125191581414121768"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1174344555111469057",
+          "name": "Samsung Indonesia"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364234",
+          "name": "Samsung "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10045298641",
+          "name": "Samsung USA"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364234",
+          "name": "Samsung "
+        }
+      }
+    ],
+    "conversation_id": "2125507690101457122",
+    "created_at": "2026-11-25T08:31:38.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T09:31:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125507690101457122"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1850984295143198720",
+          "start": 3,
+          "username": "Nullyekk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eIIdinPFFx",
+          "end": 68,
+          "expanded_url": "https://x.com/Nullyekk/status/2125191581414121768/photo/1",
+          "media_key": "3_2125191577001771008",
+          "start": 45,
+          "url": "https://t.co/eIIdinPFFx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125507690101457122",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2125191577001771008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18978
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125191581414121768",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Nullyekk: No samsung i will not say that https://t.co/eIIdinPFFx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 684,
+        "media_key": "3_2125191577001771008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4yesLXwAA_Sgp.jpg",
+        "width": 1370
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125191577001771008"
+          ],
+          "media_source_tweet_id": [
+            "2125191581414121768"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1174344555111469057",
+              "name": "Samsung Indonesia"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10045298641",
+              "name": "Samsung USA"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          }
+        ],
+        "conversation_id": "2125507690101457122",
+        "created_at": "2026-11-25T08:31:38.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:31:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125507690101457122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1850984295143198720",
+              "start": 3,
+              "username": "Nullyekk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eIIdinPFFx",
+              "end": 68,
+              "expanded_url": "https://x.com/Nullyekk/status/2125191581414121768/photo/1",
+              "media_key": "3_2125191577001771008",
+              "start": 45,
+              "url": "https://t.co/eIIdinPFFx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125507690101457122",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125191577001771008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18978
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125191581414121768",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Nullyekk: No samsung i will not say that https://t.co/eIIdinPFFx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125191577001771008"
+          ]
+        },
+        "author_id": "1850984295143198720",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1174344555111469057",
+              "name": "Samsung Indonesia"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10045298641",
+              "name": "Samsung USA"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          }
+        ],
+        "conversation_id": "2125191581414121768",
+        "created_at": "2026-11-24T11:35:31.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T12:35:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125191581414121768"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eIIdinPFFx",
+              "end": 54,
+              "expanded_url": "https://x.com/Nullyekk/status/2125191581414121768/photo/1",
+              "media_key": "3_2125191577001771008",
+              "start": 31,
+              "url": "https://t.co/eIIdinPFFx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125191581414121768",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125191577001771008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6493,
+          "impression_count": 1247440,
+          "like_count": 159796,
+          "quote_count": 393,
+          "reply_count": 173,
+          "retweet_count": 18978
+        },
+        "reply_settings": "everyone",
+        "text": "No samsung i will not say that https://t.co/eIIdinPFFx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2125507690101457122",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1327,
+          "following_count": 1144,
+          "like_count": 32252,
+          "listed_count": 1,
+          "media_count": 516,
+          "tweet_count": 5168
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-28T19:34:32.000Z",
+        "description": "✩ She/they\n✯ 🇱🇻\n✩ 19yo\n✯ I draw sometimes",
+        "id": "1850984295143198720",
+        "is_identity_verified": false,
+        "location": "ʸᵒᵘʳ ᵐᵒᵐ",
+        "most_recent_tweet_id": "2125491224123474320",
+        "name": "yekk",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850984295143198720/1794496102",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120895988885770240/M9jP0lN-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 193,
+          "like_count": 169968,
+          "listed_count": 0,
+          "media_count": 58,
+          "tweet_count": 760
+        },
+        "url": "",
+        "username": "Nullyekk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

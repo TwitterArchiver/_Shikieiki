@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121332082819403776"
+      ],
+      "media_source_tweet_id": [
+        "2121332710455062926"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121752175244431624",
+    "created_at": "2026-11-14T23:48:33.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T00:48:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121752175244431624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "3307750763",
+          "start": 3,
+          "username": "Kibblesornah"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tOG9vtQLiu",
+          "end": 99,
+          "expanded_url": "https://x.com/Kibblesornah/status/2121332710455062926/video/1",
+          "media_key": "13_2121332082819403776",
+          "start": 76,
+          "url": "https://t.co/tOG9vtQLiu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121752175244431624",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2121332082819403776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121332710455062926",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kibblesornah: Like it or not, this is what peak yandere yuri looks like https://t.co/tOG9vtQLiu"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 90955,
+        "height": 720,
+        "media_key": "13_2121332082819403776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121332082819403776/img/M-de-CvNrHHMxCNk.jpg",
+        "public_metrics": {
+          "view_count": 164562
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121332082819403776/vid/avc1/480x270/xKB0lKRCePx4S-iA.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121332082819403776/vid/avc1/640x360/3Yw253pNv4RjbpwK.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121332082819403776/vid/avc1/1280x720/td2wwmTzP9s1svMV.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121332082819403776/pl/GuT7PbOBH2euQemp.m3u8?tag=14"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121332082819403776"
+          ],
+          "media_source_tweet_id": [
+            "2121332710455062926"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121752175244431624",
+        "created_at": "2026-11-14T23:48:33.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T00:48:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121752175244431624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "3307750763",
+              "start": 3,
+              "username": "Kibblesornah"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tOG9vtQLiu",
+              "end": 99,
+              "expanded_url": "https://x.com/Kibblesornah/status/2121332710455062926/video/1",
+              "media_key": "13_2121332082819403776",
+              "start": 76,
+              "url": "https://t.co/tOG9vtQLiu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121752175244431624",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121332082819403776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121332710455062926",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kibblesornah: Like it or not, this is what peak yandere yuri looks like https://t.co/tOG9vtQLiu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121332082819403776"
+          ]
+        },
+        "author_id": "3307750763",
+        "conversation_id": "2121332710455062926",
+        "created_at": "2026-11-13T20:01:45.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T21:01:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121332710455062926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tOG9vtQLiu",
+              "end": 81,
+              "expanded_url": "https://x.com/Kibblesornah/status/2121332710455062926/video/1",
+              "media_key": "13_2121332082819403776",
+              "start": 58,
+              "url": "https://t.co/tOG9vtQLiu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121332710455062926",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121332082819403776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5339,
+          "impression_count": 245733,
+          "like_count": 13416,
+          "quote_count": 149,
+          "reply_count": 42,
+          "retweet_count": 1164
+        },
+        "reply_settings": "everyone",
+        "text": "Like it or not, this is what peak yandere yuri looks like https://t.co/tOG9vtQLiu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121752175244431624",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1304,
+          "following_count": 1057,
+          "like_count": 30998,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 4854
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-06-04T03:16:18.000Z",
+        "description": "she/her. I read a lot of manga and watch a lot of movies. I am big sis",
+        "id": "3307750763",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2121727298181218407",
+        "name": "erin 🏳️‍⚧️",
+        "pinned_tweet_id": "1040052259235815424",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3307750763/1711901272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010068472152129536/hULegMZ-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 377,
+          "following_count": 337,
+          "like_count": 16072,
+          "listed_count": 0,
+          "media_count": 320,
+          "tweet_count": 2936
+        },
+        "url": "",
+        "username": "Kibblesornah",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

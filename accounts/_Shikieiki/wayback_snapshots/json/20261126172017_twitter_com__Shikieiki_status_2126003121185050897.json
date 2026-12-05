@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125675522155802624"
+      ],
+      "media_source_tweet_id": [
+        "2125675529714246114"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2126003121185050897",
+    "created_at": "2026-11-26T17:20:17.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T18:20:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126003121185050897"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2056915335463280640",
+          "start": 3,
+          "username": "latroid"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8RmarJOfUp",
+          "end": 36,
+          "expanded_url": "https://x.com/latroid/status/2125675529714246114/photo/1",
+          "media_key": "3_2125675522155802624",
+          "start": 13,
+          "url": "https://t.co/8RmarJOfUp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126003121185050897",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125675522155802624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 105
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125675529714246114",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @latroid: https://t.co/8RmarJOfUp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2125675522155802624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_qoAXW8AAfpR5.png",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125675522155802624"
+          ],
+          "media_source_tweet_id": [
+            "2125675529714246114"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2126003121185050897",
+        "created_at": "2026-11-26T17:20:17.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126003121185050897"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2056915335463280640",
+              "start": 3,
+              "username": "latroid"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8RmarJOfUp",
+              "end": 36,
+              "expanded_url": "https://x.com/latroid/status/2125675529714246114/photo/1",
+              "media_key": "3_2125675522155802624",
+              "start": 13,
+              "url": "https://t.co/8RmarJOfUp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126003121185050897",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125675522155802624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 105
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125675529714246114",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @latroid: https://t.co/8RmarJOfUp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125675522155802624"
+          ]
+        },
+        "author_id": "2056915335463280640",
+        "conversation_id": "2125675529714246114",
+        "created_at": "2026-11-25T19:38:34.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T20:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125675529714246114"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8RmarJOfUp",
+              "end": 23,
+              "expanded_url": "https://x.com/latroid/status/2125675529714246114/photo/1",
+              "media_key": "3_2125675522155802624",
+              "start": 0,
+              "url": "https://t.co/8RmarJOfUp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125675529714246114",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125675522155802624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 3515,
+          "like_count": 466,
+          "quote_count": 6,
+          "reply_count": 0,
+          "retweet_count": 105
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/8RmarJOfUp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2126003121185050897",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1337,
+          "following_count": 1153,
+          "like_count": 32466,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5219
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-20T01:50:27.000Z",
+        "description": "The beauty you've inflicted is always in its action.\n🐇🍓",
+        "id": "2056915335463280640",
+        "is_identity_verified": false,
+        "location": "18 ~ 💗 (eng/esp) (⁠≧⁠▽⁠≦⁠)",
+        "most_recent_tweet_id": "2125989936167854384",
+        "name": "chocomint (⁠≧⁠▽⁠≦⁠)",
+        "pinned_tweet_id": "2085401103097553186",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2056915335463280640/1795022422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123103896654561280/UUwPMXGW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2452,
+          "following_count": 997,
+          "like_count": 31653,
+          "listed_count": 10,
+          "media_count": 556,
+          "tweet_count": 4772
+        },
+        "url": "",
+        "username": "latroid",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

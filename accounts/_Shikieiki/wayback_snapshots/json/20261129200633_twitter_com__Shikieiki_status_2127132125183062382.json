@@ -1,0 +1,532 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126763347752472576"
+      ],
+      "media_source_tweet_id": [
+        "2126763353980989589"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2127132125183062382",
+    "created_at": "2026-11-29T20:06:33.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T21:06:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127132125183062382"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 17,
+          "tag": "まどマギ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1230146644647133185",
+          "start": 3,
+          "username": "Dotori_prsk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3FxxrRUIqJ",
+          "end": 62,
+          "expanded_url": "https://x.com/Dotori_prsk/status/2126763353980989589/photo/1",
+          "media_key": "3_2126763347752472576",
+          "start": 39,
+          "url": "https://t.co/3FxxrRUIqJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127132125183062382",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2126763347752472576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 204
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126763353980989589",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dotori_prsk: #まどマギ 안경호무는 얼마나 아름다운가 https://t.co/3FxxrRUIqJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1500,
+        "media_key": "3_2126763347752472576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPH_ygbUAAiMsM.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1500,
+        "media_key": "3_2126763347735646208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPH_ycakAAV4l6.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126763347752472576"
+          ],
+          "media_source_tweet_id": [
+            "2126763353980989589"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127132125183062382",
+        "created_at": "2026-11-29T20:06:33.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:06:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127132125183062382"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "まどマギ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1230146644647133185",
+              "start": 3,
+              "username": "Dotori_prsk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3FxxrRUIqJ",
+              "end": 62,
+              "expanded_url": "https://x.com/Dotori_prsk/status/2126763353980989589/photo/1",
+              "media_key": "3_2126763347752472576",
+              "start": 39,
+              "url": "https://t.co/3FxxrRUIqJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127132125183062382",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126763347752472576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 204
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126763353980989589",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dotori_prsk: #まどマギ 안경호무는 얼마나 아름다운가 https://t.co/3FxxrRUIqJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126763347752472576",
+            "3_2126763347735646208"
+          ]
+        },
+        "author_id": "1230146644647133185",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2126763353980989589",
+        "created_at": "2026-11-28T19:41:11.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T20:41:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126763353980989589"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "まどマギ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3FxxrRUIqJ",
+              "end": 45,
+              "expanded_url": "https://x.com/Dotori_prsk/status/2126763353980989589/photo/1",
+              "media_key": "3_2126763347752472576",
+              "start": 22,
+              "url": "https://t.co/3FxxrRUIqJ"
+            },
+            {
+              "display_url": "pic.x.com/3FxxrRUIqJ",
+              "end": 45,
+              "expanded_url": "https://x.com/Dotori_prsk/status/2126763353980989589/photo/2",
+              "media_key": "3_2126763347735646208",
+              "start": 22,
+              "url": "https://t.co/3FxxrRUIqJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126763353980989589",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2126763347752472576"
+          },
+          {
+            "media_key": "3_2126763347735646208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 6990,
+          "like_count": 944,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 204
+        },
+        "reply_settings": "everyone",
+        "text": "#まどマギ 안경호무는 얼마나 아름다운가 https://t.co/3FxxrRUIqJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127132125183062382",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1179,
+          "like_count": 32686,
+          "listed_count": 1,
+          "media_count": 517,
+          "tweet_count": 5291
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-19T15:06:37.000Z",
+        "description": "prsk 니고위주 | 일섭스포 주의 | 잡다함",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/ko/dongguri",
+                "end": 23,
+                "expanded_url": "https://lit.link/ko/dongguri",
+                "start": 0,
+                "url": "https://t.co/DTPGaB2Urj"
+              }
+            ]
+          }
+        },
+        "id": "1230146644647133185",
+        "is_identity_verified": false,
+        "location": "↑どんぐり| 日本語ok",
+        "most_recent_tweet_id": "2126763353980989589",
+        "name": "동구리",
+        "pinned_tweet_id": "1956065835627503758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1230146644647133185/1761222183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951469205100044294/9xyIPb1H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 410,
+          "following_count": 46,
+          "like_count": 2911,
+          "listed_count": 0,
+          "media_count": 59,
+          "tweet_count": 1977
+        },
+        "url": "https://t.co/DTPGaB2Urj",
+        "username": "Dotori_prsk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

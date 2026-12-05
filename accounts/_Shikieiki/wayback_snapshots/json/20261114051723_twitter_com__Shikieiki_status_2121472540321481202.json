@@ -1,0 +1,1375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121035746723151872",
+        "3_2121035764435685376",
+        "3_2121037038417793024",
+        "3_2121037050493231104",
+        "3_2121037059888443392",
+        "3_2121037074514034688",
+        "3_2121037086643851264",
+        "3_2121037207876108288",
+        "3_2121037220974915584",
+        "3_2121037236858716160",
+        "3_2121037250494357504",
+        "3_2121037254680252416",
+        "3_2121037265522532352",
+        "3_2121037277245702144",
+        "3_2121037292584177664",
+        "3_2121037297227333632",
+        "3_2121037305888608256",
+        "3_2121037311504719872",
+        "3_2121037316751867904",
+        "3_2121037333453590532"
+      ],
+      "media_source_tweet_id": [
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501",
+        "2121037843397001501"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1683514315146420225",
+          "name": "X - the everything app"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2121472540321481202",
+    "created_at": "2026-11-14T05:17:23.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T06:17:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121472540321481202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2329688792",
+          "start": 3,
+          "username": "Kareshy_Oruta"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/1",
+          "media_key": "3_2121035746723151872",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/2",
+          "media_key": "3_2121035764435685376",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/3",
+          "media_key": "3_2121037038417793024",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/4",
+          "media_key": "3_2121037050493231104",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/5",
+          "media_key": "3_2121037059888443392",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/6",
+          "media_key": "3_2121037074514034688",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/7",
+          "media_key": "3_2121037086643851264",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/8",
+          "media_key": "3_2121037207876108288",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/9",
+          "media_key": "3_2121037220974915584",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/10",
+          "media_key": "3_2121037236858716160",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/11",
+          "media_key": "3_2121037250494357504",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/12",
+          "media_key": "3_2121037254680252416",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/13",
+          "media_key": "3_2121037265522532352",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/14",
+          "media_key": "3_2121037277245702144",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/15",
+          "media_key": "3_2121037292584177664",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/16",
+          "media_key": "3_2121037297227333632",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/17",
+          "media_key": "3_2121037305888608256",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/18",
+          "media_key": "3_2121037311504719872",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/19",
+          "media_key": "3_2121037316751867904",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        },
+        {
+          "display_url": "pic.x.com/nOTHqOjsrH",
+          "end": 58,
+          "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/20",
+          "media_key": "3_2121037333453590532",
+          "start": 35,
+          "url": "https://t.co/nOTHqOjsrH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121472540321481202",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2121035746723151872"
+      },
+      {
+        "media_key": "3_2121035764435685376"
+      },
+      {
+        "media_key": "3_2121037038417793024"
+      },
+      {
+        "media_key": "3_2121037050493231104"
+      },
+      {
+        "media_key": "3_2121037059888443392"
+      },
+      {
+        "media_key": "3_2121037074514034688"
+      },
+      {
+        "media_key": "3_2121037086643851264"
+      },
+      {
+        "media_key": "3_2121037207876108288"
+      },
+      {
+        "media_key": "3_2121037220974915584"
+      },
+      {
+        "media_key": "3_2121037236858716160"
+      },
+      {
+        "media_key": "3_2121037250494357504"
+      },
+      {
+        "media_key": "3_2121037254680252416"
+      },
+      {
+        "media_key": "3_2121037265522532352"
+      },
+      {
+        "media_key": "3_2121037277245702144"
+      },
+      {
+        "media_key": "3_2121037292584177664"
+      },
+      {
+        "media_key": "3_2121037297227333632"
+      },
+      {
+        "media_key": "3_2121037305888608256"
+      },
+      {
+        "media_key": "3_2121037311504719872"
+      },
+      {
+        "media_key": "3_2121037316751867904"
+      },
+      {
+        "media_key": "3_2121037333453590532"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121037843397001501",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kareshy_Oruta: IT'S CHRIS TIME https://t.co/nOTHqOjsrH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 960,
+        "media_key": "3_2121035746723151872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9uxh9WwAA13B4.jpg",
+        "width": 960
+      },
+      {
+        "height": 811,
+        "media_key": "3_2121035764435685376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9uyj8WkAAzzfa.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037038417793024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9v8t5W0AA1zCk.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037050493231104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9v9a4XYAAE0ZE.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037059888443392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9v994W8AA8Z7p.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037074514034688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9v-0XXwAARb7N.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037086643851264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9v_hjWEAAiqWT.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037207876108288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wGlLXgAAeL-T.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037220974915584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wHV-XcAA2Crr.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037236858716160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wIRJXAAAjIC0.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037250494357504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wJD8WYAAjWdg.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037254680252416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wJTiWEAA6H7P.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037265522532352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wJ77WIAA-DZz.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037277245702144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wKnmXgAAhai9.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037292584177664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wLgvWEAAvbok.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037297227333632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wLyCXAAA1rF4.jpg",
+        "width": 1920
+      },
+      {
+        "height": 720,
+        "media_key": "3_2121037305888608256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wMSTXkAAiT_L.jpg",
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "3_2121037311504719872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wMnOWoAAMNCZ.jpg",
+        "width": 1280
+      },
+      {
+        "height": 720,
+        "media_key": "3_2121037316751867904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wM6xXwAAvfXX.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2121037333453590532",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW9wN4_X0AQt7qT.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121035746723151872",
+            "3_2121035764435685376",
+            "3_2121037038417793024",
+            "3_2121037050493231104",
+            "3_2121037059888443392",
+            "3_2121037074514034688",
+            "3_2121037086643851264",
+            "3_2121037207876108288",
+            "3_2121037220974915584",
+            "3_2121037236858716160",
+            "3_2121037250494357504",
+            "3_2121037254680252416",
+            "3_2121037265522532352",
+            "3_2121037277245702144",
+            "3_2121037292584177664",
+            "3_2121037297227333632",
+            "3_2121037305888608256",
+            "3_2121037311504719872",
+            "3_2121037316751867904",
+            "3_2121037333453590532"
+          ],
+          "media_source_tweet_id": [
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501",
+            "2121037843397001501"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1683514315146420225",
+              "name": "X - the everything app"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2121472540321481202",
+        "created_at": "2026-11-14T05:17:23.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T06:17:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121472540321481202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2329688792",
+              "start": 3,
+              "username": "Kareshy_Oruta"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/1",
+              "media_key": "3_2121035746723151872",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/2",
+              "media_key": "3_2121035764435685376",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/3",
+              "media_key": "3_2121037038417793024",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/4",
+              "media_key": "3_2121037050493231104",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/5",
+              "media_key": "3_2121037059888443392",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/6",
+              "media_key": "3_2121037074514034688",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/7",
+              "media_key": "3_2121037086643851264",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/8",
+              "media_key": "3_2121037207876108288",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/9",
+              "media_key": "3_2121037220974915584",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/10",
+              "media_key": "3_2121037236858716160",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/11",
+              "media_key": "3_2121037250494357504",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/12",
+              "media_key": "3_2121037254680252416",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/13",
+              "media_key": "3_2121037265522532352",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/14",
+              "media_key": "3_2121037277245702144",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/15",
+              "media_key": "3_2121037292584177664",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/16",
+              "media_key": "3_2121037297227333632",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/17",
+              "media_key": "3_2121037305888608256",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/18",
+              "media_key": "3_2121037311504719872",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/19",
+              "media_key": "3_2121037316751867904",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 58,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/20",
+              "media_key": "3_2121037333453590532",
+              "start": 35,
+              "url": "https://t.co/nOTHqOjsrH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121472540321481202",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121035746723151872"
+          },
+          {
+            "media_key": "3_2121035764435685376"
+          },
+          {
+            "media_key": "3_2121037038417793024"
+          },
+          {
+            "media_key": "3_2121037050493231104"
+          },
+          {
+            "media_key": "3_2121037059888443392"
+          },
+          {
+            "media_key": "3_2121037074514034688"
+          },
+          {
+            "media_key": "3_2121037086643851264"
+          },
+          {
+            "media_key": "3_2121037207876108288"
+          },
+          {
+            "media_key": "3_2121037220974915584"
+          },
+          {
+            "media_key": "3_2121037236858716160"
+          },
+          {
+            "media_key": "3_2121037250494357504"
+          },
+          {
+            "media_key": "3_2121037254680252416"
+          },
+          {
+            "media_key": "3_2121037265522532352"
+          },
+          {
+            "media_key": "3_2121037277245702144"
+          },
+          {
+            "media_key": "3_2121037292584177664"
+          },
+          {
+            "media_key": "3_2121037297227333632"
+          },
+          {
+            "media_key": "3_2121037305888608256"
+          },
+          {
+            "media_key": "3_2121037311504719872"
+          },
+          {
+            "media_key": "3_2121037316751867904"
+          },
+          {
+            "media_key": "3_2121037333453590532"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121037843397001501",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kareshy_Oruta: IT'S CHRIS TIME https://t.co/nOTHqOjsrH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121035746723151872",
+            "3_2121035764435685376",
+            "3_2121037038417793024",
+            "3_2121037050493231104",
+            "3_2121037059888443392",
+            "3_2121037074514034688",
+            "3_2121037086643851264",
+            "3_2121037207876108288",
+            "3_2121037220974915584",
+            "3_2121037236858716160",
+            "3_2121037250494357504",
+            "3_2121037254680252416",
+            "3_2121037265522532352",
+            "3_2121037277245702144",
+            "3_2121037292584177664",
+            "3_2121037297227333632",
+            "3_2121037305888608256",
+            "3_2121037311504719872",
+            "3_2121037316751867904",
+            "3_2121037333453590532"
+          ]
+        },
+        "author_id": "2329688792",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1683514315146420225",
+              "name": "X - the everything app"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2121037843397001501",
+        "created_at": "2026-11-13T00:30:03.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T01:30:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121037843397001501"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/1",
+              "media_key": "3_2121035746723151872",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/2",
+              "media_key": "3_2121035764435685376",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/3",
+              "media_key": "3_2121037038417793024",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/4",
+              "media_key": "3_2121037050493231104",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/5",
+              "media_key": "3_2121037059888443392",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/6",
+              "media_key": "3_2121037074514034688",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/7",
+              "media_key": "3_2121037086643851264",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/8",
+              "media_key": "3_2121037207876108288",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/9",
+              "media_key": "3_2121037220974915584",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/10",
+              "media_key": "3_2121037236858716160",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/11",
+              "media_key": "3_2121037250494357504",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/12",
+              "media_key": "3_2121037254680252416",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/13",
+              "media_key": "3_2121037265522532352",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/14",
+              "media_key": "3_2121037277245702144",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/15",
+              "media_key": "3_2121037292584177664",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/16",
+              "media_key": "3_2121037297227333632",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/17",
+              "media_key": "3_2121037305888608256",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/18",
+              "media_key": "3_2121037311504719872",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/19",
+              "media_key": "3_2121037316751867904",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "pic.x.com/nOTHqOjsrH",
+              "end": 39,
+              "expanded_url": "https://x.com/Kareshy_Oruta/status/2121037843397001501/photo/20",
+              "media_key": "3_2121037333453590532",
+              "start": 16,
+              "url": "https://t.co/nOTHqOjsrH"
+            },
+            {
+              "display_url": "x.com/PopCrave/statu…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/PopCrave/status/2120973454866543042",
+              "start": 40,
+              "url": "https://t.co/3MzKaWHOzo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121037843397001501",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121035746723151872"
+          },
+          {
+            "media_key": "3_2121035764435685376"
+          },
+          {
+            "media_key": "3_2121037038417793024"
+          },
+          {
+            "media_key": "3_2121037050493231104"
+          },
+          {
+            "media_key": "3_2121037059888443392"
+          },
+          {
+            "media_key": "3_2121037074514034688"
+          },
+          {
+            "media_key": "3_2121037086643851264"
+          },
+          {
+            "media_key": "3_2121037207876108288"
+          },
+          {
+            "media_key": "3_2121037220974915584"
+          },
+          {
+            "media_key": "3_2121037236858716160"
+          },
+          {
+            "media_key": "3_2121037250494357504"
+          },
+          {
+            "media_key": "3_2121037254680252416"
+          },
+          {
+            "media_key": "3_2121037265522532352"
+          },
+          {
+            "media_key": "3_2121037277245702144"
+          },
+          {
+            "media_key": "3_2121037292584177664"
+          },
+          {
+            "media_key": "3_2121037297227333632"
+          },
+          {
+            "media_key": "3_2121037305888608256"
+          },
+          {
+            "media_key": "3_2121037311504719872"
+          },
+          {
+            "media_key": "3_2121037316751867904"
+          },
+          {
+            "media_key": "3_2121037333453590532"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 8797,
+          "like_count": 546,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120973454866543042",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "IT'S CHRIS TIME https://t.co/nOTHqOjsrH https://t.co/3MzKaWHOzo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121472540321481202",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1303,
+          "following_count": 1044,
+          "like_count": 30758,
+          "listed_count": 1,
+          "media_count": 509,
+          "tweet_count": 4825
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-02-06T03:06:28.000Z",
+        "description": "Type-moon & Symphogear fanboy. He/Him. Bi. https://t.co/g6hd7G8bbi\nNo minors, no whiners. 🔞\nPfp, Header, & Being lovable/amazing: @Axiermundi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 130,
+                "username": "Axiermundi"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tellonym.me/Kareshy",
+                "end": 66,
+                "expanded_url": "https://tellonym.me/Kareshy",
+                "start": 43,
+                "url": "https://t.co/g6hd7G8bbi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kareshy.bsky.social",
+                "end": 23,
+                "expanded_url": "http://kareshy.bsky.social",
+                "start": 0,
+                "url": "https://t.co/uiGbBSa95O"
+              }
+            ]
+          }
+        },
+        "id": "2329688792",
+        "is_identity_verified": false,
+        "location": "Obsessing",
+        "most_recent_tweet_id": "2121413047663153546",
+        "name": "Kareshy 💘🌹🔥❌𓆩♡𓆪",
+        "pinned_tweet_id": "1561345045562855425",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2329688792/1754173290",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102581900451749888/AVNuwqXY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 956,
+          "following_count": 181,
+          "like_count": 213120,
+          "listed_count": 3,
+          "media_count": 34125,
+          "tweet_count": 389325
+        },
+        "url": "https://t.co/uiGbBSa95O",
+        "username": "Kareshy_Oruta",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_1722227655205085184"
+      ],
+      "media_source_tweet_id": [
+        "1722227668505301426"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089731543006613504",
+          "name": "test (us,en)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2089732538029793280",
+          "name": "test (other,en)"
+        }
+      }
+    ],
+    "conversation_id": "2126138583501386201",
+    "created_at": "2026-11-27T02:18:34.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T03:18:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126138583501386201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1363081997841797127",
+          "start": 3,
+          "username": "utyumi2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/r3jVOoKypH",
+          "end": 42,
+          "expanded_url": "https://x.com/utyumi2/status/1722227668505301426/photo/1",
+          "media_key": "16_1722227655205085184",
+          "start": 19,
+          "url": "https://t.co/r3jVOoKypH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126138583501386201",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "16_1722227655205085184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 197
+    },
+    "referenced_tweets": [
+      {
+        "id": "1722227668505301426",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @utyumi2: test. https://t.co/r3jVOoKypH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1318,
+        "media_key": "16_1722227655205085184",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/F-aU7XraYAA13p1.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/F-aU7XraYAA13p1.mp4"
+          }
+        ],
+        "width": 1982
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_1722227655205085184"
+          ],
+          "media_source_tweet_id": [
+            "1722227668505301426"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2126138583501386201",
+        "created_at": "2026-11-27T02:18:34.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:18:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126138583501386201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1363081997841797127",
+              "start": 3,
+              "username": "utyumi2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/r3jVOoKypH",
+              "end": 42,
+              "expanded_url": "https://x.com/utyumi2/status/1722227668505301426/photo/1",
+              "media_key": "16_1722227655205085184",
+              "start": 19,
+              "url": "https://t.co/r3jVOoKypH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126138583501386201",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_1722227655205085184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 197
+        },
+        "referenced_tweets": [
+          {
+            "id": "1722227668505301426",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @utyumi2: test. https://t.co/r3jVOoKypH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_1722227655205085184"
+          ]
+        },
+        "author_id": "1363081997841797127",
+        "conversation_id": "1722227668505301426",
+        "created_at": "2023-11-08T12:20:48.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2023-11-08T13:20:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1722227668505301426"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r3jVOoKypH",
+              "end": 29,
+              "expanded_url": "https://x.com/utyumi2/status/1722227668505301426/photo/1",
+              "media_key": "16_1722227655205085184",
+              "start": 6,
+              "url": "https://t.co/r3jVOoKypH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1722227668505301426",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_1722227655205085184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 10483,
+          "like_count": 465,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 197
+        },
+        "reply_settings": "everyone",
+        "text": "test. https://t.co/r3jVOoKypH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2126138583501386201",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1346,
+          "following_count": 1155,
+          "like_count": 32513,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5228
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-20T11:04:19.000Z",
+        "description": "宇宙人｜低浮",
+        "id": "1363081997841797127",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2059329151807713367",
+        "name": "ウチュミ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363081997841797127/1775409647",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051678970245255168/tzk6taPH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 144,
+          "like_count": 4227,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "utyumi2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117655985930002432"
+      ],
+      "media_source_tweet_id": [
+        "2117655996403163521"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2117817156083831091",
+    "created_at": "2026-11-04T03:12:11.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T04:12:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117817156083831091"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 11,
+          "tag": "MadokaMagica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1963366435507314688",
+          "start": 3,
+          "username": "bjixd"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Vvb760DcZD",
+          "end": 48,
+          "expanded_url": "https://x.com/bjixd/status/2117655996403163521/photo/1",
+          "media_key": "3_2117655985930002432",
+          "start": 25,
+          "url": "https://t.co/Vvb760DcZD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117817156083831091",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2117655985930002432"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117655996403163521",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bjixd: #MadokaMagica https://t.co/Vvb760DcZD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2117655985930002432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWNs5j3WYAA_Pdi.jpg",
+        "width": 3686
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117655985930002432"
+          ],
+          "media_source_tweet_id": [
+            "2117655996403163521"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2117817156083831091",
+        "created_at": "2026-11-04T03:12:11.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:12:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117817156083831091"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 11,
+              "tag": "MadokaMagica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1963366435507314688",
+              "start": 3,
+              "username": "bjixd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vvb760DcZD",
+              "end": 48,
+              "expanded_url": "https://x.com/bjixd/status/2117655996403163521/photo/1",
+              "media_key": "3_2117655985930002432",
+              "start": 25,
+              "url": "https://t.co/Vvb760DcZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117817156083831091",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117655985930002432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117655996403163521",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bjixd: #MadokaMagica https://t.co/Vvb760DcZD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117655985930002432"
+          ]
+        },
+        "author_id": "1963366435507314688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2117655996403163521",
+        "created_at": "2026-11-03T16:31:48.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:31:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117655996403163521"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "MadokaMagica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Vvb760DcZD",
+              "end": 37,
+              "expanded_url": "https://x.com/bjixd/status/2117655996403163521/photo/1",
+              "media_key": "3_2117655985930002432",
+              "start": 14,
+              "url": "https://t.co/Vvb760DcZD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117655996403163521",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117655985930002432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 524,
+          "like_count": 72,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "#MadokaMagica https://t.co/Vvb760DcZD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2117817156083831091",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1252,
+          "following_count": 1001,
+          "like_count": 29687,
+          "listed_count": 0,
+          "media_count": 503,
+          "tweet_count": 4638
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-03T22:20:23.000Z",
+        "description": "hi! Im bj, new artist here!  \nRU/ENG(conversational)\nemail: bjd25214@gmail.com \nvgen: https://t.co/dAGrpEckpT tiktok: https://t.co/VBGEYdgb1g\nds: kokos08972",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "vgen.co/bjileee",
+                "end": 109,
+                "expanded_url": "https://vgen.co/bjileee",
+                "start": 86,
+                "url": "https://t.co/dAGrpEckpT"
+              },
+              {
+                "display_url": "tiktok.com/@bj.ile",
+                "end": 141,
+                "expanded_url": "http://tiktok.com/@bj.ile",
+                "start": 118,
+                "url": "https://t.co/VBGEYdgb1g"
+              }
+            ]
+          }
+        },
+        "id": "1963366435507314688",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117655996403163521",
+        "name": "bj",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1963366435507314688/1774801653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038291147261399041/8UAcbxmK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 252,
+          "following_count": 9,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "bjixd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

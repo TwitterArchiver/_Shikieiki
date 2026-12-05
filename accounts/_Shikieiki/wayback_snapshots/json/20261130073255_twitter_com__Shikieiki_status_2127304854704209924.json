@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127286993595830273"
+      ],
+      "media_source_tweet_id": [
+        "2127287054702907840"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2127304854704209924",
+    "created_at": "2026-11-30T07:32:55.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T08:32:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127304854704209924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "158238674",
+          "start": 3,
+          "username": "psfxart"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/16I8V3b5xo",
+          "end": 36,
+          "expanded_url": "https://x.com/psfxart/status/2127287054702907840/photo/1",
+          "media_key": "3_2127286993595830273",
+          "start": 13,
+          "url": "https://t.co/16I8V3b5xo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127304854704209924",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2127286993595830273"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127287054702907840",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @psfxart: https://t.co/16I8V3b5xo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127286993595830273",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWkP_SWkAEmT7o.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127286993595830273"
+          ],
+          "media_source_tweet_id": [
+            "2127287054702907840"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2127304854704209924",
+        "created_at": "2026-11-30T07:32:55.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:32:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127304854704209924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "158238674",
+              "start": 3,
+              "username": "psfxart"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/16I8V3b5xo",
+              "end": 36,
+              "expanded_url": "https://x.com/psfxart/status/2127287054702907840/photo/1",
+              "media_key": "3_2127286993595830273",
+              "start": 13,
+              "url": "https://t.co/16I8V3b5xo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127304854704209924",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2127286993595830273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127287054702907840",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @psfxart: https://t.co/16I8V3b5xo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127286993595830273"
+          ]
+        },
+        "author_id": "158238674",
+        "conversation_id": "2127287054702907840",
+        "created_at": "2026-11-30T06:22:11.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:22:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127287054702907840"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/16I8V3b5xo",
+              "end": 23,
+              "expanded_url": "https://x.com/psfxart/status/2127287054702907840/photo/1",
+              "media_key": "3_2127286993595830273",
+              "start": 0,
+              "url": "https://t.co/16I8V3b5xo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127287054702907840",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2127286993595830273"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 120,
+          "impression_count": 5733,
+          "like_count": 905,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/16I8V3b5xo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127304854704209924",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1344,
+          "following_count": 1218,
+          "like_count": 32853,
+          "listed_count": 1,
+          "media_count": 517,
+          "tweet_count": 5359
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-22T04:13:24.000Z",
+        "description": "🔞 @psfx_sideb mainly pjsk, multifandom\ngenshin, wuwa, hsr, zzz, umamusume, bandori, anime & manga",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "psfx_sideb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "psfx.carrd.co",
+                "end": 23,
+                "expanded_url": "https://psfx.carrd.co/",
+                "start": 0,
+                "url": "https://t.co/ESUfevItyA"
+              }
+            ]
+          }
+        },
+        "id": "158238674",
+        "is_identity_verified": false,
+        "location": "🍵🎧",
+        "most_recent_tweet_id": "2127287054702907840",
+        "name": "psfx",
+        "pinned_tweet_id": "1959971363059614103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/158238674/1775973153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2031901948664778754/Ok8qzibf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8390,
+          "following_count": 120,
+          "like_count": 13931,
+          "listed_count": 30,
+          "media_count": 180,
+          "tweet_count": 312
+        },
+        "url": "https://t.co/ESUfevItyA",
+        "username": "psfxart",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

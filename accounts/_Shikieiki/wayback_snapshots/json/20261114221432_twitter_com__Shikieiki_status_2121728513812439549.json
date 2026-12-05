@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121588737822040064"
+      ],
+      "media_source_tweet_id": [
+        "2121588824434467089"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121728513812439549",
+    "created_at": "2026-11-14T22:14:32.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T23:14:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121728513812439549"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "924982750888599553",
+          "start": 3,
+          "username": "gemini_975"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2rPO6eTmNn",
+          "end": 50,
+          "expanded_url": "https://x.com/gemini_975/status/2121588824434467089/video/1",
+          "media_key": "13_2121588737822040064",
+          "start": 27,
+          "url": "https://t.co/2rPO6eTmNn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121728513812439549",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121588737822040064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 145
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121588824434467089",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gemini_975: 这个做得太厉害了。。 https://t.co/2rPO6eTmNn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13666,
+        "height": 1280,
+        "media_key": "13_2121588737822040064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121588737822040064/img/OiR5UkDcgSoe7n5p.jpg",
+        "public_metrics": {
+          "view_count": 7138
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121588737822040064/vid/avc1/320x568/RvWG1Ze1GQUQFEA1.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121588737822040064/vid/avc1/480x852/K9Q1rTNF7VfAwSZq.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121588737822040064/vid/avc1/720x1280/FotDSGuHCKa4s_UI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121588737822040064/pl/Ov_bxHPjxorKcSco.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121588737822040064"
+          ],
+          "media_source_tweet_id": [
+            "2121588824434467089"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121728513812439549",
+        "created_at": "2026-11-14T22:14:32.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:14:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121728513812439549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "924982750888599553",
+              "start": 3,
+              "username": "gemini_975"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2rPO6eTmNn",
+              "end": 50,
+              "expanded_url": "https://x.com/gemini_975/status/2121588824434467089/video/1",
+              "media_key": "13_2121588737822040064",
+              "start": 27,
+              "url": "https://t.co/2rPO6eTmNn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121728513812439549",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121588737822040064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 145
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121588824434467089",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gemini_975: 这个做得太厉害了。。 https://t.co/2rPO6eTmNn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121588737822040064"
+          ]
+        },
+        "author_id": "924982750888599553",
+        "conversation_id": "2121588824434467089",
+        "created_at": "2026-11-14T12:59:27.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:59:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121588824434467089"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2rPO6eTmNn",
+              "end": 34,
+              "expanded_url": "https://x.com/gemini_975/status/2121588824434467089/video/1",
+              "media_key": "13_2121588737822040064",
+              "start": 11,
+              "url": "https://t.co/2rPO6eTmNn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121588824434467089",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121588737822040064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 125,
+          "impression_count": 13486,
+          "like_count": 557,
+          "quote_count": 7,
+          "reply_count": 9,
+          "retweet_count": 145
+        },
+        "reply_settings": "everyone",
+        "text": "这个做得太厉害了。。 https://t.co/2rPO6eTmNn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121728513812439549",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1304,
+          "following_count": 1054,
+          "like_count": 30852,
+          "listed_count": 1,
+          "media_count": 509,
+          "tweet_count": 4839
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-30T12:54:07.000Z",
+        "description": "Chinese ｜♀x ♀\n💜💙| Pokémon",
+        "id": "924982750888599553",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121685609941278781",
+        "name": "pengin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/924982750888599553/1792777626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1630812808798670848/ogRY2HRK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 672,
+          "following_count": 164,
+          "like_count": 1316,
+          "listed_count": 2,
+          "media_count": 205,
+          "tweet_count": 649
+        },
+        "url": "",
+        "username": "gemini_975",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

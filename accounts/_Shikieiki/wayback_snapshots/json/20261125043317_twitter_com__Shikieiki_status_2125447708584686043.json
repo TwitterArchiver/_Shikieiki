@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2125447708584686043",
+    "created_at": "2026-11-25T04:33:17.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:33:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125447708584686043"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1893632109618810880",
+          "start": 3,
+          "username": "shuakeposting"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125447708584686043",
+    "lang": "sv",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 566
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125278964776042634",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shuakeposting: killkiss"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2125447708584686043",
+        "created_at": "2026-11-25T04:33:17.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:33:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125447708584686043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1893632109618810880",
+              "start": 3,
+              "username": "shuakeposting"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125447708584686043",
+        "lang": "sv",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 566
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125278964776042634",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shuakeposting: killkiss"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1893632109618810880",
+        "conversation_id": "2125278964776042634",
+        "created_at": "2026-11-24T17:22:45.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:22:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125278964776042634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/softcorecaniba…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/softcorecanibal/status/2125020876689342564",
+              "start": 9,
+              "url": "https://t.co/J3feutLme3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125278964776042634",
+        "lang": "sv",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 66,
+          "impression_count": 20037,
+          "like_count": 2163,
+          "quote_count": 3,
+          "reply_count": 12,
+          "retweet_count": 566
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125020876689342564",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "killkiss https://t.co/J3feutLme3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2125447708584686043",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1324,
+          "following_count": 1121,
+          "like_count": 32004,
+          "listed_count": 1,
+          "media_count": 516,
+          "tweet_count": 5098
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-23T12:06:48.000Z",
+        "description": "aquela amiga que é muito AVE MUJICA",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuakeismo.straw.page",
+                "end": 23,
+                "expanded_url": "https://shuakeismo.straw.page",
+                "start": 0,
+                "url": "https://t.co/TRWsSZxETP"
+              }
+            ]
+          }
+        },
+        "id": "1893632109618810880",
+        "is_identity_verified": false,
+        "location": "she",
+        "most_recent_tweet_id": "2125441958130725190",
+        "name": "mai ✩‧₊˚",
+        "pinned_tweet_id": "2007246978678419773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893632109618810880/1795289767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124223375014772736/lweaYWdo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 623,
+          "like_count": 8929,
+          "listed_count": 9,
+          "media_count": 1168,
+          "tweet_count": 7116
+        },
+        "url": "https://t.co/TRWsSZxETP",
+        "username": "shuakeposting",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120507914637230080"
+      ],
+      "media_source_tweet_id": [
+        "2120508212978073891"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596740190208",
+          "name": "CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596144599042",
+          "name": "Snacks - CPG"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "Pocky (ポッキー)",
+          "id": "1121845553527017472",
+          "name": "Pocky (ポッキー)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+          "id": "109",
+          "name": "Reoccurring Trends"
+        },
+        "entity": {
+          "id": "1323341382753214464",
+          "name": "Pocky & Pretz Day"
+        }
+      }
+    ],
+    "conversation_id": "2120751439526187463",
+    "created_at": "2026-11-12T05:31:59.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T06:31:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120751439526187463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "75007789",
+          "start": 3,
+          "username": "tsukune_k"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dkVES7yB5p",
+          "end": 83,
+          "expanded_url": "https://x.com/tsukune_k/status/2120508212978073891/photo/1",
+          "media_key": "3_2120507914637230080",
+          "start": 60,
+          "url": "https://t.co/dkVES7yB5p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120751439526187463",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120507914637230080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120508212978073891",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tsukune_k: なのはもう寝ちゃったの？\nポッキーゲームしたかったんだけどな…\nな…なのは…寝てるよね？ https://t.co/dkVES7yB5p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 495,
+        "media_key": "3_2120507914637230080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW2OtqNbQAAf_7b.png",
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120507914637230080"
+          ],
+          "media_source_tweet_id": [
+            "2120508212978073891"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596144599042",
+              "name": "Snacks - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Pocky (ポッキー)",
+              "id": "1121845553527017472",
+              "name": "Pocky (ポッキー)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+              "id": "109",
+              "name": "Reoccurring Trends"
+            },
+            "entity": {
+              "id": "1323341382753214464",
+              "name": "Pocky & Pretz Day"
+            }
+          }
+        ],
+        "conversation_id": "2120751439526187463",
+        "created_at": "2026-11-12T05:31:59.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T06:31:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120751439526187463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "75007789",
+              "start": 3,
+              "username": "tsukune_k"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dkVES7yB5p",
+              "end": 83,
+              "expanded_url": "https://x.com/tsukune_k/status/2120508212978073891/photo/1",
+              "media_key": "3_2120507914637230080",
+              "start": 60,
+              "url": "https://t.co/dkVES7yB5p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120751439526187463",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120507914637230080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120508212978073891",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tsukune_k: なのはもう寝ちゃったの？\nポッキーゲームしたかったんだけどな…\nな…なのは…寝てるよね？ https://t.co/dkVES7yB5p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120507914637230080"
+          ]
+        },
+        "author_id": "75007789",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596740190208",
+              "name": "CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596144599042",
+              "name": "Snacks - CPG"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Pocky (ポッキー)",
+              "id": "1121845553527017472",
+              "name": "Pocky (ポッキー)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Twitter generated Trends that occur on a daily, weekly, monthly, or yearly basis such as Monday motivation.",
+              "id": "109",
+              "name": "Reoccurring Trends"
+            },
+            "entity": {
+              "id": "1323341382753214464",
+              "name": "Pocky & Pretz Day"
+            }
+          }
+        ],
+        "conversation_id": "2120508212978073891",
+        "created_at": "2026-11-11T13:25:29.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:25:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120508212978073891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dkVES7yB5p",
+              "end": 68,
+              "expanded_url": "https://x.com/tsukune_k/status/2120508212978073891/photo/1",
+              "media_key": "3_2120507914637230080",
+              "start": 45,
+              "url": "https://t.co/dkVES7yB5p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120508212978073891",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120507914637230080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 1194,
+          "like_count": 131,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "なのはもう寝ちゃったの？\nポッキーゲームしたかったんだけどな…\nな…なのは…寝てるよね？ https://t.co/dkVES7yB5p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2120751439526187463",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1298,
+          "following_count": 1022,
+          "like_count": 30343,
+          "listed_count": 0,
+          "media_count": 506,
+          "tweet_count": 4747
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-09-17T13:10:27.000Z",
+        "description": "メディアバンの為、すべての画像がセンシティブになっています。\n🔞未満の方のフォローはご遠慮ください。\n大都社様より「サド★部！～S女に虐めヌかれ部♪～」単行本発売中\n【Skeb受付中】☞ https://t.co/SwL3PWEg5k \n絵のお仕事はDMにてご相談ください。\nサブ: @Tsukune_K_2nd",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 156,
+                "start": 142,
+                "username": "Tsukune_K_2nd"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@tsukune_k",
+                "end": 117,
+                "expanded_url": "http://skeb.jp/@tsukune_k",
+                "start": 94,
+                "url": "https://t.co/SwL3PWEg5k"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/589",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/589",
+                "start": 0,
+                "url": "https://t.co/eTUhbXaDR2"
+              }
+            ]
+          }
+        },
+        "id": "75007789",
+        "is_identity_verified": false,
+        "location": "グンマー",
+        "most_recent_tweet_id": "2120750653660369053",
+        "name": "杜若つくね",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1739859129890709504/J7xCvEhH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2325,
+          "following_count": 1219,
+          "like_count": 66679,
+          "listed_count": 72,
+          "media_count": 8606,
+          "tweet_count": 274446
+        },
+        "url": "https://t.co/eTUhbXaDR2",
+        "username": "tsukune_k",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

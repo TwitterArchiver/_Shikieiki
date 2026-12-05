@@ -1,0 +1,619 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127521845381562368"
+      ],
+      "media_source_tweet_id": [
+        "2127521860283965831"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2127717968205516924",
+    "created_at": "2026-12-01T10:54:29.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:54:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127717968205516924"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 52,
+          "start": 41,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 58,
+          "start": 53,
+          "tag": "pmmm"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1874147557107974144",
+          "start": 3,
+          "username": "moe_woe27"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WnLHQBeCF7",
+          "end": 82,
+          "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/1",
+          "media_key": "3_2127521845381562368",
+          "start": 59,
+          "url": "https://t.co/WnLHQBeCF7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127717968205516924",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2127521845381562368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127521860283965831",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @moe_woe27: CHESS : Design Decisions \n#魔法少女まどかマギカ #pmmm https://t.co/WnLHQBeCF7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127521845381562368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ52KXaAAAMFyR.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127521845364817920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ52KTagAACkQa.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127521845385805825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ52KYawAEZZB1.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127521845389971456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ52KZaUAAnslL.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127521845390036992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZ52KZbUAAyXO0.jpg",
+        "width": 1448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127521845381562368"
+          ],
+          "media_source_tweet_id": [
+            "2127521860283965831"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127717968205516924",
+        "created_at": "2026-12-01T10:54:29.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:54:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127717968205516924"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 52,
+              "start": 41,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 58,
+              "start": 53,
+              "tag": "pmmm"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1874147557107974144",
+              "start": 3,
+              "username": "moe_woe27"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 82,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/1",
+              "media_key": "3_2127521845381562368",
+              "start": 59,
+              "url": "https://t.co/WnLHQBeCF7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127717968205516924",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127521845381562368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127521860283965831",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @moe_woe27: CHESS : Design Decisions \n#魔法少女まどかマギカ #pmmm https://t.co/WnLHQBeCF7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127521845381562368",
+            "3_2127521845364817920",
+            "3_2127521845385805825",
+            "3_2127521845389971456",
+            "3_2127521845390036992"
+          ]
+        },
+        "author_id": "1874147557107974144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127521860283965831",
+        "created_at": "2026-11-30T21:55:13.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T22:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127521860283965831"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 26,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 43,
+              "start": 38,
+              "tag": "pmmm"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 67,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/1",
+              "media_key": "3_2127521845381562368",
+              "start": 44,
+              "url": "https://t.co/WnLHQBeCF7"
+            },
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 67,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/2",
+              "media_key": "3_2127521845364817920",
+              "start": 44,
+              "url": "https://t.co/WnLHQBeCF7"
+            },
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 67,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/3",
+              "media_key": "3_2127521845385805825",
+              "start": 44,
+              "url": "https://t.co/WnLHQBeCF7"
+            },
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 67,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/4",
+              "media_key": "3_2127521845389971456",
+              "start": 44,
+              "url": "https://t.co/WnLHQBeCF7"
+            },
+            {
+              "display_url": "pic.x.com/WnLHQBeCF7",
+              "end": 67,
+              "expanded_url": "https://x.com/moe_woe27/status/2127521860283965831/photo/5",
+              "media_key": "3_2127521845390036992",
+              "start": 44,
+              "url": "https://t.co/WnLHQBeCF7"
+            },
+            {
+              "display_url": "x.com/moe_woe27/stat…",
+              "end": 91,
+              "expanded_url": "https://twitter.com/moe_woe27/status/2127133211910426995",
+              "start": 68,
+              "url": "https://t.co/u3PTWD5lHC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127521860283965831",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127521845381562368"
+          },
+          {
+            "media_key": "3_2127521845364817920"
+          },
+          {
+            "media_key": "3_2127521845385805825"
+          },
+          {
+            "media_key": "3_2127521845389971456"
+          },
+          {
+            "media_key": "3_2127521845390036992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 3207,
+          "like_count": 235,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127133211910426995",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "CHESS : Design Decisions \n#魔法少女まどかマギカ #pmmm https://t.co/WnLHQBeCF7 https://t.co/u3PTWD5lHC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "你好你好！\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127717968205516924",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1339,
+          "following_count": 1269,
+          "like_count": 33083,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5461
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-31T17:36:38.000Z",
+        "description": "✉️: moewoe27@gmail | 🖌️Commissions via: Vgen or email | ENG | multi fandom | NO REPOSTING without credit thank you 🙏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/moe_woe27",
+                "end": 23,
+                "expanded_url": "https://vgen.co/moe_woe27",
+                "start": 0,
+                "url": "https://t.co/wMdUevyQqE"
+              }
+            ]
+          }
+        },
+        "id": "1874147557107974144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127712617888379108",
+        "name": "Moe",
+        "pinned_tweet_id": "2097724360626954614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874147557107974144/1768548544",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012063662178254853/lHcUM92U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 68,
+          "like_count": 32491,
+          "listed_count": 0,
+          "media_count": 150,
+          "tweet_count": 983
+        },
+        "url": "https://t.co/wMdUevyQqE",
+        "username": "moe_woe27",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

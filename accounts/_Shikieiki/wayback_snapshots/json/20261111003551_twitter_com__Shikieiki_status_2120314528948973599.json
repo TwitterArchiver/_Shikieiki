@@ -1,0 +1,479 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120185928929165312"
+      ],
+      "media_source_tweet_id": [
+        "2120290408945098759"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2120314528948973599",
+    "created_at": "2026-11-11T00:35:51.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:35:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120314528948973599"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 14,
+          "tag": "MadokaMagica"
+        },
+        {
+          "end": 40,
+          "start": 28,
+          "tag": "akemihomura"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2114425395764424704",
+          "start": 3,
+          "username": "sscupids"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oTmo4u2bmM",
+          "end": 64,
+          "expanded_url": "https://x.com/sscupids/status/2120290408945098759/photo/1",
+          "media_key": "3_2120185928929165312",
+          "start": 41,
+          "url": "https://t.co/oTmo4u2bmM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120314528948973599",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120185928929165312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 157
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120290408945098759",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sscupids: #MadokaMagica #akemihomura https://t.co/oTmo4u2bmM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1688,
+        "media_key": "3_2120185928929165312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxp3n-awAA8DvE.jpg",
+        "width": 1404
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120185928929165312"
+          ],
+          "media_source_tweet_id": [
+            "2120290408945098759"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2120314528948973599",
+        "created_at": "2026-11-11T00:35:51.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:35:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120314528948973599"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 14,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 40,
+              "start": 28,
+              "tag": "akemihomura"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2114425395764424704",
+              "start": 3,
+              "username": "sscupids"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oTmo4u2bmM",
+              "end": 64,
+              "expanded_url": "https://x.com/sscupids/status/2120290408945098759/photo/1",
+              "media_key": "3_2120185928929165312",
+              "start": 41,
+              "url": "https://t.co/oTmo4u2bmM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120314528948973599",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120185928929165312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 157
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120290408945098759",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sscupids: #MadokaMagica #akemihomura https://t.co/oTmo4u2bmM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120185928929165312"
+          ]
+        },
+        "author_id": "2114425395764424704",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2120290408945098759",
+        "created_at": "2026-11-10T23:00:01.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T00:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120290408945098759"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 0,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 26,
+              "start": 14,
+              "tag": "akemihomura"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oTmo4u2bmM",
+              "end": 50,
+              "expanded_url": "https://x.com/sscupids/status/2120290408945098759/photo/1",
+              "media_key": "3_2120185928929165312",
+              "start": 27,
+              "url": "https://t.co/oTmo4u2bmM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120290408945098759",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120185928929165312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 3197,
+          "like_count": 736,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 157
+        },
+        "reply_settings": "everyone",
+        "text": "#MadokaMagica #akemihomura https://t.co/oTmo4u2bmM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2120314528948973599",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1294,
+          "following_count": 1015,
+          "like_count": 30138,
+          "listed_count": 0,
+          "media_count": 506,
+          "tweet_count": 4726
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T18:35:34.000Z",
+        "description": "teenage summer dream",
+        "id": "2114425395764424704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120290408945098759",
+        "name": "scupid",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114425395764424704/1793847311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119778413775134720/qUv9VfTu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 5,
+          "like_count": 184,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "sscupids",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

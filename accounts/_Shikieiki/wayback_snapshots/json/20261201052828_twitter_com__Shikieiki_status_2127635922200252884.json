@@ -1,0 +1,556 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127385639809335298"
+      ],
+      "media_source_tweet_id": [
+        "2127385932672414199"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2127635922200252884",
+    "created_at": "2026-12-01T05:28:28.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T06:28:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127635922200252884"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 19,
+          "tag": "今月描いた絵を晒そう"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "945600356842536960",
+          "start": 3,
+          "username": "hazukikun0424"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M9plqzb7rE",
+          "end": 57,
+          "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/1",
+          "media_key": "3_2127385639809335298",
+          "start": 34,
+          "url": "https://t.co/M9plqzb7rE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127635922200252884",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127385639809335298"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 64
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127385932672414199",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hazukikun0424: #今月描いた絵を晒そう\nなの https://t.co/M9plqzb7rE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2500,
+        "media_key": "3_2127385639809335298",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX999EaQAImIPJ.jpg",
+        "width": 1424
+      },
+      {
+        "height": 2500,
+        "media_key": "3_2127385661946867712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX9_PiaMAAKSRV.jpg",
+        "width": 1417
+      },
+      {
+        "height": 2100,
+        "media_key": "3_2127385734294458368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX-DdDa0AA9gpg.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2143,
+        "media_key": "3_2127385783581745152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX-GUqbIAA4B4t.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127385639809335298"
+          ],
+          "media_source_tweet_id": [
+            "2127385932672414199"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2127635922200252884",
+        "created_at": "2026-12-01T05:28:28.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:28:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127635922200252884"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 19,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "945600356842536960",
+              "start": 3,
+              "username": "hazukikun0424"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M9plqzb7rE",
+              "end": 57,
+              "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/1",
+              "media_key": "3_2127385639809335298",
+              "start": 34,
+              "url": "https://t.co/M9plqzb7rE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127635922200252884",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127385639809335298"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127385932672414199",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hazukikun0424: #今月描いた絵を晒そう\nなの https://t.co/M9plqzb7rE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127385639809335298",
+            "3_2127385661946867712",
+            "3_2127385734294458368",
+            "3_2127385783581745152"
+          ]
+        },
+        "author_id": "945600356842536960",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2127385932672414199",
+        "created_at": "2026-11-30T12:55:05.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:55:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127385932672414199"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "今月描いた絵を晒そう"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M9plqzb7rE",
+              "end": 38,
+              "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/1",
+              "media_key": "3_2127385639809335298",
+              "start": 15,
+              "url": "https://t.co/M9plqzb7rE"
+            },
+            {
+              "display_url": "pic.x.com/M9plqzb7rE",
+              "end": 38,
+              "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/2",
+              "media_key": "3_2127385661946867712",
+              "start": 15,
+              "url": "https://t.co/M9plqzb7rE"
+            },
+            {
+              "display_url": "pic.x.com/M9plqzb7rE",
+              "end": 38,
+              "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/3",
+              "media_key": "3_2127385734294458368",
+              "start": 15,
+              "url": "https://t.co/M9plqzb7rE"
+            },
+            {
+              "display_url": "pic.x.com/M9plqzb7rE",
+              "end": 38,
+              "expanded_url": "https://x.com/hazukikun0424/status/2127385932672414199/photo/4",
+              "media_key": "3_2127385783581745152",
+              "start": 15,
+              "url": "https://t.co/M9plqzb7rE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127385932672414199",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127385639809335298"
+          },
+          {
+            "media_key": "3_2127385661946867712"
+          },
+          {
+            "media_key": "3_2127385734294458368"
+          },
+          {
+            "media_key": "3_2127385783581745152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 1932,
+          "like_count": 223,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 64
+        },
+        "reply_settings": "everyone",
+        "text": "#今月描いた絵を晒そう\nなの https://t.co/M9plqzb7rE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127635922200252884",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1340,
+          "following_count": 1223,
+          "like_count": 32861,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5368
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-26T10:21:08.000Z",
+        "description": "絵を描いてる\n\npixiv→ https://t.co/JLl1dZyqpj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/31733456",
+                "end": 38,
+                "expanded_url": "https://www.pixiv.net/users/31733456",
+                "start": 15,
+                "url": "https://t.co/JLl1dZyqpj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "odaibako.net/u/hazukikun0424",
+                "end": 23,
+                "expanded_url": "https://odaibako.net/u/hazukikun0424",
+                "start": 0,
+                "url": "https://t.co/40sN1N8sd4"
+              }
+            ]
+          }
+        },
+        "id": "945600356842536960",
+        "is_identity_verified": false,
+        "location": "地球の子宮",
+        "most_recent_tweet_id": "2127385932672414199",
+        "name": "東雲はづき",
+        "pinned_tweet_id": "2086357610069164098",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/945600356842536960/1790947940",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1919629951751618560/VaTe6WzO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1717,
+          "following_count": 6513,
+          "like_count": 67948,
+          "listed_count": 20,
+          "media_count": 387,
+          "tweet_count": 7895
+        },
+        "url": "https://t.co/40sN1N8sd4",
+        "username": "hazukikun0424",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

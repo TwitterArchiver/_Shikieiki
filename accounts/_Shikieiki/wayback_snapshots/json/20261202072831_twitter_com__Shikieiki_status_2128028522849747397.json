@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127703180427563008"
+      ],
+      "media_source_tweet_id": [
+        "2127703262082286074"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128028522849747397",
+    "created_at": "2026-12-02T07:28:31.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:28:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128028522849747397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1776634929839042563",
+          "start": 3,
+          "username": "CHKI_MM"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JOHkDNq0k8",
+          "end": 43,
+          "expanded_url": "https://x.com/CHKI_MM/status/2127703262082286074/video/1",
+          "media_key": "13_2127703180427563008",
+          "start": 20,
+          "url": "https://t.co/JOHkDNq0k8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128028522849747397",
+    "lang": "et",
+    "media_metadata": [
+      {
+        "media_key": "13_2127703180427563008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 173
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127703262082286074",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CHKI_MM: cinema https://t.co/JOHkDNq0k8"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7233,
+        "height": 1078,
+        "media_key": "13_2127703180427563008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127703180427563008/img/9SXLaoXYk4oa5YMb.jpg",
+        "public_metrics": {
+          "view_count": 69063
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127703180427563008/vid/avc1/480x270/MJ2NAga5nAKL5Dqi.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127703180427563008/vid/avc1/640x360/fWxJB2lS6IR66b5Y.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127703180427563008/vid/avc1/1280x720/b8nlFY9HlCaKC6sI.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127703180427563008/pl/PU3SIDKhnHRQgzRu.m3u8?tag=14"
+          }
+        ],
+        "width": 1918
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127703180427563008"
+          ],
+          "media_source_tweet_id": [
+            "2127703262082286074"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128028522849747397",
+        "created_at": "2026-12-02T07:28:31.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:28:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128028522849747397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1776634929839042563",
+              "start": 3,
+              "username": "CHKI_MM"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JOHkDNq0k8",
+              "end": 43,
+              "expanded_url": "https://x.com/CHKI_MM/status/2127703262082286074/video/1",
+              "media_key": "13_2127703180427563008",
+              "start": 20,
+              "url": "https://t.co/JOHkDNq0k8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128028522849747397",
+        "lang": "et",
+        "media_metadata": [
+          {
+            "media_key": "13_2127703180427563008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 173
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127703262082286074",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CHKI_MM: cinema https://t.co/JOHkDNq0k8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127703180427563008"
+          ]
+        },
+        "author_id": "1776634929839042563",
+        "conversation_id": "2127703262082286074",
+        "created_at": "2026-12-01T09:56:03.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:56:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127703262082286074"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JOHkDNq0k8",
+              "end": 30,
+              "expanded_url": "https://x.com/CHKI_MM/status/2127703262082286074/video/1",
+              "media_key": "13_2127703180427563008",
+              "start": 7,
+              "url": "https://t.co/JOHkDNq0k8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127703262082286074",
+        "lang": "et",
+        "media_metadata": [
+          {
+            "media_key": "13_2127703180427563008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1434,
+          "impression_count": 112584,
+          "like_count": 4787,
+          "quote_count": 4,
+          "reply_count": 16,
+          "retweet_count": 173
+        },
+        "reply_settings": "everyone",
+        "text": "cinema https://t.co/JOHkDNq0k8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "你好你好！\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 7,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128028522849747397",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1340,
+          "following_count": 1283,
+          "like_count": 33140,
+          "listed_count": 1,
+          "media_count": 518,
+          "tweet_count": 5480
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-06T15:36:00.000Z",
+        "description": "🔞 collect my races 🔞",
+        "id": "1776634929839042563",
+        "is_identity_verified": false,
+        "location": "You can see it already",
+        "most_recent_tweet_id": "2128021751850586539",
+        "name": "mr. c? 🇵🇭",
+        "pinned_tweet_id": "1956031121915043985",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776634929839042563/1768590454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012241307952099328/_uvByOvY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 2069,
+          "like_count": 19291,
+          "listed_count": 1,
+          "media_count": 584,
+          "tweet_count": 8772
+        },
+        "url": "",
+        "username": "CHKI_MM",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

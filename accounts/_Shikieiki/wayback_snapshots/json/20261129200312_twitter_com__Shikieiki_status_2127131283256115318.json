@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2127131283256115318",
+    "created_at": "2026-11-29T20:03:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T21:03:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127131283256115318"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 121,
+          "start": 116,
+          "tag": "まどマギ"
+        },
+        {
+          "end": 133,
+          "start": 122,
+          "tag": "魔法少女まどかマギカ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1404153060",
+          "start": 3,
+          "username": "_Pin_Ku_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127131283256115318",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 306
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127006567010914318",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @_Pin_Ku_: Lizard ➡️ Dragon\nSo it's basically the same thing, right?😏\n————\n\nMadoka: Anyway, let's catch her~☺️🎵\n\n#まどマギ #魔法少女まどかマギカ #Puel…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2480,
+        "media_key": "3_2127006559406612480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSlMkhbYAAU7lm.jpg",
+        "width": 3508
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127131283256115318",
+        "created_at": "2026-11-29T20:03:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:03:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127131283256115318"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 121,
+              "start": 116,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 133,
+              "start": 122,
+              "tag": "魔法少女まどかマギカ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1404153060",
+              "start": 3,
+              "username": "_Pin_Ku_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127131283256115318",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 306
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127006567010914318",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @_Pin_Ku_: Lizard ➡️ Dragon\nSo it's basically the same thing, right?😏\n————\n\nMadoka: Anyway, let's catch her~☺️🎵\n\n#まどマギ #魔法少女まどかマギカ #Puel…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127006559406612480"
+          ]
+        },
+        "author_id": "1404153060",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2127006567010914318",
+        "created_at": "2026-11-29T11:47:38.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:47:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127006567010914318"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 107,
+              "start": 102,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 119,
+              "start": 108,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 143,
+              "start": 120,
+              "tag": "PuellaMagiMadokaMagica"
+            },
+            {
+              "end": 150,
+              "start": 144,
+              "tag": "鹿目まどか"
+            },
+            {
+              "end": 157,
+              "start": 151,
+              "tag": "暁美ほむら"
+            },
+            {
+              "end": 164,
+              "start": 158,
+              "tag": "美樹さやか"
+            },
+            {
+              "end": 171,
+              "start": 165,
+              "tag": "百江なぎさ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/niJowUB9zk",
+              "end": 195,
+              "expanded_url": "https://x.com/_Pin_Ku_/status/2127006567010914318/photo/1",
+              "media_key": "3_2127006559406612480",
+              "start": 172,
+              "url": "https://t.co/niJowUB9zk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127006567010914318",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127006559406612480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 239,
+          "impression_count": 11114,
+          "like_count": 1661,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 306
+        },
+        "reply_settings": "everyone",
+        "text": "Lizard ➡️ Dragon\nSo it's basically the same thing, right?😏\n————\n\nMadoka: Anyway, let's catch her~☺️🎵\n\n#まどマギ #魔法少女まどかマギカ #PuellaMagiMadokaMagica #鹿目まどか #暁美ほむら #美樹さやか #百江なぎさ https://t.co/niJowUB9zk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "疯狂!\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2127131283256115318",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1175,
+          "like_count": 32669,
+          "listed_count": 1,
+          "media_count": 517,
+          "tweet_count": 5282
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-05T05:31:36.000Z",
+        "description": "fanartist\n\n❖(NEW) 🦋Bluesky: https://t.co/G7rp6dj6MD\n ❖(中)plurk:https://t.co/l4nFh6Zaif \n❖(EN)tumblr:https://t.co/IfV5Yn8MjK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/pin-ku…",
+                "end": 51,
+                "expanded_url": "https://bsky.app/profile/pin-ku.bsky.social",
+                "start": 28,
+                "url": "https://t.co/G7rp6dj6MD"
+              },
+              {
+                "display_url": "plurk.com/gn01709840",
+                "end": 86,
+                "expanded_url": "http://www.plurk.com/gn01709840",
+                "start": 63,
+                "url": "https://t.co/l4nFh6Zaif"
+              },
+              {
+                "display_url": "ps-pin.tumblr.com",
+                "end": 123,
+                "expanded_url": "http://ps-pin.tumblr.com/",
+                "start": 100,
+                "url": "https://t.co/IfV5Yn8MjK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/member.php?id=3831098",
+                "start": 0,
+                "url": "https://t.co/y8ypQxnfAM"
+              }
+            ]
+          }
+        },
+        "id": "1404153060",
+        "is_identity_verified": false,
+        "location": "No AI training or editing",
+        "most_recent_tweet_id": "2127063585843195965",
+        "name": "Pin.S - 品",
+        "pinned_tweet_id": "1966783187415429408",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1404153060/1747924057",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/926844097330954245/NZzCgXZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9754,
+          "following_count": 42,
+          "like_count": 1045,
+          "listed_count": 67,
+          "media_count": 296,
+          "tweet_count": 840
+        },
+        "url": "https://t.co/y8ypQxnfAM",
+        "username": "_Pin_Ku_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

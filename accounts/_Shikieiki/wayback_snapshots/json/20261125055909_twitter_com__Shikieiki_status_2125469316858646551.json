@@ -1,0 +1,429 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125166075306455040"
+      ],
+      "media_source_tweet_id": [
+        "2125166084299124943"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1390782787301494785",
+          "name": "Touhou Project"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1403427158953922560",
+          "name": "Shooting games"
+        }
+      }
+    ],
+    "conversation_id": "2125469316858646551",
+    "created_at": "2026-11-25T05:59:09.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:59:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125469316858646551"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 14,
+          "tag": "東方Project"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2098992233844543488",
+          "start": 3,
+          "username": "llmoerlL"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Y9PFrQkmwY",
+          "end": 48,
+          "expanded_url": "https://x.com/llmoerlL/status/2125166084299124943/photo/1",
+          "media_key": "3_2125166075306455040",
+          "start": 25,
+          "url": "https://t.co/Y9PFrQkmwY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125469316858646551",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2125166075306455040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 346
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125166084299124943",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @llmoerlL: #東方Project https://t.co/Y9PFrQkmwY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2125166075306455040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4bSS9aMAAOciV.jpg",
+        "width": 881
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125166075306455040"
+          ],
+          "media_source_tweet_id": [
+            "2125166084299124943"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2125469316858646551",
+        "created_at": "2026-11-25T05:59:09.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:59:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125469316858646551"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 14,
+              "tag": "東方Project"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2098992233844543488",
+              "start": 3,
+              "username": "llmoerlL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y9PFrQkmwY",
+              "end": 48,
+              "expanded_url": "https://x.com/llmoerlL/status/2125166084299124943/photo/1",
+              "media_key": "3_2125166075306455040",
+              "start": 25,
+              "url": "https://t.co/Y9PFrQkmwY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125469316858646551",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125166075306455040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 346
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125166084299124943",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @llmoerlL: #東方Project https://t.co/Y9PFrQkmwY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125166075306455040"
+          ]
+        },
+        "author_id": "2098992233844543488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1390782787301494785",
+              "name": "Touhou Project"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1403427158953922560",
+              "name": "Shooting games"
+            }
+          }
+        ],
+        "conversation_id": "2125166084299124943",
+        "created_at": "2026-11-24T09:54:12.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:54:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125166084299124943"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "東方Project"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y9PFrQkmwY",
+              "end": 34,
+              "expanded_url": "https://x.com/llmoerlL/status/2125166084299124943/photo/1",
+              "media_key": "3_2125166075306455040",
+              "start": 11,
+              "url": "https://t.co/Y9PFrQkmwY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125166084299124943",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125166075306455040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 188,
+          "impression_count": 14744,
+          "like_count": 1864,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 346
+        },
+        "reply_settings": "everyone",
+        "text": "#東方Project https://t.co/Y9PFrQkmwY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2125469316858646551",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1324,
+          "following_count": 1137,
+          "like_count": 32186,
+          "listed_count": 1,
+          "media_count": 516,
+          "tweet_count": 5151
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T04:30:18.000Z",
+        "description": "本账号用于释放自我⚠\narcaea     東方Project  rkgk\n20↑",
+        "id": "2098992233844543488",
+        "is_identity_verified": false,
+        "location": "Heavensdoor",
+        "most_recent_tweet_id": "2125444632742117766",
+        "name": "llmoerll",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098992233844543488/1795439662",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117452028062683136/6_YohNhM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 28,
+          "like_count": 625,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 203
+        },
+        "url": "",
+        "username": "llmoerlL",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

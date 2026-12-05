@@ -1,0 +1,513 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119538159956430848"
+      ],
+      "media_source_tweet_id": [
+        "2119538175161081871"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Japanese actress",
+          "id": "1070715939451101187",
+          "name": "Haruki Iwata"
+        }
+      },
+      {
+        "domain": {
+          "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+          "id": "56",
+          "name": "Actor"
+        },
+        "entity": {
+          "description": "Japanese actress",
+          "id": "1070715939451101187",
+          "name": "Haruki Iwata"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Japanese actress",
+          "id": "1070715939451101187",
+          "name": "Haruki Iwata"
+        }
+      }
+    ],
+    "conversation_id": "2119590396573651031",
+    "created_at": "2026-11-09T00:38:25.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T01:38:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119590396573651031"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 17,
+          "tag": "岩田陽葵"
+        },
+        {
+          "end": 28,
+          "start": 23,
+          "tag": "小山百代"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1528820564328071171",
+          "start": 3,
+          "username": "valearena72"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rAXie0Lsl3",
+          "end": 52,
+          "expanded_url": "https://x.com/valearena72/status/2119538175161081871/video/1",
+          "media_key": "13_2119538159956430848",
+          "start": 29,
+          "url": "https://t.co/rAXie0Lsl3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119590396573651031",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2119538159956430848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119538175161081871",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @valearena72: #岩田陽葵\n#小山百代 https://t.co/rAXie0Lsl3"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3416,
+        "height": 454,
+        "media_key": "13_2119538159956430848",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119538159956430848/img/_ZMS9Z2Ir7qPdsBh.jpg",
+        "public_metrics": {
+          "view_count": 1021
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119538159956430848/vid/avc1/492x270/xRJyYjavzbZNikhq.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119538159956430848/vid/avc1/828x454/bFGvmQQEE_IL54RO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119538159956430848/pl/zv7Pvl6e0WyN0Xc3.m3u8"
+          }
+        ],
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119538159956430848"
+          ],
+          "media_source_tweet_id": [
+            "2119538175161081871"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          }
+        ],
+        "conversation_id": "2119590396573651031",
+        "created_at": "2026-11-09T00:38:25.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T01:38:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119590396573651031"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "岩田陽葵"
+            },
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "小山百代"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1528820564328071171",
+              "start": 3,
+              "username": "valearena72"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rAXie0Lsl3",
+              "end": 52,
+              "expanded_url": "https://x.com/valearena72/status/2119538175161081871/video/1",
+              "media_key": "13_2119538159956430848",
+              "start": 29,
+              "url": "https://t.co/rAXie0Lsl3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119590396573651031",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2119538159956430848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119538175161081871",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @valearena72: #岩田陽葵\n#小山百代 https://t.co/rAXie0Lsl3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119538159956430848"
+          ]
+        },
+        "author_id": "1528820564328071171",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Japanese actress",
+              "id": "1070715939451101187",
+              "name": "Haruki Iwata"
+            }
+          }
+        ],
+        "conversation_id": "2119538175161081871",
+        "created_at": "2026-11-08T21:10:54.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T22:10:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119538175161081871"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "岩田陽葵"
+            },
+            {
+              "end": 11,
+              "start": 6,
+              "tag": "小山百代"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rAXie0Lsl3",
+              "end": 35,
+              "expanded_url": "https://x.com/valearena72/status/2119538175161081871/video/1",
+              "media_key": "13_2119538159956430848",
+              "start": 12,
+              "url": "https://t.co/rAXie0Lsl3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119538175161081871",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2119538159956430848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 2371,
+          "like_count": 223,
+          "quote_count": 4,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "#岩田陽葵\n#小山百代 https://t.co/rAXie0Lsl3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2119590396573651031",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1271,
+          "following_count": 1003,
+          "like_count": 29965,
+          "listed_count": 0,
+          "media_count": 504,
+          "tweet_count": 4700
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-23T19:31:25.000Z",
+        "description": "スターライト九九組 𝒉𝒂𝒓𝕞𝕠𝕖 @k_moeka_ @haruki_iwata @koyamamomoyo @mimori_suzuko @aibaaiai @maho_tomita6261 @satohina1223 @Teru_Ikuta @ayasa_ito @harmoe_official",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 17,
+                "username": "k_moeka_"
+              },
+              {
+                "end": 40,
+                "start": 27,
+                "username": "haruki_iwata"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "koyamamomoyo"
+              },
+              {
+                "end": 69,
+                "start": 55,
+                "username": "mimori_suzuko"
+              },
+              {
+                "end": 79,
+                "start": 70,
+                "username": "aibaaiai"
+              },
+              {
+                "end": 96,
+                "start": 80,
+                "username": "maho_tomita6261"
+              },
+              {
+                "end": 110,
+                "start": 97,
+                "username": "satohina1223"
+              },
+              {
+                "end": 122,
+                "start": 111,
+                "username": "Teru_Ikuta"
+              },
+              {
+                "end": 133,
+                "start": 123,
+                "username": "ayasa_ito"
+              },
+              {
+                "end": 150,
+                "start": 134,
+                "username": "harmoe_official"
+              }
+            ]
+          }
+        },
+        "id": "1528820564328071171",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119539353420497288",
+        "name": "Valentina",
+        "pinned_tweet_id": "1786716845325549847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528820564328071171/1708877104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840989076045934606/cWOvR3N0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1939,
+          "following_count": 259,
+          "like_count": 262143,
+          "listed_count": 6,
+          "media_count": 6414,
+          "tweet_count": 7646
+        },
+        "url": "",
+        "username": "valearena72",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

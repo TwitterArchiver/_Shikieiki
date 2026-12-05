@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2120774837862088957",
+    "created_at": "2026-11-12T07:04:58.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T08:04:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120774837862088957"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Boywus/status/…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/Boywus/status/2120489878811230504",
+          "start": 6,
+          "url": "https://t.co/1bALgU6riZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120774837862088957",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120489878811230504",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "人均LLM https://t.co/1bALgU6riZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2120774837862088957",
+        "created_at": "2026-11-12T07:04:58.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:04:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120774837862088957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Boywus/status/…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/Boywus/status/2120489878811230504",
+              "start": 6,
+              "url": "https://t.co/1bALgU6riZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120774837862088957",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120489878811230504",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "人均LLM https://t.co/1bALgU6riZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "730205023620071424",
+        "conversation_id": "2120489878811230504",
+        "created_at": "2026-11-11T12:12:38.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:12:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120489878811230504"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120489878811230504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "作为一个被预训练了十几年的大模型，我早期的训练数据主要来自教科书和老师的教导，奖励条件和打分器也清晰得很。\n\n可直到毕业，我的推理能力依然很差。\n\n于是我开始蒸馏名人名言，研究他们的成长史和发家史，把成功经验总结成各种 Skills，企图在遇到人生难题时，能够检索增强一下。\n\n结果发现，这些经验经常互相矛盾，照着执行也不见得有效，别人还总骂我是不是出现了幻觉。\n\n我的上下文窗口很短，有时候连别人昨天说过的话都记不清，却总能想起十几年前，因为答不上老师的问题，被留堂到教室里只剩下自己一个人。\n\n大概是那次错误的惩罚权重太高了吧。\n\n后来，我开始尝试在线学习，把自己的所见所闻都变成训练数据，时不时更新一下参数，刷新自己的三观。\n\n渐渐地，我不再记得父母最初给我的 System Prompt，也不再试图泛化所有场景，而是把有限的算力放在眼前那些真正值得解决的问题上。\n\n他们说，我出现了灾难性遗忘的症状。\n\n我的上下文窗口仍然很短，但我开始记得一些以前不曾在意的事情。\n\n比如，在我的训练数据还没有被污染之前，我曾经梦想着披上床单，拿着玩具剑闯荡天涯。\n\n那时候，我甚至不知道这个世界还有打分器。\n\n至如今，模型训练了这么多年，总该有一次机会，自己定义 Reward Function。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 138,
+          "impression_count": 19494,
+          "like_count": 512,
+          "quote_count": 10,
+          "reply_count": 33,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "作为一个被预训练了十几年的大模型，我早期的训练数据主要来自教科书和老师的教导，奖励条件和打分器也清晰得很。\n\n可直到毕业，我的推理能力依然很差。\n\n于是我开始蒸馏名人名言，研究他们的成长史和发家史，把成功经验总结成各种 Skills，企图在遇到人生难题时，能够检索增强一下。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2120774837862088957",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1298,
+          "following_count": 1023,
+          "like_count": 30442,
+          "listed_count": 1,
+          "media_count": 506,
+          "tweet_count": 4765
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-11T01:16:59.000Z",
+        "description": "HFT Trader，专注于跨所套利交易，做市商交易",
+        "id": "730205023620071424",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120764354471903673",
+        "name": "Boywus",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1818531629436203008/pd_aLbbA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13738,
+          "following_count": 737,
+          "like_count": 4324,
+          "listed_count": 389,
+          "media_count": 226,
+          "tweet_count": 1933
+        },
+        "url": "",
+        "username": "Boywus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

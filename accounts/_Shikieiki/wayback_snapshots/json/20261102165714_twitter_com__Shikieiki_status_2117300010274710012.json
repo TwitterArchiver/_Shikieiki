@@ -1,0 +1,657 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115710355616006145",
+        "3_2115710068436115456"
+      ],
+      "media_source_tweet_id": [
+        "2117224955691639171",
+        "2117224955691639171"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2117300010274710012",
+    "created_at": "2026-11-02T16:57:14.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T17:57:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117300010274710012"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 17,
+          "tag": "まどマギ"
+        },
+        {
+          "end": 28,
+          "start": 23,
+          "tag": "たんプリ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1576402612148391936",
+          "start": 3,
+          "username": "kino_nagomi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1YZK7VC71t",
+          "end": 68,
+          "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+          "media_key": "3_2115710355616006145",
+          "start": 45,
+          "url": "https://t.co/1YZK7VC71t"
+        },
+        {
+          "display_url": "pic.x.com/1YZK7VC71t",
+          "end": 68,
+          "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+          "media_key": "3_2115710068436115456",
+          "start": 45,
+          "url": "https://t.co/1YZK7VC71t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117300010274710012",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115710355616006145"
+      },
+      {
+        "media_key": "3_2115710068436115456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117224955691639171",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @kino_nagomi: #まどマギ　#たんプリ　\n\n令和と平成の、魔法少女 。 https://t.co/1YZK7VC71t"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2115710355616006145",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyDW-IbgAEEMJp.jpg",
+        "width": 707
+      },
+      {
+        "height": 1079,
+        "media_key": "3_2115710068436115456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyDGQTaIAAnrZz.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115710355616006145",
+            "3_2115710068436115456"
+          ],
+          "media_source_tweet_id": [
+            "2117224955691639171",
+            "2117224955691639171"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2117300010274710012",
+        "created_at": "2026-11-02T16:57:14.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T17:57:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117300010274710012"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 17,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "たんプリ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1576402612148391936",
+              "start": 3,
+              "username": "kino_nagomi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1YZK7VC71t",
+              "end": 68,
+              "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+              "media_key": "3_2115710355616006145",
+              "start": 45,
+              "url": "https://t.co/1YZK7VC71t"
+            },
+            {
+              "display_url": "pic.x.com/1YZK7VC71t",
+              "end": 68,
+              "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+              "media_key": "3_2115710068436115456",
+              "start": 45,
+              "url": "https://t.co/1YZK7VC71t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117300010274710012",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115710355616006145"
+          },
+          {
+            "media_key": "3_2115710068436115456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117224955691639171",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @kino_nagomi: #まどマギ　#たんプリ　\n\n令和と平成の、魔法少女 。 https://t.co/1YZK7VC71t"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115710355616006145",
+            "3_2115710068436115456"
+          ]
+        },
+        "author_id": "1576402612148391936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2117224955691639171",
+        "created_at": "2026-11-02T11:59:00.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:59:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117224955691639171"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 11,
+              "start": 6,
+              "tag": "たんプリ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1YZK7VC71t",
+              "end": 51,
+              "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+              "media_key": "3_2115710355616006145",
+              "start": 28,
+              "url": "https://t.co/1YZK7VC71t"
+            },
+            {
+              "display_url": "pic.x.com/1YZK7VC71t",
+              "end": 51,
+              "expanded_url": "https://x.com/kino_nagomi/status/2117224955691639171/photo/1",
+              "media_key": "3_2115710068436115456",
+              "start": 28,
+              "url": "https://t.co/1YZK7VC71t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117224955691639171",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115710355616006145"
+          },
+          {
+            "media_key": "3_2115710068436115456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 2070,
+          "like_count": 230,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "#まどマギ　#たんプリ　\n\n令和と平成の、魔法少女 。 https://t.co/1YZK7VC71t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "目标是成为最棒的魔法少女^^\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2117300010274710012",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1247,
+          "following_count": 987,
+          "like_count": 29412,
+          "listed_count": 0,
+          "media_count": 501,
+          "tweet_count": 4584
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-02T02:44:34.000Z",
+        "description": "リボンやフリルが好きなイラストレーター🎀/ご依頼は、\nつなぐ→ https://t.co/J5MAVRWxTV 、\nSkeb→https://t.co/8x0T1b6ZnR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tsunagu.cloud/users/kino_nag…",
+                "end": 55,
+                "expanded_url": "https://tsunagu.cloud/users/kino_nagomi",
+                "start": 32,
+                "url": "https://t.co/J5MAVRWxTV"
+              },
+              {
+                "display_url": "skeb.jp/@kino_nagomi",
+                "end": 86,
+                "expanded_url": "https://skeb.jp/@kino_nagomi",
+                "start": 63,
+                "url": "https://t.co/8x0T1b6ZnR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/81443505",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/81443505",
+                "start": 0,
+                "url": "https://t.co/DqpKGElaCA"
+              }
+            ]
+          }
+        },
+        "id": "1576402612148391936",
+        "is_identity_verified": false,
+        "location": "無断利用・転載・自作発言・AI学習　等々禁止❌",
+        "most_recent_tweet_id": "2117224955691639171",
+        "name": "木乃なごみ",
+        "pinned_tweet_id": "2078041767564243134",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1576402612148391936/1743679879",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1832642516082139136/OiSGs5qo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 940,
+          "following_count": 731,
+          "like_count": 837,
+          "listed_count": 5,
+          "media_count": 97,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/DqpKGElaCA",
+        "username": "kino_nagomi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

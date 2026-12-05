@@ -1,0 +1,533 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122893899400392704"
+      ],
+      "media_source_tweet_id": [
+        "2122893908250443967"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2123169015321542994",
+    "created_at": "2026-11-18T21:38:34.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T22:38:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123169015321542994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1792158516096180224",
+          "start": 3,
+          "username": "Dr_Duckter"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9JLG3Utpzd",
+          "end": 39,
+          "expanded_url": "https://x.com/Dr_Duckter/status/2122893908250443967/photo/1",
+          "media_key": "3_2122893899400392704",
+          "start": 16,
+          "url": "https://t.co/9JLG3Utpzd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123169015321542994",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2122893899400392704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122893908250443967",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dr_Duckter: https://t.co/9JLG3Utpzd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 745,
+        "media_key": "3_2122893899400392704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYIwQGasAA4WAU.jpg",
+        "width": 745
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122893899400392704"
+          ],
+          "media_source_tweet_id": [
+            "2122893908250443967"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2123169015321542994",
+        "created_at": "2026-11-18T21:38:34.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:38:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123169015321542994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1792158516096180224",
+              "start": 3,
+              "username": "Dr_Duckter"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9JLG3Utpzd",
+              "end": 39,
+              "expanded_url": "https://x.com/Dr_Duckter/status/2122893908250443967/photo/1",
+              "media_key": "3_2122893899400392704",
+              "start": 16,
+              "url": "https://t.co/9JLG3Utpzd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123169015321542994",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122893899400392704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122893908250443967",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dr_Duckter: https://t.co/9JLG3Utpzd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122893899400392704"
+          ]
+        },
+        "author_id": "1792158516096180224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2122893908250443967",
+        "created_at": "2026-11-18T03:25:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:25:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122893908250443967"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9JLG3Utpzd",
+              "end": 23,
+              "expanded_url": "https://x.com/Dr_Duckter/status/2122893908250443967/photo/1",
+              "media_key": "3_2122893899400392704",
+              "start": 0,
+              "url": "https://t.co/9JLG3Utpzd"
+            },
+            {
+              "display_url": "x.com/Jaxonrexyu/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Jaxonrexyu/status/2122374078090846582",
+              "start": 24,
+              "url": "https://t.co/6rqVI1Wev3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122893908250443967",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122893899400392704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 5925,
+          "like_count": 320,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122374078090846582",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/9JLG3Utpzd https://t.co/6rqVI1Wev3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2123169015321542994",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1303,
+          "following_count": 1081,
+          "like_count": 31331,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 4912
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-19T11:41:14.000Z",
+        "description": "@Dr__Duckter  \nIns : @DrDuckter \nX @DrDuckter 与推特该帐号无关\nhttps://t.co/r0SBgvXf6s\n\ndrduckter@proton.me\n\n我是支那猪😁😁😁",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 0,
+                "username": "Dr__Duckter"
+              },
+              {
+                "end": 31,
+                "start": 21,
+                "username": "DrDuckter"
+              },
+              {
+                "end": 45,
+                "start": 35,
+                "username": "DrDuckter"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "threads.com/@dr_duckter",
+                "end": 78,
+                "expanded_url": "https://www.threads.com/@dr_duckter",
+                "start": 55,
+                "url": "https://t.co/r0SBgvXf6s"
+              }
+            ]
+          }
+        },
+        "id": "1792158516096180224",
+        "is_identity_verified": false,
+        "location": "距离你89.64公里",
+        "most_recent_tweet_id": "2122900041505579161",
+        "name": "Dr Ducky Drizzy Duckter Duckworth DingDongji",
+        "pinned_tweet_id": "2115381128857104730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1792158516096180224/1786649221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087984285471129600/8KLhAQjv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2175,
+          "following_count": 1260,
+          "like_count": 24011,
+          "listed_count": 25,
+          "media_count": 756,
+          "tweet_count": 3452
+        },
+        "url": "",
+        "username": "Dr_Duckter",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

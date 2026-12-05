@@ -1,0 +1,601 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119161200491790337",
+        "3_2119161200512847872"
+      ],
+      "media_source_tweet_id": [
+        "2119162428474999246",
+        "2119162428474999246"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2119208886729322762",
+    "created_at": "2026-11-07T23:22:26.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T00:22:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119208886729322762"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 28,
+          "tag": "スタァライト"
+        },
+        {
+          "end": 51,
+          "start": 36,
+          "tag": "RevueStarlight"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1289920714934333440",
+          "start": 3,
+          "username": "wataruDesu_0819"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LtAgF3p4OL",
+          "end": 75,
+          "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+          "media_key": "3_2119161200491790337",
+          "start": 52,
+          "url": "https://t.co/LtAgF3p4OL"
+        },
+        {
+          "display_url": "pic.x.com/LtAgF3p4OL",
+          "end": 75,
+          "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+          "media_key": "3_2119161200512847872",
+          "start": 52,
+          "url": "https://t.co/LtAgF3p4OL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119208886729322762",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2119161200491790337"
+      },
+      {
+        "media_key": "3_2119161200512847872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119162428474999246",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wataruDesu_0819: 藏於林中之虎\n#スタァライト #RevueStarlight https://t.co/LtAgF3p4OL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1241,
+        "media_key": "3_2119161200491790337",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjF4lEagAEqJ_W.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1241,
+        "media_key": "3_2119161200512847872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjF4lJb0AAQ7F7.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119161200491790337",
+            "3_2119161200512847872"
+          ],
+          "media_source_tweet_id": [
+            "2119162428474999246",
+            "2119162428474999246"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2119208886729322762",
+        "created_at": "2026-11-07T23:22:26.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:22:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119208886729322762"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 28,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 51,
+              "start": 36,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1289920714934333440",
+              "start": 3,
+              "username": "wataruDesu_0819"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LtAgF3p4OL",
+              "end": 75,
+              "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+              "media_key": "3_2119161200491790337",
+              "start": 52,
+              "url": "https://t.co/LtAgF3p4OL"
+            },
+            {
+              "display_url": "pic.x.com/LtAgF3p4OL",
+              "end": 75,
+              "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+              "media_key": "3_2119161200512847872",
+              "start": 52,
+              "url": "https://t.co/LtAgF3p4OL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119208886729322762",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119161200491790337"
+          },
+          {
+            "media_key": "3_2119161200512847872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119162428474999246",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wataruDesu_0819: 藏於林中之虎\n#スタァライト #RevueStarlight https://t.co/LtAgF3p4OL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119161200491790337",
+            "3_2119161200512847872"
+          ]
+        },
+        "author_id": "1289920714934333440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2119162428474999246",
+        "created_at": "2026-11-07T20:17:49.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T21:17:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119162428474999246"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 7,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 30,
+              "start": 15,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LtAgF3p4OL",
+              "end": 54,
+              "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+              "media_key": "3_2119161200491790337",
+              "start": 31,
+              "url": "https://t.co/LtAgF3p4OL"
+            },
+            {
+              "display_url": "pic.x.com/LtAgF3p4OL",
+              "end": 54,
+              "expanded_url": "https://x.com/wataruDesu_0819/status/2119162428474999246/photo/1",
+              "media_key": "3_2119161200512847872",
+              "start": 31,
+              "url": "https://t.co/LtAgF3p4OL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119162428474999246",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119161200491790337"
+          },
+          {
+            "media_key": "3_2119161200512847872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 726,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "藏於林中之虎\n#スタァライト #RevueStarlight https://t.co/LtAgF3p4OL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2119208886729322762",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1266,
+          "following_count": 1003,
+          "like_count": 29920,
+          "listed_count": 0,
+          "media_count": 504,
+          "tweet_count": 4691
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-02T13:48:02.000Z",
+        "description": "WAH!🐙\n這裡是Taru/塔魯 不定期放圖\n百合大雜食派\n我畫畫ヾ(@^▽^@)ノ ✏️\n畫畫隨時都可以開始(๑•̀ㅁ•́ฅ)\nホロ箱推し/少女歌劇99組推",
+        "id": "1289920714934333440",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119162428474999246",
+        "name": "wataru⚪",
+        "pinned_tweet_id": "1426346072062894082",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1289920714934333440/1676125310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1990354562184855552/2Up_2Uul_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1038,
+          "following_count": 1413,
+          "like_count": 107256,
+          "listed_count": 2,
+          "media_count": 568,
+          "tweet_count": 10821
+        },
+        "url": "",
+        "username": "wataruDesu_0819",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

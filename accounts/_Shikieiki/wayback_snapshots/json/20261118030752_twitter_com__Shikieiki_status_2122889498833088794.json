@@ -1,0 +1,542 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122711847547858944"
+      ],
+      "media_source_tweet_id": [
+        "2122711884810084645"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2122889498833088794",
+    "created_at": "2026-11-18T03:07:52.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:07:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122889498833088794"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 19,
+          "start": 14,
+          "tag": "まどマギ"
+        },
+        {
+          "end": 26,
+          "start": 20,
+          "tag": "美樹さやか"
+        },
+        {
+          "end": 33,
+          "start": 27,
+          "tag": "暁美ほむら"
+        },
+        {
+          "end": 39,
+          "start": 34,
+          "tag": "ほむさや"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1158677413552742400",
+          "start": 3,
+          "username": "Kanoe502"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hkGViq3l8r",
+          "end": 70,
+          "expanded_url": "https://x.com/Kanoe502/status/2122711884810084645/photo/1",
+          "media_key": "3_2122711847547858944",
+          "start": 47,
+          "url": "https://t.co/hkGViq3l8r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122889498833088794",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122711847547858944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 457
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122711884810084645",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kanoe502: #まどマギ #美樹さやか #暁美ほむら #ほむさや\nこの悪魔め! https://t.co/hkGViq3l8r"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1915,
+        "media_key": "3_2122711847547858944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVjLcGacAACx3b.jpg",
+        "width": 1242
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122711847547858944"
+          ],
+          "media_source_tweet_id": [
+            "2122711884810084645"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2122889498833088794",
+        "created_at": "2026-11-18T03:07:52.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:07:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122889498833088794"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 14,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 26,
+              "start": 20,
+              "tag": "美樹さやか"
+            },
+            {
+              "end": 33,
+              "start": 27,
+              "tag": "暁美ほむら"
+            },
+            {
+              "end": 39,
+              "start": 34,
+              "tag": "ほむさや"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1158677413552742400",
+              "start": 3,
+              "username": "Kanoe502"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hkGViq3l8r",
+              "end": 70,
+              "expanded_url": "https://x.com/Kanoe502/status/2122711884810084645/photo/1",
+              "media_key": "3_2122711847547858944",
+              "start": 47,
+              "url": "https://t.co/hkGViq3l8r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122889498833088794",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122711847547858944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 457
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122711884810084645",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kanoe502: #まどマギ #美樹さやか #暁美ほむら #ほむさや\nこの悪魔め! https://t.co/hkGViq3l8r"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122711847547858944"
+          ]
+        },
+        "author_id": "1158677413552742400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2122711884810084645",
+        "created_at": "2026-11-17T15:22:06.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122711884810084645"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 12,
+              "start": 6,
+              "tag": "美樹さやか"
+            },
+            {
+              "end": 19,
+              "start": 13,
+              "tag": "暁美ほむら"
+            },
+            {
+              "end": 25,
+              "start": 20,
+              "tag": "ほむさや"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hkGViq3l8r",
+              "end": 56,
+              "expanded_url": "https://x.com/Kanoe502/status/2122711884810084645/photo/1",
+              "media_key": "3_2122711847547858944",
+              "start": 33,
+              "url": "https://t.co/hkGViq3l8r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122711884810084645",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122711847547858944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 549,
+          "impression_count": 13453,
+          "like_count": 2654,
+          "quote_count": 24,
+          "reply_count": 3,
+          "retweet_count": 457
+        },
+        "reply_settings": "everyone",
+        "text": "#まどマギ #美樹さやか #暁美ほむら #ほむさや\nこの悪魔め! https://t.co/hkGViq3l8r"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2122889498833088794",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1305,
+          "following_count": 1073,
+          "like_count": 31148,
+          "listed_count": 1,
+          "media_count": 510,
+          "tweet_count": 4886
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-06T09:53:17.000Z",
+        "description": "Drawing as a hobby. PhD student studying in Korea./정치글 알티하거나 트윗하는 사람 별로 안 좋아합니다.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/member.php?id=…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/member.php?id=8866698",
+                "start": 0,
+                "url": "https://t.co/LL8wcLZBeq"
+              }
+            ]
+          }
+        },
+        "id": "1158677413552742400",
+        "is_identity_verified": false,
+        "location": "Songdo International City",
+        "most_recent_tweet_id": "2122711884810084645",
+        "name": "Kanoe",
+        "pinned_tweet_id": "1946047751634178291",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1158677413552742400/1654417629",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1306585193570947072/z1q4e1O8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11001,
+          "following_count": 980,
+          "like_count": 11715,
+          "listed_count": 91,
+          "media_count": 592,
+          "tweet_count": 2748
+        },
+        "url": "https://t.co/LL8wcLZBeq",
+        "username": "Kanoe502",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

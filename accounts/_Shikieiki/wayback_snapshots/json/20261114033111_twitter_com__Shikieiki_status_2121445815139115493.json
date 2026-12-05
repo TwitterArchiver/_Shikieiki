@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121430631825752064"
+      ],
+      "media_source_tweet_id": [
+        "2121430644375048361"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2121445815139115493",
+    "created_at": "2026-11-14T03:31:11.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:31:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121445815139115493"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1846188581905485828",
+          "start": 3,
+          "username": "aaaa____dry"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fYwmbOj3ex",
+          "end": 44,
+          "expanded_url": "https://x.com/aaaa____dry/status/2121430644375048361/photo/1",
+          "media_key": "3_2121430631825752064",
+          "start": 21,
+          "url": "https://t.co/fYwmbOj3ex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121445815139115493",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121430631825752064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121430644375048361",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @aaaa____dry: 歪んで https://t.co/fYwmbOj3ex"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121430631825752064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDV63mbQAAYM-5.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121430631825752064"
+          ],
+          "media_source_tweet_id": [
+            "2121430644375048361"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2121445815139115493",
+        "created_at": "2026-11-14T03:31:11.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:31:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121445815139115493"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1846188581905485828",
+              "start": 3,
+              "username": "aaaa____dry"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fYwmbOj3ex",
+              "end": 44,
+              "expanded_url": "https://x.com/aaaa____dry/status/2121430644375048361/photo/1",
+              "media_key": "3_2121430631825752064",
+              "start": 21,
+              "url": "https://t.co/fYwmbOj3ex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121445815139115493",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121430631825752064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121430644375048361",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @aaaa____dry: 歪んで https://t.co/fYwmbOj3ex"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121430631825752064"
+          ]
+        },
+        "author_id": "1846188581905485828",
+        "conversation_id": "2121430644375048361",
+        "created_at": "2026-11-14T02:30:54.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T03:30:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121430644375048361"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fYwmbOj3ex",
+              "end": 27,
+              "expanded_url": "https://x.com/aaaa____dry/status/2121430644375048361/photo/1",
+              "media_key": "3_2121430631825752064",
+              "start": 4,
+              "url": "https://t.co/fYwmbOj3ex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121430644375048361",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121430631825752064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 762,
+          "like_count": 125,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "following",
+        "text": "歪んで https://t.co/fYwmbOj3ex"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "泡沫\n伴侣 @octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2121445815139115493",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1302,
+          "following_count": 1042,
+          "like_count": 30742,
+          "listed_count": 1,
+          "media_count": 509,
+          "tweet_count": 4822
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-15T13:57:35.000Z",
+        "description": "AI学習＆無断転載❌\n⋆✴︎˚｡⋆感情と子供たちの絵*･ﾟ❤︎\nデスゲーム創作垢→@mosohk_sub\nsuzuri→ https://t.co/wFxm2RSjKp",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 41,
+                "username": "mosohk_sub"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "suzuri.jp/Aaaadry",
+                "end": 84,
+                "expanded_url": "https://suzuri.jp/Aaaadry",
+                "start": 61,
+                "url": "https://t.co/wFxm2RSjKp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/aaaa_dry",
+                "end": 23,
+                "expanded_url": "https://lit.link/aaaa_dry",
+                "start": 0,
+                "url": "https://t.co/t6kH1MCquz"
+              }
+            ]
+          }
+        },
+        "id": "1846188581905485828",
+        "is_identity_verified": false,
+        "location": " 𝐡_ @9_Un_ya__ ",
+        "most_recent_tweet_id": "2121430644375048361",
+        "name": "妄想癖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846188581905485828/1755557259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928593953114435584/vsRqgJsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17974,
+          "following_count": 165,
+          "like_count": 14794,
+          "listed_count": 55,
+          "media_count": 2096,
+          "tweet_count": 4611
+        },
+        "url": "https://t.co/t6kH1MCquz",
+        "username": "aaaa____dry",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
