@@ -1,0 +1,486 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135344331011805184"
+      ],
+      "media_source_tweet_id": [
+        "2135344337655619788"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2135401746189197579",
+    "created_at": "2026-12-22T15:47:04.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T16:47:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135401746189197579"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "まどマギ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2103711642668437504",
+          "start": 3,
+          "username": "oopsbaryi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/u44duLFF3U",
+          "end": 57,
+          "expanded_url": "https://x.com/oopsbaryi/status/2135344337655619788/photo/1",
+          "media_key": "3_2135344331011805184",
+          "start": 34,
+          "url": "https://t.co/u44duLFF3U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135401746189197579",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "alt_text": "떠나지 말아줘",
+        "media_key": "3_2135344331011805184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 246
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135344337655619788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @oopsbaryi: #まどマギ\n오르페우스와 에우리디케 https://t.co/u44duLFF3U"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "떠나지 말아줘",
+        "height": 1177,
+        "media_key": "3_2135344331011805184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaJEWwMaUAAWkPq.jpg",
+        "width": 2032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135344331011805184"
+          ],
+          "media_source_tweet_id": [
+            "2135344337655619788"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2135401746189197579",
+        "created_at": "2026-12-22T15:47:04.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T16:47:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135401746189197579"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "まどマギ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2103711642668437504",
+              "start": 3,
+              "username": "oopsbaryi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u44duLFF3U",
+              "end": 57,
+              "expanded_url": "https://x.com/oopsbaryi/status/2135344337655619788/photo/1",
+              "media_key": "3_2135344331011805184",
+              "start": 34,
+              "url": "https://t.co/u44duLFF3U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135401746189197579",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "alt_text": "떠나지 말아줘",
+            "media_key": "3_2135344331011805184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 246
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135344337655619788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @oopsbaryi: #まどマギ\n오르페우스와 에우리디케 https://t.co/u44duLFF3U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135344331011805184"
+          ]
+        },
+        "author_id": "2103711642668437504",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2135344337655619788",
+        "created_at": "2026-12-22T11:58:57.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T12:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135344337655619788"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "まどマギ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u44duLFF3U",
+              "end": 42,
+              "expanded_url": "https://x.com/oopsbaryi/status/2135344337655619788/photo/1",
+              "media_key": "3_2135344331011805184",
+              "start": 19,
+              "url": "https://t.co/u44duLFF3U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135344337655619788",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "alt_text": "떠나지 말아줘",
+            "media_key": "3_2135344331011805184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 95,
+          "impression_count": 6231,
+          "like_count": 876,
+          "quote_count": 5,
+          "reply_count": 1,
+          "retweet_count": 246
+        },
+        "reply_settings": "everyone",
+        "text": "#まどマギ\n오르페우스와 에우리디케 https://t.co/u44duLFF3U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2135401746189197579",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1383,
+          "following_count": 1616,
+          "like_count": 36039,
+          "listed_count": 1,
+          "media_count": 525,
+          "tweet_count": 6448
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-26T05:03:20.000Z",
+        "description": "장르계X 잡다한 백합 그림러\nAI🚫",
+        "id": "2103711642668437504",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135396510850596927",
+        "name": "바리",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103711642668437504/1792929542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116928361289457664/FNJ7QdW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 166,
+          "following_count": 30,
+          "like_count": 2600,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 414
+        },
+        "url": "",
+        "username": "oopsbaryi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

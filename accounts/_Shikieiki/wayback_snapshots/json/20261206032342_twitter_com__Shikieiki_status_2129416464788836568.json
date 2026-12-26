@@ -1,0 +1,597 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129152584472813568"
+      ],
+      "media_source_tweet_id": [
+        "2129153601469882863"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2129416464788836568",
+    "created_at": "2026-12-06T03:23:42.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:23:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129416464788836568"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "4764134012",
+          "start": 3,
+          "username": "matchach"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LcQvNEAFFm",
+          "end": 100,
+          "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/1",
+          "media_key": "3_2129152584472813568",
+          "start": 77,
+          "url": "https://t.co/LcQvNEAFFm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129416464788836568",
+    "lang": "tl",
+    "media_metadata": [
+      {
+        "media_key": "3_2129152584472813568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2542
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129153601469882863",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @matchach: Puella Magi Madoka Magica  -Series Ⅲ\nThe Prophecy of the Tarot https://t.co/LcQvNEAFFm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2129152584472813568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxE_q4bYAAIWZq.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152605511430144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFA5QbMAAVlRP.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152749271134208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFJQzaMAA9MkX.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152766958518272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFKSsaQAAhzzX.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152785296003072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFLXAaEAAeAxE.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152827188826112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFNzEb0AAjreZ.jpg",
+        "width": 2048
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2129152860298629120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxFPuabUAAHRYG.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129152584472813568"
+          ],
+          "media_source_tweet_id": [
+            "2129153601469882863"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129416464788836568",
+        "created_at": "2026-12-06T03:23:42.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129416464788836568"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "4764134012",
+              "start": 3,
+              "username": "matchach"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 100,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/1",
+              "media_key": "3_2129152584472813568",
+              "start": 77,
+              "url": "https://t.co/LcQvNEAFFm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129416464788836568",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2129152584472813568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2542
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129153601469882863",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @matchach: Puella Magi Madoka Magica  -Series Ⅲ\nThe Prophecy of the Tarot https://t.co/LcQvNEAFFm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129152584472813568",
+            "3_2129152605511430144",
+            "3_2129152749271134208",
+            "3_2129152766958518272",
+            "3_2129152785296003072",
+            "3_2129152827188826112",
+            "3_2129152860298629120"
+          ]
+        },
+        "author_id": "4764134012",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129153601469882863",
+        "created_at": "2026-12-05T09:59:11.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:59:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129153601469882863"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/1",
+              "media_key": "3_2129152584472813568",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/2",
+              "media_key": "3_2129152605511430144",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/3",
+              "media_key": "3_2129152749271134208",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/4",
+              "media_key": "3_2129152766958518272",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/5",
+              "media_key": "3_2129152785296003072",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/6",
+              "media_key": "3_2129152827188826112",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            },
+            {
+              "display_url": "pic.x.com/LcQvNEAFFm",
+              "end": 86,
+              "expanded_url": "https://x.com/matchach/status/2129153601469882863/photo/7",
+              "media_key": "3_2129152860298629120",
+              "start": 63,
+              "url": "https://t.co/LcQvNEAFFm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129153601469882863",
+        "lang": "tl",
+        "media_metadata": [
+          {
+            "media_key": "3_2129152584472813568"
+          },
+          {
+            "media_key": "3_2129152605511430144"
+          },
+          {
+            "media_key": "3_2129152749271134208"
+          },
+          {
+            "media_key": "3_2129152766958518272"
+          },
+          {
+            "media_key": "3_2129152785296003072"
+          },
+          {
+            "media_key": "3_2129152827188826112"
+          },
+          {
+            "media_key": "3_2129152860298629120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2468,
+          "impression_count": 140269,
+          "like_count": 14348,
+          "quote_count": 18,
+          "reply_count": 20,
+          "retweet_count": 2542
+        },
+        "reply_settings": "everyone",
+        "text": "Puella Magi Madoka Magica  -Series Ⅲ\nThe Prophecy of the Tarot https://t.co/LcQvNEAFFm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129416464788836568",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1345,
+          "following_count": 1357,
+          "like_count": 33717,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5682
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-15T18:44:19.000Z",
+        "description": "Illustrator🍬スィーツ魔女です。|中文/日本語/EN. | Comms closed (incl. comm.) 2026 |🚫no AI|✉️: matchachmat@gmail.com | Companion @CiloRanko",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 113,
+                "username": "CiloRanko"
+              }
+            ]
+          }
+        },
+        "id": "4764134012",
+        "is_identity_verified": false,
+        "location": "魔女の森・AI学習禁止",
+        "most_recent_tweet_id": "2129190043378192496",
+        "name": "Matcha🍵",
+        "pinned_tweet_id": "1291320736708046849",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4764134012/1644768504",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1505098216999886848/DL-2XsoI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 753510,
+          "following_count": 1664,
+          "like_count": 4381,
+          "listed_count": 4957,
+          "media_count": 231,
+          "tweet_count": 1392
+        },
+        "url": "",
+        "username": "matchach",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130813031471001601"
+      ],
+      "media_source_tweet_id": [
+        "2130813047258444208"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2131219012743049717",
+    "created_at": "2026-12-11T02:46:23.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T03:46:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131219012743049717"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 41,
+          "start": 17,
+          "tag": "今年も残りわずかなので今年一番伸びた作品を貼る"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1639419509600817152",
+          "start": 3,
+          "username": "aru_mainaka"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WQ77QBxpvI",
+          "end": 65,
+          "expanded_url": "https://x.com/aru_mainaka/status/2130813047258444208/video/1",
+          "media_key": "13_2130813031471001601",
+          "start": 42,
+          "url": "https://t.co/WQ77QBxpvI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131219012743049717",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2130813031471001601"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130813047258444208",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aru_mainaka: #今年も残りわずかなので今年一番伸びた作品を貼る https://t.co/WQ77QBxpvI"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7894,
+        "height": 872,
+        "media_key": "13_2130813031471001601",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130813031471001601/img/_2Sj-hrfzALZJVre.jpg",
+        "public_metrics": {
+          "view_count": 4698
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130813031471001601/vid/avc1/320x386/Pt1pl6ZMESqB59Mp.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130813031471001601/vid/avc1/480x580/Yyl3lBh-5FIvHy70.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130813031471001601/vid/avc1/720x872/w6hHTanSu9-YbnjL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130813031471001601/pl/2Y9Q8-n9ppuzRuyE.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130813031471001601"
+          ],
+          "media_source_tweet_id": [
+            "2130813047258444208"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2131219012743049717",
+        "created_at": "2026-12-11T02:46:23.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T03:46:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131219012743049717"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 17,
+              "tag": "今年も残りわずかなので今年一番伸びた作品を貼る"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1639419509600817152",
+              "start": 3,
+              "username": "aru_mainaka"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WQ77QBxpvI",
+              "end": 65,
+              "expanded_url": "https://x.com/aru_mainaka/status/2130813047258444208/video/1",
+              "media_key": "13_2130813031471001601",
+              "start": 42,
+              "url": "https://t.co/WQ77QBxpvI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131219012743049717",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2130813031471001601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130813047258444208",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aru_mainaka: #今年も残りわずかなので今年一番伸びた作品を貼る https://t.co/WQ77QBxpvI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130813031471001601"
+          ]
+        },
+        "author_id": "1639419509600817152",
+        "conversation_id": "2130813047258444208",
+        "created_at": "2026-12-09T23:53:13.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T00:53:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130813047258444208"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 0,
+              "tag": "今年も残りわずかなので今年一番伸びた作品を貼る"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WQ77QBxpvI",
+              "end": 48,
+              "expanded_url": "https://x.com/aru_mainaka/status/2130813047258444208/video/1",
+              "media_key": "13_2130813031471001601",
+              "start": 25,
+              "url": "https://t.co/WQ77QBxpvI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130813047258444208",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2130813031471001601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 122,
+          "impression_count": 13618,
+          "like_count": 549,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "#今年も残りわずかなので今年一番伸びた作品を貼る https://t.co/WQ77QBxpvI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2131219012743049717",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 1451,
+          "like_count": 34344,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5904
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-25T00:10:59.000Z",
+        "description": "ゲームやまどマギ、ミリプロ(🤍🎧/🥽🩵)\n仮面ライダーが大好きな高1です\n夜間定時制高校に通ってます\n@aru_eaka000 ←絵垢\nめちゃくちゃ自由に活動してるのでよろしくお願いします！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "aru_eaka000"
+              }
+            ]
+          }
+        },
+        "id": "1639419509600817152",
+        "is_identity_verified": false,
+        "location": "まばゆの汚部屋",
+        "most_recent_tweet_id": "2131211587247837320",
+        "name": "Aru(今年中猫化)",
+        "pinned_tweet_id": "2112327530887979478",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639419509600817152/1793804054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130642612046663680/CZ0BQCvs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 911,
+          "like_count": 37439,
+          "listed_count": 1,
+          "media_count": 650,
+          "tweet_count": 6992
+        },
+        "url": "",
+        "username": "aru_mainaka",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

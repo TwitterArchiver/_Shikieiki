@@ -1,0 +1,651 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131045397347057664"
+      ],
+      "media_source_tweet_id": [
+        "2131045424136085786"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2131172788551725123",
+    "created_at": "2026-12-10T23:42:42.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T00:42:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131172788551725123"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2113806997560975360",
+          "start": 3,
+          "username": "riko_homu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XzUX9oFQAK",
+          "end": 59,
+          "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/1",
+          "media_key": "3_2131045397347057664",
+          "start": 36,
+          "url": "https://t.co/XzUX9oFQAK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131172788551725123",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131045397347057664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131045424136085786",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @riko_homu: 「魔法少女まどか⭐︎マギカ」　1話〜4話 https://t.co/XzUX9oFQAK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2131045397347057664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL-f4UaQAA3-Oq.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2131045397338710016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL-f4Sa4AATHF6.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2131045397334564865",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL-f4RboAEqVHN.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2131045397342920706",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL-f4TbIAImafz.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131045397347057664"
+          ],
+          "media_source_tweet_id": [
+            "2131045424136085786"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2131172788551725123",
+        "created_at": "2026-12-10T23:42:42.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T00:42:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131172788551725123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2113806997560975360",
+              "start": 3,
+              "username": "riko_homu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XzUX9oFQAK",
+              "end": 59,
+              "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/1",
+              "media_key": "3_2131045397347057664",
+              "start": 36,
+              "url": "https://t.co/XzUX9oFQAK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131172788551725123",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131045397347057664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131045424136085786",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @riko_homu: 「魔法少女まどか⭐︎マギカ」　1話〜4話 https://t.co/XzUX9oFQAK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131045397347057664",
+            "3_2131045397338710016",
+            "3_2131045397334564865",
+            "3_2131045397342920706"
+          ]
+        },
+        "author_id": "2113806997560975360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2131045424136085786",
+        "created_at": "2026-12-10T15:16:36.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131045424136085786"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XzUX9oFQAK",
+              "end": 44,
+              "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/1",
+              "media_key": "3_2131045397347057664",
+              "start": 21,
+              "url": "https://t.co/XzUX9oFQAK"
+            },
+            {
+              "display_url": "pic.x.com/XzUX9oFQAK",
+              "end": 44,
+              "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/2",
+              "media_key": "3_2131045397338710016",
+              "start": 21,
+              "url": "https://t.co/XzUX9oFQAK"
+            },
+            {
+              "display_url": "pic.x.com/XzUX9oFQAK",
+              "end": 44,
+              "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/3",
+              "media_key": "3_2131045397334564865",
+              "start": 21,
+              "url": "https://t.co/XzUX9oFQAK"
+            },
+            {
+              "display_url": "pic.x.com/XzUX9oFQAK",
+              "end": 44,
+              "expanded_url": "https://x.com/riko_homu/status/2131045424136085786/photo/4",
+              "media_key": "3_2131045397342920706",
+              "start": 21,
+              "url": "https://t.co/XzUX9oFQAK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131045424136085786",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131045397347057664"
+          },
+          {
+            "media_key": "3_2131045397338710016"
+          },
+          {
+            "media_key": "3_2131045397334564865"
+          },
+          {
+            "media_key": "3_2131045397342920706"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 2154,
+          "like_count": 265,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "「魔法少女まどか⭐︎マギカ」　1話〜4話 https://t.co/XzUX9oFQAK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2131172788551725123",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1358,
+          "following_count": 1443,
+          "like_count": 34233,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5883
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T01:38:11.000Z",
+        "description": "장르팔비추 그림계\n일본계정(본계)→@riko01119",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "riko01119"
+              }
+            ]
+          }
+        },
+        "id": "2113806997560975360",
+        "is_identity_verified": false,
+        "location": "미타키하라",
+        "most_recent_tweet_id": "2131052213611245882",
+        "name": "리코",
+        "pinned_tweet_id": "2124492899119436114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113806997560975360/1793023097",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116918253599797248/f5Du2dHY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 26,
+          "like_count": 311,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "riko_homu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

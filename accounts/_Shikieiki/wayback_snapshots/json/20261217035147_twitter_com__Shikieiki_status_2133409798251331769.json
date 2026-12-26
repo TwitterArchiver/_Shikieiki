@@ -1,0 +1,498 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114673365344759808"
+      ],
+      "media_source_tweet_id": [
+        "2114673460907794889"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2133409798251331769",
+    "created_at": "2026-12-17T03:51:47.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T04:51:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133409798251331769"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1420359446048382982",
+          "start": 3,
+          "username": "ienekkkkko"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PMtoREy6DM",
+          "end": 45,
+          "expanded_url": "https://x.com/ienekkkkko/status/2114673460907794889/photo/1",
+          "media_key": "3_2114673365344759808",
+          "start": 22,
+          "url": "https://t.co/PMtoREy6DM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133409798251331769",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114673365344759808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 108
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114673460907794889",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ienekkkkko: 暁美ほむら https://t.co/PMtoREy6DM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2114673365344759808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjUOMVasAAKRoi.png",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114673365344759808"
+          ],
+          "media_source_tweet_id": [
+            "2114673460907794889"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2133409798251331769",
+        "created_at": "2026-12-17T03:51:47.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T04:51:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133409798251331769"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1420359446048382982",
+              "start": 3,
+              "username": "ienekkkkko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PMtoREy6DM",
+              "end": 45,
+              "expanded_url": "https://x.com/ienekkkkko/status/2114673460907794889/photo/1",
+              "media_key": "3_2114673365344759808",
+              "start": 22,
+              "url": "https://t.co/PMtoREy6DM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133409798251331769",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114673365344759808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 108
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114673460907794889",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ienekkkkko: 暁美ほむら https://t.co/PMtoREy6DM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114673365344759808"
+          ]
+        },
+        "author_id": "1420359446048382982",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2114673460907794889",
+        "created_at": "2026-10-26T11:00:16.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T12:00:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114673460907794889"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PMtoREy6DM",
+              "end": 29,
+              "expanded_url": "https://x.com/ienekkkkko/status/2114673460907794889/photo/1",
+              "media_key": "3_2114673365344759808",
+              "start": 6,
+              "url": "https://t.co/PMtoREy6DM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114673460907794889",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114673365344759808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 6321,
+          "like_count": 1017,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 108
+        },
+        "reply_settings": "everyone",
+        "text": "暁美ほむら https://t.co/PMtoREy6DM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133409811010355336",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 1544,
+          "like_count": 34986,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6118
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-28T12:24:28.000Z",
+        "description": "いえねこが苗字です 女ばかり　壁打ち気味\n創作百合/まどほむさや\n✉️連絡先→ ienekotukushi@gmail.com\nskeb→ https://t.co/5NS2tHlGgB\nfanbox→https://t.co/bew2Fc5HhK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@ienekkkkko",
+                "end": 93,
+                "expanded_url": "https://skeb.jp/@ienekkkkko",
+                "start": 70,
+                "url": "https://t.co/5NS2tHlGgB"
+              },
+              {
+                "display_url": "ienekkkkko.fanbox.cc",
+                "end": 124,
+                "expanded_url": "https://ienekkkkko.fanbox.cc/",
+                "start": 101,
+                "url": "https://t.co/bew2Fc5HhK"
+              }
+            ]
+          }
+        },
+        "id": "1420359446048382982",
+        "is_identity_verified": false,
+        "location": "お花畑(高山)",
+        "most_recent_tweet_id": "2133265559274033206",
+        "name": "いえねこいと🍓冬コミ3日目西1む33b",
+        "pinned_tweet_id": "2119353950319395286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1420359446048382982/1796570816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1859583091016335366/bmLPJ3jt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7019,
+          "following_count": 194,
+          "like_count": 13651,
+          "listed_count": 65,
+          "media_count": 227,
+          "tweet_count": 1068
+        },
+        "url": "",
+        "username": "ienekkkkko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

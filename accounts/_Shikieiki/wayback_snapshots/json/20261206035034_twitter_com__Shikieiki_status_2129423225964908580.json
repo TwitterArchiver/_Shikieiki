@@ -1,0 +1,494 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129081438423375872"
+      ],
+      "media_source_tweet_id": [
+        "2129081444769407355"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2129423225964908580",
+    "created_at": "2026-12-06T03:50:34.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:50:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129423225964908580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2879194190",
+          "start": 3,
+          "username": "highlow_white"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xF3dXAKWfM",
+          "end": 83,
+          "expanded_url": "https://x.com/highlow_white/status/2129081444769407355/photo/1",
+          "media_key": "3_2129081438423375872",
+          "start": 60,
+          "url": "https://t.co/xF3dXAKWfM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129423225964908580",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129081438423375872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 560
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129081444769407355",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @highlow_white: アルカナシャドウにフェイトちゃん衣装を着せた総天然色＋ちょっとした差分ですわよ！ https://t.co/xF3dXAKWfM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1832,
+        "media_key": "3_2129081438423375872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwESbMaYAAdMnR.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129081438423375872"
+          ],
+          "media_source_tweet_id": [
+            "2129081444769407355"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2129423225964908580",
+        "created_at": "2026-12-06T03:50:34.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:50:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129423225964908580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2879194190",
+              "start": 3,
+              "username": "highlow_white"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xF3dXAKWfM",
+              "end": 83,
+              "expanded_url": "https://x.com/highlow_white/status/2129081444769407355/photo/1",
+              "media_key": "3_2129081438423375872",
+              "start": 60,
+              "url": "https://t.co/xF3dXAKWfM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129423225964908580",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129081438423375872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 560
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129081444769407355",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @highlow_white: アルカナシャドウにフェイトちゃん衣装を着せた総天然色＋ちょっとした差分ですわよ！ https://t.co/xF3dXAKWfM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129081438423375872"
+          ]
+        },
+        "author_id": "2879194190",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          }
+        ],
+        "conversation_id": "2129081444769407355",
+        "created_at": "2026-12-05T05:12:27.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T06:12:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129081444769407355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xF3dXAKWfM",
+              "end": 64,
+              "expanded_url": "https://x.com/highlow_white/status/2129081444769407355/photo/1",
+              "media_key": "3_2129081438423375872",
+              "start": 41,
+              "url": "https://t.co/xF3dXAKWfM"
+            },
+            {
+              "display_url": "x.com/highlow_white/…",
+              "end": 88,
+              "expanded_url": "https://twitter.com/highlow_white/status/2129056774984753195",
+              "start": 65,
+              "url": "https://t.co/kaCSas9Apn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129081444769407355",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129081438423375872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 385,
+          "impression_count": 23062,
+          "like_count": 2396,
+          "quote_count": 5,
+          "reply_count": 5,
+          "retweet_count": 560
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129056774984753195",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "アルカナシャドウにフェイトちゃん衣装を着せた総天然色＋ちょっとした差分ですわよ！ https://t.co/xF3dXAKWfM https://t.co/kaCSas9Apn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129423225964908580",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1345,
+          "following_count": 1360,
+          "like_count": 33723,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5685
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-27T07:34:17.000Z",
+        "description": "褐色な女の子描く漫画マン！■絵はハイライトをチェキ！\n■ご依頼: highlow522312.white@gmail ﾀﾞｯｶｧﾑ\n■#skeb 登録用及び雑談アカ: @highlow_skeb\n■過去作: 同人誌、快楽天beast、アンスリウム、LO、きららF、マンガワン、Dreコミ",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 67,
+                "tag": "skeb"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 97,
+                "start": 84,
+                "username": "highlow_skeb"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/148630",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/148630",
+                "start": 0,
+                "url": "https://t.co/8jLBit0aJz"
+              }
+            ]
+          }
+        },
+        "id": "2879194190",
+        "is_identity_verified": true,
+        "location": "川を渡れば即東京",
+        "most_recent_tweet_id": "2129415718991188238",
+        "name": "廃狼(ほわいとはいろー ) a.k.a いとはちゃん！",
+        "pinned_tweet_id": "2128445807187923233",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2879194190/1681891997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1579855504981241857/TPbFEfwl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189447,
+          "following_count": 1437,
+          "like_count": 20027,
+          "listed_count": 1445,
+          "media_count": 73,
+          "tweet_count": 11148
+        },
+        "url": "https://t.co/8jLBit0aJz",
+        "username": "highlow_white",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

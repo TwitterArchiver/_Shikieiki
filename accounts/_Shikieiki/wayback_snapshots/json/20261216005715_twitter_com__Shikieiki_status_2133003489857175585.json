@@ -1,0 +1,435 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132876280819564544"
+      ],
+      "media_source_tweet_id": [
+        "2132876285089288472"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A genre for books, like Fiction",
+          "id": "85",
+          "name": "Book Genre"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Comics",
+          "id": "847521144173350912",
+          "name": "Comics"
+        }
+      }
+    ],
+    "conversation_id": "2133003489857175585",
+    "created_at": "2026-12-16T00:57:15.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T01:57:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133003489857175585"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1895754303526354945",
+          "start": 3,
+          "username": "wataru_05172025"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xu53o2aJUs",
+          "end": 60,
+          "expanded_url": "https://x.com/wataru_05172025/status/2132876285089288472/photo/1",
+          "media_key": "3_2132876280819564544",
+          "start": 37,
+          "url": "https://t.co/Xu53o2aJUs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133003489857175585",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132876280819564544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 81
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132876285089288472",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wataru_05172025: 今更漫画版が気になっています… https://t.co/Xu53o2aJUs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1012,
+        "media_key": "3_2132876280819564544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZl_rUwbQAANDtj.jpg",
+        "width": 718
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132876280819564544"
+          ],
+          "media_source_tweet_id": [
+            "2132876285089288472"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2133003489857175585",
+        "created_at": "2026-12-16T00:57:15.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T01:57:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133003489857175585"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1895754303526354945",
+              "start": 3,
+              "username": "wataru_05172025"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xu53o2aJUs",
+              "end": 60,
+              "expanded_url": "https://x.com/wataru_05172025/status/2132876285089288472/photo/1",
+              "media_key": "3_2132876280819564544",
+              "start": 37,
+              "url": "https://t.co/Xu53o2aJUs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133003489857175585",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132876280819564544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132876285089288472",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wataru_05172025: 今更漫画版が気になっています… https://t.co/Xu53o2aJUs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132876280819564544"
+          ]
+        },
+        "author_id": "1895754303526354945",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A genre for books, like Fiction",
+              "id": "85",
+              "name": "Book Genre"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Comics",
+              "id": "847521144173350912",
+              "name": "Comics"
+            }
+          }
+        ],
+        "conversation_id": "2132876285089288472",
+        "created_at": "2026-12-15T16:31:47.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T17:31:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132876285089288472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xu53o2aJUs",
+              "end": 39,
+              "expanded_url": "https://x.com/wataru_05172025/status/2132876285089288472/photo/1",
+              "media_key": "3_2132876280819564544",
+              "start": 16,
+              "url": "https://t.co/Xu53o2aJUs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132876285089288472",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132876280819564544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 2716,
+          "like_count": 502,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "今更漫画版が気になっています… https://t.co/Xu53o2aJUs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133003489857175585",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1534,
+          "like_count": 34849,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6084
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-01T08:36:21.000Z",
+        "description": "まどマギとウマといろいろ好きな学生です 絵を描きます ジャンルぶれぶれです",
+        "id": "1895754303526354945",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132876285089288472",
+        "name": "わたる",
+        "pinned_tweet_id": "2060765961624715710",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895754303526354945/1792739832",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101723827407630336/NPLEsYkz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4045,
+          "following_count": 184,
+          "like_count": 12328,
+          "listed_count": 11,
+          "media_count": 587,
+          "tweet_count": 2194
+        },
+        "url": "",
+        "username": "wataru_05172025",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

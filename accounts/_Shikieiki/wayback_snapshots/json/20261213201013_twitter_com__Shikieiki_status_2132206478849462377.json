@@ -1,0 +1,525 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131749758331133952"
+      ],
+      "media_source_tweet_id": [
+        "2131749765293670553"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2132206478849462377",
+    "created_at": "2026-12-13T20:10:13.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T21:10:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132206478849462377"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 40,
+          "start": 33,
+          "tag": "まどかマギカ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1384880435113521157",
+          "start": 3,
+          "username": "SS_lovemedo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZvHLvLcW6x",
+          "end": 64,
+          "expanded_url": "https://x.com/SS_lovemedo/status/2131749765293670553/photo/1",
+          "media_key": "3_2131749758331133952",
+          "start": 41,
+          "url": "https://t.co/ZvHLvLcW6x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132206478849462377",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131749758331133952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3138
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131749765293670553",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SS_lovemedo: ⌈ 待たせちゃってごめんね ⌋\n#まどかマギカ https://t.co/ZvHLvLcW6x"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1977,
+        "media_key": "3_2131749758331133952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZV_HFdaIAA2Cly.jpg",
+        "width": 2500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131749758331133952"
+          ],
+          "media_source_tweet_id": [
+            "2131749765293670553"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132206478849462377",
+        "created_at": "2026-12-13T20:10:13.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T21:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132206478849462377"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 33,
+              "tag": "まどかマギカ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1384880435113521157",
+              "start": 3,
+              "username": "SS_lovemedo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZvHLvLcW6x",
+              "end": 64,
+              "expanded_url": "https://x.com/SS_lovemedo/status/2131749765293670553/photo/1",
+              "media_key": "3_2131749758331133952",
+              "start": 41,
+              "url": "https://t.co/ZvHLvLcW6x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132206478849462377",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131749758331133952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3138
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131749765293670553",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SS_lovemedo: ⌈ 待たせちゃってごめんね ⌋\n#まどかマギカ https://t.co/ZvHLvLcW6x"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131749758331133952"
+          ]
+        },
+        "author_id": "1384880435113521157",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2131749765293670553",
+        "created_at": "2026-12-12T13:55:24.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T14:55:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131749765293670553"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 16,
+              "tag": "まどかマギカ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZvHLvLcW6x",
+              "end": 47,
+              "expanded_url": "https://x.com/SS_lovemedo/status/2131749765293670553/photo/1",
+              "media_key": "3_2131749758331133952",
+              "start": 24,
+              "url": "https://t.co/ZvHLvLcW6x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131749765293670553",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131749758331133952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2430,
+          "impression_count": 252972,
+          "like_count": 23917,
+          "quote_count": 109,
+          "reply_count": 4,
+          "retweet_count": 3138
+        },
+        "reply_settings": "everyone",
+        "text": "⌈ 待たせちゃってごめんね ⌋\n#まどかマギカ https://t.co/ZvHLvLcW6x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2132206478849462377",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 1496,
+          "like_count": 34609,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6008
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-21T14:43:29.000Z",
+        "description": "DOTORI 📧 ss.lovemedo@gmail.com |  🚫AI禁止 | 2027年仕事募集中  | 🍥PROPIC CLASS:: https://t.co/HVquRivPCS🍥",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "cafe.naver.com/propic7/6452",
+                "end": 95,
+                "expanded_url": "https://cafe.naver.com/propic7/6452",
+                "start": 72,
+                "url": "https://t.co/HVquRivPCS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/53697235",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/53697235",
+                "start": 0,
+                "url": "https://t.co/fASSyDTpmE"
+              }
+            ]
+          }
+        },
+        "id": "1384880435113521157",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132059165258567897",
+        "name": "𝑫𝑶𝑻𝑶𝑹𝑰",
+        "pinned_tweet_id": "2131749765293670553",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1384880435113521157/1743838095",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1751890658141642752/n8Z9hd8S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44537,
+          "following_count": 628,
+          "like_count": 23878,
+          "listed_count": 332,
+          "media_count": 197,
+          "tweet_count": 3052
+        },
+        "url": "https://t.co/fASSyDTpmE",
+        "username": "SS_lovemedo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

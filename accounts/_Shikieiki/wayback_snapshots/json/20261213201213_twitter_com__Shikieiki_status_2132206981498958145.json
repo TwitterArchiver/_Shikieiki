@@ -1,0 +1,465 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131819934695251968"
+      ],
+      "media_source_tweet_id": [
+        "2131820302707671170"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2132206981498958145",
+    "created_at": "2026-12-13T20:12:13.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T21:12:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132206981498958145"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 14,
+          "tag": "まどかマギカ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1865247257618190338",
+          "start": 3,
+          "username": "sogm1211"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hOukkGytM0",
+          "end": 45,
+          "expanded_url": "https://x.com/sogm1211/status/2131820302707671170/photo/1",
+          "media_key": "3_2131819934695251968",
+          "start": 22,
+          "url": "https://t.co/hOukkGytM0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132206981498958145",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2131819934695251968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 163
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131820302707671170",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sogm1211: #まどかマギカ https://t.co/hOukkGytM0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2232,
+        "media_key": "3_2131819934695251968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZW-74ybYAAF8Dz.jpg",
+        "width": 1767
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131819934695251968"
+          ],
+          "media_source_tweet_id": [
+            "2131820302707671170"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132206981498958145",
+        "created_at": "2026-12-13T20:12:13.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T21:12:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132206981498958145"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "まどかマギカ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1865247257618190338",
+              "start": 3,
+              "username": "sogm1211"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hOukkGytM0",
+              "end": 45,
+              "expanded_url": "https://x.com/sogm1211/status/2131820302707671170/photo/1",
+              "media_key": "3_2131819934695251968",
+              "start": 22,
+              "url": "https://t.co/hOukkGytM0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132206981498958145",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131819934695251968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 163
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131820302707671170",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sogm1211: #まどかマギカ https://t.co/hOukkGytM0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131819934695251968"
+          ]
+        },
+        "author_id": "1865247257618190338",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2131820302707671170",
+        "created_at": "2026-12-12T18:35:42.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T19:35:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131820302707671170"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "まどかマギカ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hOukkGytM0",
+              "end": 31,
+              "expanded_url": "https://x.com/sogm1211/status/2131820302707671170/photo/1",
+              "media_key": "3_2131819934695251968",
+              "start": 8,
+              "url": "https://t.co/hOukkGytM0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131820302707671170",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131819934695251968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 5603,
+          "like_count": 853,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 163
+        },
+        "reply_settings": "everyone",
+        "text": "#まどかマギカ https://t.co/hOukkGytM0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2132206981498958145",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 1498,
+          "like_count": 34611,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6010
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-07T04:09:41.000Z",
+        "description": "달소금\n게임 그림 낙서 덕질계\n(옵치 위주지만 다른 것도 가끔)\n고전애니 좋아해요",
+        "id": "1865247257618190338",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132115933829423614",
+        "name": "🌙🧂",
+        "pinned_tweet_id": "2129152740379279593",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1865247257618190338/1788629533",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132054210216902656/426fry_I_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 572,
+          "following_count": 20,
+          "like_count": 1538,
+          "listed_count": 2,
+          "media_count": 51,
+          "tweet_count": 389
+        },
+        "url": "",
+        "username": "sogm1211",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

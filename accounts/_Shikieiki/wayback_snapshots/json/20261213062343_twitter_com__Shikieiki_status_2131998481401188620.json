@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131653571204800512"
+      ],
+      "media_source_tweet_id": [
+        "2131655694516683240"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131998481401188620",
+    "created_at": "2026-12-13T06:23:43.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T07:23:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131998481401188620"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1533001754836537346",
+          "start": 3,
+          "username": "doggycene1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rH75jmaBD1",
+          "end": 81,
+          "expanded_url": "https://x.com/doggycene1/status/2131655694516683240/photo/1",
+          "media_key": "3_2131653571204800512",
+          "start": 58,
+          "url": "https://t.co/rH75jmaBD1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131998481401188620",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131653571204800512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131655694516683240",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @doggycene1: 在那之后她还是可以用非惯用手举起这么大的武器战斗，真的好强大，心理和肉体上都是。。 https://t.co/rH75jmaBD1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 561,
+        "media_key": "3_2131653571204800512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUnoQfa4AAU1zU.png",
+        "width": 693
+      },
+      {
+        "height": 482,
+        "media_key": "3_2131653578490294272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZUnoroasAA_6Dh.png",
+        "width": 526
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131653571204800512"
+          ],
+          "media_source_tweet_id": [
+            "2131655694516683240"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131998481401188620",
+        "created_at": "2026-12-13T06:23:43.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T07:23:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131998481401188620"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1533001754836537346",
+              "start": 3,
+              "username": "doggycene1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rH75jmaBD1",
+              "end": 81,
+              "expanded_url": "https://x.com/doggycene1/status/2131655694516683240/photo/1",
+              "media_key": "3_2131653571204800512",
+              "start": 58,
+              "url": "https://t.co/rH75jmaBD1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131998481401188620",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131653571204800512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131655694516683240",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @doggycene1: 在那之后她还是可以用非惯用手举起这么大的武器战斗，真的好强大，心理和肉体上都是。。 https://t.co/rH75jmaBD1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131653571204800512",
+            "3_2131653578490294272"
+          ]
+        },
+        "author_id": "1533001754836537346",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131655694516683240",
+        "created_at": "2026-12-12T07:41:36.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T08:41:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131655694516683240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rH75jmaBD1",
+              "end": 65,
+              "expanded_url": "https://x.com/doggycene1/status/2131655694516683240/photo/1",
+              "media_key": "3_2131653571204800512",
+              "start": 42,
+              "url": "https://t.co/rH75jmaBD1"
+            },
+            {
+              "display_url": "pic.x.com/rH75jmaBD1",
+              "end": 65,
+              "expanded_url": "https://x.com/doggycene1/status/2131655694516683240/photo/2",
+              "media_key": "3_2131653578490294272",
+              "start": 42,
+              "url": "https://t.co/rH75jmaBD1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131655694516683240",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131653571204800512"
+          },
+          {
+            "media_key": "3_2131653578490294272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 4534,
+          "like_count": 154,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "在那之后她还是可以用非惯用手举起这么大的武器战斗，真的好强大，心理和肉体上都是。。 https://t.co/rH75jmaBD1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2131998492411510864",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 1478,
+          "like_count": 34525,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 5966
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-04T08:24:44.000Z",
+        "description": "🚫ai 🈲搬运\n🇨🇳，机翻可能有误",
+        "id": "1533001754836537346",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131806028312506645",
+        "name": "doggycene-",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1533001754836537346/1795081362",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121513903767298048/rBlYL29W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 799,
+          "following_count": 238,
+          "like_count": 1149,
+          "listed_count": 2,
+          "media_count": 75,
+          "tweet_count": 653
+        },
+        "url": "",
+        "username": "doggycene1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

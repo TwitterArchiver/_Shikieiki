@@ -1,0 +1,525 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129574034321100800"
+      ],
+      "media_source_tweet_id": [
+        "2129574043926044815"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2129675362057765019",
+    "created_at": "2026-12-06T20:32:28.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T21:32:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129675362057765019"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 16,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 41,
+          "start": 28,
+          "tag": "madokamagica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1070995087721607174",
+          "start": 3,
+          "username": "winbow1016"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/eIdeigm8X3",
+          "end": 65,
+          "expanded_url": "https://x.com/winbow1016/status/2129574043926044815/photo/1",
+          "media_key": "3_2129574034321100800",
+          "start": 42,
+          "url": "https://t.co/eIdeigm8X3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129675362057765019",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2129574034321100800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 240
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129574043926044815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @winbow1016: #魔法少女まどかマギカ\n#madokamagica https://t.co/eIdeigm8X3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "3_2129574034321100800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3ETR6a0AAUvR1.jpg",
+        "width": 1304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129574034321100800"
+          ],
+          "media_source_tweet_id": [
+            "2129574043926044815"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129675362057765019",
+        "created_at": "2026-12-06T20:32:28.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T21:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129675362057765019"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 16,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 41,
+              "start": 28,
+              "tag": "madokamagica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1070995087721607174",
+              "start": 3,
+              "username": "winbow1016"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eIdeigm8X3",
+              "end": 65,
+              "expanded_url": "https://x.com/winbow1016/status/2129574043926044815/photo/1",
+              "media_key": "3_2129574034321100800",
+              "start": 42,
+              "url": "https://t.co/eIdeigm8X3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129675362057765019",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129574034321100800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 240
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129574043926044815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @winbow1016: #魔法少女まどかマギカ\n#madokamagica https://t.co/eIdeigm8X3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129574034321100800"
+          ]
+        },
+        "author_id": "1070995087721607174",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129574043926044815",
+        "created_at": "2026-12-06T13:49:52.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:49:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129574043926044815"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 25,
+              "start": 12,
+              "tag": "madokamagica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/eIdeigm8X3",
+              "end": 49,
+              "expanded_url": "https://x.com/winbow1016/status/2129574043926044815/photo/1",
+              "media_key": "3_2129574034321100800",
+              "start": 26,
+              "url": "https://t.co/eIdeigm8X3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129574043926044815",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2129574034321100800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 4935,
+          "like_count": 967,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 240
+        },
+        "reply_settings": "everyone",
+        "text": "#魔法少女まどかマギカ\n#madokamagica https://t.co/eIdeigm8X3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129675362057765019",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 1366,
+          "like_count": 33779,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5707
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-07T10:55:01.000Z",
+        "description": "=winbow｜🎨｜中/Eng/簡単な日本語ok｜🚫ai",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/31741269",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/31741269",
+                "start": 0,
+                "url": "https://t.co/HNmcZ8nxeA"
+              }
+            ]
+          }
+        },
+        "id": "1070995087721607174",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129574043926044815",
+        "name": "winbow",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1070995087721607174/1722565261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1856335534337208324/n6lNY6Oz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 693,
+          "following_count": 75,
+          "like_count": 102,
+          "listed_count": 4,
+          "media_count": 62,
+          "tweet_count": 69
+        },
+        "url": "https://t.co/HNmcZ8nxeA",
+        "username": "winbow1016",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

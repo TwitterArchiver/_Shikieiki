@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134393687002259456"
+      ],
+      "media_source_tweet_id": [
+        "2134393704337363192"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2134440358331474233",
+    "created_at": "2026-12-20T00:06:52.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T01:06:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134440358331474233"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 14,
+          "tag": "homura"
+        },
+        {
+          "end": 34,
+          "start": 22,
+          "tag": "HomuraAkemi"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1806963602970357760",
+          "start": 3,
+          "username": "1itsseen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x3os8Zm2GY",
+          "end": 69,
+          "expanded_url": "https://x.com/1itsseen/status/2134393704337363192/photo/1",
+          "media_key": "3_2134393687002259456",
+          "start": 46,
+          "url": "https://t.co/x3os8Zm2GY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134440358331474233",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2134393687002259456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 63
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134393704337363192",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1itsseen: #homura #HomuraAkemi fanart @-@ https://t.co/x3os8Zm2GY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2134393687002259456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ7jv_SbIAA849z.jpg",
+        "width": 1369
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2134393687002279936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ7jv_SbcAAe_lb.jpg",
+        "width": 1369
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134393687002259456"
+          ],
+          "media_source_tweet_id": [
+            "2134393704337363192"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134440358331474233",
+        "created_at": "2026-12-20T00:06:52.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T01:06:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134440358331474233"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "homura"
+            },
+            {
+              "end": 34,
+              "start": 22,
+              "tag": "HomuraAkemi"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1806963602970357760",
+              "start": 3,
+              "username": "1itsseen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x3os8Zm2GY",
+              "end": 69,
+              "expanded_url": "https://x.com/1itsseen/status/2134393704337363192/photo/1",
+              "media_key": "3_2134393687002259456",
+              "start": 46,
+              "url": "https://t.co/x3os8Zm2GY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134440358331474233",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2134393687002259456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134393704337363192",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1itsseen: #homura #HomuraAkemi fanart @-@ https://t.co/x3os8Zm2GY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134393687002259456",
+            "3_2134393687002279936"
+          ]
+        },
+        "author_id": "1806963602970357760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2134393704337363192",
+        "created_at": "2026-12-19T21:01:28.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T22:01:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134393704337363192"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "homura"
+            },
+            {
+              "end": 20,
+              "start": 8,
+              "tag": "HomuraAkemi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x3os8Zm2GY",
+              "end": 55,
+              "expanded_url": "https://x.com/1itsseen/status/2134393704337363192/photo/1",
+              "media_key": "3_2134393687002259456",
+              "start": 32,
+              "url": "https://t.co/x3os8Zm2GY"
+            },
+            {
+              "display_url": "pic.x.com/x3os8Zm2GY",
+              "end": 55,
+              "expanded_url": "https://x.com/1itsseen/status/2134393704337363192/photo/2",
+              "media_key": "3_2134393687002279936",
+              "start": 32,
+              "url": "https://t.co/x3os8Zm2GY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134393704337363192",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2134393687002259456"
+          },
+          {
+            "media_key": "3_2134393687002279936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 1446,
+          "like_count": 343,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 63
+        },
+        "reply_settings": "everyone",
+        "text": "#homura #HomuraAkemi fanart @-@ https://t.co/x3os8Zm2GY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134440358331474233",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1372,
+          "following_count": 1607,
+          "like_count": 35802,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6359
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-29T08:12:05.000Z",
+        "description": "",
+        "id": "1806963602970357760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134393704337363192",
+        "name": "seen",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1806963602970357760/1792941886",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114377793035542529/TRV_wEiQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 0,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "1itsseen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130203673737465856"
+      ],
+      "media_source_tweet_id": [
+        "2130203725256167672"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2130509753587835187",
+    "created_at": "2026-12-09T03:48:02.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T04:48:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130509753587835187"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 26,
+          "tag": "スタァライト"
+        },
+        {
+          "end": 49,
+          "start": 34,
+          "tag": "RevueStarlight"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1765295511240929280",
+          "start": 3,
+          "username": "ku_hui88938"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qmwnZ2ba1T",
+          "end": 73,
+          "expanded_url": "https://x.com/ku_hui88938/status/2130203725256167672/video/1",
+          "media_key": "13_2130203673737465856",
+          "start": 50,
+          "url": "https://t.co/qmwnZ2ba1T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130509753587835187",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2130203673737465856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 189
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130203725256167672",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ku_hui88938: 小光是好孩子吗？\n#スタァライト #RevueStarlight https://t.co/qmwnZ2ba1T"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17020,
+        "height": 720,
+        "media_key": "13_2130203673737465856",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130203673737465856/img/coBM-f0pV9tlqoc5.jpg",
+        "public_metrics": {
+          "view_count": 2609
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130203673737465856/vid/avc1/360x270/paJLsTi3AWZ8hNZk.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130203673737465856/vid/avc1/480x360/yAerm9gMWk_d0C1H.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130203673737465856/vid/avc1/960x720/4PVeouVMMTmppoOp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130203673737465856/pl/Pfb-k0KX2JheX0UW.m3u8?v=286"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130203673737465856"
+          ],
+          "media_source_tweet_id": [
+            "2130203725256167672"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130509753587835187",
+        "created_at": "2026-12-09T03:48:02.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T04:48:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130509753587835187"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 26,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 49,
+              "start": 34,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1765295511240929280",
+              "start": 3,
+              "username": "ku_hui88938"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qmwnZ2ba1T",
+              "end": 73,
+              "expanded_url": "https://x.com/ku_hui88938/status/2130203725256167672/video/1",
+              "media_key": "13_2130203673737465856",
+              "start": 50,
+              "url": "https://t.co/qmwnZ2ba1T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130509753587835187",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130203673737465856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 189
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130203725256167672",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ku_hui88938: 小光是好孩子吗？\n#スタァライト #RevueStarlight https://t.co/qmwnZ2ba1T"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130203673737465856"
+          ]
+        },
+        "author_id": "1765295511240929280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130203725256167672",
+        "created_at": "2026-12-08T07:32:00.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130203725256167672"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 16,
+              "start": 9,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 32,
+              "start": 17,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qmwnZ2ba1T",
+              "end": 56,
+              "expanded_url": "https://x.com/ku_hui88938/status/2130203725256167672/video/1",
+              "media_key": "13_2130203673737465856",
+              "start": 33,
+              "url": "https://t.co/qmwnZ2ba1T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130203725256167672",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2130203673737465856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 8212,
+          "like_count": 805,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 189
+        },
+        "reply_settings": "everyone",
+        "text": "小光是好孩子吗？\n#スタァライト #RevueStarlight https://t.co/qmwnZ2ba1T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130509753587835187",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1355,
+          "following_count": 1419,
+          "like_count": 34017,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5811
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-06T08:37:25.000Z",
+        "description": "🚫AI🚫20⬆️现实生活忙碌中……時不時會重溫HBR/少女歌剧/bangdream/lovelive\n只會製作百合向作品！！\n感謝您的觀看！\nChinese/English",
+        "id": "1765295511240929280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130277302848409853",
+        "name": "苦艾迴聲",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1765295511240929280/1709793033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998956436315934722/sJt3ZHyg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 961,
+          "following_count": 114,
+          "like_count": 1605,
+          "listed_count": 4,
+          "media_count": 64,
+          "tweet_count": 347
+        },
+        "url": "",
+        "username": "ku_hui88938",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

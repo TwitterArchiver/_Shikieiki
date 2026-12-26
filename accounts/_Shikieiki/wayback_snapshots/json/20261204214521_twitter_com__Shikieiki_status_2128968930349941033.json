@@ -1,0 +1,566 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128626479764525056"
+      ],
+      "media_source_tweet_id": [
+        "2128626529206931767"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+          "id": "1022475984325369856",
+          "name": "Mobile Suit Gundam"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+          "id": "1022475984325369856",
+          "name": "Mobile Suit Gundam"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2128968930349941033",
+    "created_at": "2026-12-04T21:45:21.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T22:45:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128968930349941033"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 22,
+          "tag": "プロポーズで愛溢れる未来を創る日"
+        },
+        {
+          "end": 56,
+          "start": 48,
+          "tag": "リリカルなのは"
+        },
+        {
+          "end": 63,
+          "start": 57,
+          "tag": "水星の魔女"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "188219708",
+          "start": 3,
+          "username": "tsukamotea"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6M38Z9gZoC",
+          "end": 87,
+          "expanded_url": "https://x.com/tsukamotea/status/2128626529206931767/photo/1",
+          "media_key": "3_2128626479764525056",
+          "start": 64,
+          "url": "https://t.co/6M38Z9gZoC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128968930349941033",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128626479764525056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128626529206931767",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tsukamotea: 12/4は #プロポーズで愛溢れる未来を創る日 なんですって。\n#リリカルなのは #水星の魔女 https://t.co/6M38Z9gZoC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1214,
+        "media_key": "3_2128626479764525056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYpmgWHa0AAazGR.jpg",
+        "width": 860
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128626479764525056"
+          ],
+          "media_source_tweet_id": [
+            "2128626529206931767"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1022475984325369856",
+              "name": "Mobile Suit Gundam"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1022475984325369856",
+              "name": "Mobile Suit Gundam"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2128968930349941033",
+        "created_at": "2026-12-04T21:45:21.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T22:45:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128968930349941033"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 22,
+              "tag": "プロポーズで愛溢れる未来を創る日"
+            },
+            {
+              "end": 56,
+              "start": 48,
+              "tag": "リリカルなのは"
+            },
+            {
+              "end": 63,
+              "start": 57,
+              "tag": "水星の魔女"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "188219708",
+              "start": 3,
+              "username": "tsukamotea"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6M38Z9gZoC",
+              "end": 87,
+              "expanded_url": "https://x.com/tsukamotea/status/2128626529206931767/photo/1",
+              "media_key": "3_2128626479764525056",
+              "start": 64,
+              "url": "https://t.co/6M38Z9gZoC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128968930349941033",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128626479764525056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128626529206931767",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tsukamotea: 12/4は #プロポーズで愛溢れる未来を創る日 なんですって。\n#リリカルなのは #水星の魔女 https://t.co/6M38Z9gZoC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128626479764525056"
+          ]
+        },
+        "author_id": "188219708",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1022475984325369856",
+              "name": "Mobile Suit Gundam"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t ",
+              "id": "1022475984325369856",
+              "name": "Mobile Suit Gundam"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2128626529206931767",
+        "created_at": "2026-12-03T23:04:47.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T00:04:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128626529206931767"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 6,
+              "tag": "プロポーズで愛溢れる未来を創る日"
+            },
+            {
+              "end": 40,
+              "start": 32,
+              "tag": "リリカルなのは"
+            },
+            {
+              "end": 47,
+              "start": 41,
+              "tag": "水星の魔女"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6M38Z9gZoC",
+              "end": 71,
+              "expanded_url": "https://x.com/tsukamotea/status/2128626529206931767/photo/1",
+              "media_key": "3_2128626479764525056",
+              "start": 48,
+              "url": "https://t.co/6M38Z9gZoC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128626529206931767",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128626479764525056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 14513,
+          "like_count": 734,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 117
+        },
+        "reply_settings": "everyone",
+        "text": "12/4は #プロポーズで愛溢れる未来を創る日 なんですって。\n#リリカルなのは #水星の魔女 https://t.co/6M38Z9gZoC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128968930349941033",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1338,
+          "like_count": 33579,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5622
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-08T05:45:38.000Z",
+        "description": "サークル「小作人列伝!!」代表 ゲーム会社勤務\nリリカルなのはで活動中。\nご連絡 tsukamotea★gma (★⇢＠)\n　※なのは・VIVY作品に関しては18禁NGです ：AI学習禁止\nhttps://t.co/BmsoI50JAf https://t.co/ci7AyNOfmq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/834081",
+                "end": 118,
+                "expanded_url": "http://pixiv.net/users/834081",
+                "start": 95,
+                "url": "https://t.co/BmsoI50JAf"
+              },
+              {
+                "display_url": "skeb.jp/@tsukamotea",
+                "end": 142,
+                "expanded_url": "http://skeb.jp/@tsukamotea",
+                "start": 119,
+                "url": "https://t.co/ci7AyNOfmq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amazon.jp/hz/wishlist/ls…",
+                "end": 23,
+                "expanded_url": "https://www.amazon.jp/hz/wishlist/ls/1UY6OV2BTPGWZ?ref_=wl_share",
+                "start": 0,
+                "url": "https://t.co/jYtAWtB4mc"
+              }
+            ]
+          }
+        },
+        "id": "188219708",
+        "is_identity_verified": false,
+        "location": "封神領域エルツヴァーユ・ほしい物リスト⇒",
+        "most_recent_tweet_id": "2128901936468627799",
+        "name": "C109三日目_西2あ33aつかもとたかし",
+        "pinned_tweet_id": "2079698625173811230",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/188219708/1682924236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909437525514764291/xvkfczni_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7984,
+          "following_count": 549,
+          "like_count": 63597,
+          "listed_count": 157,
+          "media_count": 22916,
+          "tweet_count": 630721
+        },
+        "url": "https://t.co/jYtAWtB4mc",
+        "username": "tsukamotea",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

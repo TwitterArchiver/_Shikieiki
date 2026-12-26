@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133953245961965568"
+      ],
+      "media_source_tweet_id": [
+        "2133953251003552023"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      }
+    ],
+    "conversation_id": "2134025291706376452",
+    "created_at": "2026-12-18T20:37:32.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T21:37:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134025291706376452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "4247570414",
+          "start": 3,
+          "username": "ST_321_JAPAN"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6nCBje4zj0",
+          "end": 87,
+          "expanded_url": "https://x.com/ST_321_JAPAN/status/2133953251003552023/photo/1",
+          "media_key": "3_2133953245961965568",
+          "start": 64,
+          "url": "https://t.co/6nCBje4zj0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134025291706376452",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2133953245961965568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133953251003552023",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ST_321_JAPAN: 『GHOST IN THE SHELL / 攻殻機動隊』\n公開当時の劇場宣伝用スチール写真 https://t.co/6nCBje4zj0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1650,
+        "media_key": "3_2133953245961965568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ1TK8ja0AAYwaR.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133953245961965568"
+          ],
+          "media_source_tweet_id": [
+            "2133953251003552023"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2134025291706376452",
+        "created_at": "2026-12-18T20:37:32.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T21:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134025291706376452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "4247570414",
+              "start": 3,
+              "username": "ST_321_JAPAN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6nCBje4zj0",
+              "end": 87,
+              "expanded_url": "https://x.com/ST_321_JAPAN/status/2133953251003552023/photo/1",
+              "media_key": "3_2133953245961965568",
+              "start": 64,
+              "url": "https://t.co/6nCBje4zj0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134025291706376452",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133953245961965568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133953251003552023",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ST_321_JAPAN: 『GHOST IN THE SHELL / 攻殻機動隊』\n公開当時の劇場宣伝用スチール写真 https://t.co/6nCBje4zj0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133953245961965568"
+          ]
+        },
+        "author_id": "4247570414",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2133953251003552023",
+        "created_at": "2026-12-18T15:51:16.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T16:51:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133953251003552023"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6nCBje4zj0",
+              "end": 69,
+              "expanded_url": "https://x.com/ST_321_JAPAN/status/2133953251003552023/photo/1",
+              "media_key": "3_2133953245961965568",
+              "start": 46,
+              "url": "https://t.co/6nCBje4zj0"
+            },
+            {
+              "display_url": "x.com/st_321_japan/s…",
+              "end": 93,
+              "expanded_url": "https://twitter.com/st_321_japan/status/2133953057629348214",
+              "start": 70,
+              "url": "https://t.co/pNrzoAjJNG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133953251003552023",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133953245961965568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 545,
+          "like_count": 73,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133953057629348214",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "『GHOST IN THE SHELL / 攻殻機動隊』\n公開当時の劇場宣伝用スチール写真 https://t.co/6nCBje4zj0 https://t.co/pNrzoAjJNG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134025291706376452",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1367,
+          "following_count": 1595,
+          "like_count": 35658,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6306
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-11-15T16:56:26.000Z",
+        "description": "【I L♡VE 攻殻機動隊】 ●My Favorite Things: 映画｜スター・ウォーズ｜エヴァンゲリオン｜COWBOY BEBOP｜ガンダム｜ HELLSING｜ラーゼフォン｜押井守 ●Collection: 台本・絵コンテ・原画・動画｜フィルム｜プロップ｜サイン",
+        "id": "4247570414",
+        "is_identity_verified": false,
+        "location": "均一なるマトリクスの裂け目の向こう",
+        "most_recent_tweet_id": "2133977063614984597",
+        "name": "ST-321",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4247570414/1709270021",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1763432351894519808/pTNkDUQ9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 500,
+          "like_count": 172788,
+          "listed_count": 18,
+          "media_count": 1780,
+          "tweet_count": 23284
+        },
+        "url": "",
+        "username": "ST_321_JAPAN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

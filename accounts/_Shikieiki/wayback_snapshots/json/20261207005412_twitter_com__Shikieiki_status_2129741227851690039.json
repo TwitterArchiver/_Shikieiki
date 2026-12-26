@@ -1,0 +1,525 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129517776696197120"
+      ],
+      "media_source_tweet_id": [
+        "2129531307268993196"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2129741227851690039",
+    "created_at": "2026-12-07T00:54:12.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T01:54:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129741227851690039"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 25,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 40,
+          "start": 37,
+          "tag": "粘土"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1543828084020822016",
+          "start": 3,
+          "username": "sandora_clay"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HhwIzV5nTn",
+          "end": 64,
+          "expanded_url": "https://x.com/sandora_clay/status/2129531307268993196/photo/1",
+          "media_key": "3_2129517776696197120",
+          "start": 41,
+          "url": "https://t.co/HhwIzV5nTn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129741227851690039",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129517776696197120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 96
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129531307268993196",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sandora_clay: 冒頭のトカゲ\n#魔法少女まどかマギカ\n#粘土 https://t.co/HhwIzV5nTn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1096,
+        "media_key": "3_2129517776696197120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2RIp7bQAAAPXt.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129517776696197120"
+          ],
+          "media_source_tweet_id": [
+            "2129531307268993196"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129741227851690039",
+        "created_at": "2026-12-07T00:54:12.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T01:54:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129741227851690039"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 25,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 40,
+              "start": 37,
+              "tag": "粘土"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1543828084020822016",
+              "start": 3,
+              "username": "sandora_clay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhwIzV5nTn",
+              "end": 64,
+              "expanded_url": "https://x.com/sandora_clay/status/2129531307268993196/photo/1",
+              "media_key": "3_2129517776696197120",
+              "start": 41,
+              "url": "https://t.co/HhwIzV5nTn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129741227851690039",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129517776696197120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 96
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129531307268993196",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sandora_clay: 冒頭のトカゲ\n#魔法少女まどかマギカ\n#粘土 https://t.co/HhwIzV5nTn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129517776696197120"
+          ]
+        },
+        "author_id": "1543828084020822016",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2129531307268993196",
+        "created_at": "2026-12-06T11:00:03.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129531307268993196"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 7,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 22,
+              "start": 19,
+              "tag": "粘土"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HhwIzV5nTn",
+              "end": 46,
+              "expanded_url": "https://x.com/sandora_clay/status/2129531307268993196/photo/1",
+              "media_key": "3_2129517776696197120",
+              "start": 23,
+              "url": "https://t.co/HhwIzV5nTn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129531307268993196",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129517776696197120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 7123,
+          "like_count": 892,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 96
+        },
+        "reply_settings": "everyone",
+        "text": "冒頭のトカゲ\n#魔法少女まどかマギカ\n#粘土 https://t.co/HhwIzV5nTn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129741227851690039",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1348,
+          "following_count": 1373,
+          "like_count": 33803,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5724
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-04T05:24:49.000Z",
+        "description": "自由に色んなフィギュア、立体物を作ってます。\n時々趣味制作投稿もします。\n背景イラスト: @teru_hitu\nイラスト本当にありがとうございます😭",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 45,
+                "username": "teru_hitu"
+              }
+            ]
+          }
+        },
+        "id": "1543828084020822016",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2129531307268993196",
+        "name": "Sandora＿Yu＿Sculpt",
+        "pinned_tweet_id": "2058862286689960332",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543828084020822016/1782899396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972270660740407296/KBBx44w4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 685,
+          "following_count": 812,
+          "like_count": 76393,
+          "listed_count": 1,
+          "media_count": 251,
+          "tweet_count": 993
+        },
+        "url": "",
+        "username": "sandora_clay",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

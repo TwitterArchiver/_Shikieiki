@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1314090301938696192"
+      ],
+      "media_source_tweet_id": [
+        "1314090947966271488"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2128934567814078510",
+    "created_at": "2026-12-04T19:28:49.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T20:28:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128934567814078510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1573502631217086479",
+          "start": 3,
+          "username": "baudoglaubao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x065QqEujQ",
+          "end": 67,
+          "expanded_url": "https://x.com/ElAcertijoOk/status/1314090947966271488/video/1",
+          "media_key": "7_1314090301938696192",
+          "start": 44,
+          "url": "https://t.co/x065QqEujQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128934567814078510",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "7_1314090301938696192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4254
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128238642942345600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @baudoglaubao: Saudades da minha vozinha https://t.co/x065QqEujQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30967,
+        "height": 1280,
+        "media_key": "7_1314090301938696192",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1314090301938696192/pu/img/8wRCD8pdZ1Z9kcL6.jpg",
+        "public_metrics": {
+          "view_count": 11659667
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1314090301938696192/pu/vid/320x568/JOh1rPxGCpBOPAMI.mp4?tag=10"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1314090301938696192/pu/vid/360x640/HbValHWlSWvI_yyc.mp4?tag=10"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1314090301938696192/pu/vid/720x1280/x1VoDTBJVGNXQecO.mp4?tag=10"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1314090301938696192/pu/pl/--j48V7JBGEGSCuw.m3u8?tag=10&v=e6a"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1314090301938696192"
+          ],
+          "media_source_tweet_id": [
+            "1314090947966271488"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2128934567814078510",
+        "created_at": "2026-12-04T19:28:49.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T20:28:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128934567814078510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1573502631217086479",
+              "start": 3,
+              "username": "baudoglaubao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x065QqEujQ",
+              "end": 67,
+              "expanded_url": "https://x.com/ElAcertijoOk/status/1314090947966271488/video/1",
+              "media_key": "7_1314090301938696192",
+              "start": 44,
+              "url": "https://t.co/x065QqEujQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128934567814078510",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1314090301938696192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4254
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128238642942345600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @baudoglaubao: Saudades da minha vozinha https://t.co/x065QqEujQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1314090301938696192"
+          ],
+          "media_source_tweet_id": [
+            "1314090947966271488"
+          ]
+        },
+        "author_id": "1573502631217086479",
+        "conversation_id": "2128238642942345600",
+        "created_at": "2026-12-02T21:23:27.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T22:23:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128238642942345600"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/x065QqEujQ",
+              "end": 49,
+              "expanded_url": "https://x.com/ElAcertijoOk/status/1314090947966271488/video/1",
+              "media_key": "7_1314090301938696192",
+              "start": 26,
+              "url": "https://t.co/x065QqEujQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128238642942345600",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1314090301938696192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7898,
+          "impression_count": 3168869,
+          "like_count": 49785,
+          "quote_count": 574,
+          "reply_count": 604,
+          "retweet_count": 4254
+        },
+        "reply_settings": "everyone",
+        "text": "Saudades da minha vozinha https://t.co/x065QqEujQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1314090301938696192"
+          ]
+        },
+        "author_id": "79218186",
+        "conversation_id": "1314090947966271488",
+        "created_at": "2020-10-08T06:31:11.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2020-10-08T07:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1314090947966271488"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u29QTJEJi6",
+              "end": 63,
+              "expanded_url": "https://x.com/ElAcertijoOk/status/1314090947966271488/video/1",
+              "media_key": "7_1314090301938696192",
+              "start": 40,
+              "url": "https://t.co/u29QTJEJi6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1314090947966271488",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "7_1314090301938696192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 553,
+          "impression_count": 0,
+          "like_count": 967,
+          "quote_count": 163,
+          "reply_count": 69,
+          "retweet_count": 131
+        },
+        "reply_settings": "everyone",
+        "text": "-Mamá, ¿viste mi SUBE? No la encuentro. https://t.co/u29QTJEJi6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128934567814078510",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1327,
+          "like_count": 33431,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5578
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T02:40:58.000Z",
+        "description": "",
+        "id": "1573502631217086479",
+        "is_identity_verified": false,
+        "location": "Brazil",
+        "most_recent_tweet_id": "2128875647967662364",
+        "name": "Baú do Glaubão 25: a fenix de bosta ressurge 2",
+        "pinned_tweet_id": "1829319484793864571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573502631217086479/1768298074",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011014090055938048/s93v_oNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 688,
+          "following_count": 171,
+          "like_count": 554,
+          "listed_count": 0,
+          "media_count": 117,
+          "tweet_count": 856
+        },
+        "url": "",
+        "username": "baudoglaubao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

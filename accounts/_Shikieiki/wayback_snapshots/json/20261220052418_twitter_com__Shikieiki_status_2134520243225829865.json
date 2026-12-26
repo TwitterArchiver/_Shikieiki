@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2134520243225829865",
+    "created_at": "2026-12-20T05:24:18.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T06:24:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134520243225829865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2126567308810215424",
+          "start": 3,
+          "username": "Ouroboros_035"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134520243225829865",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134259424315466122",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ouroboros_035: 我想屠中国精神科医生有没有懂的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2134520243225829865",
+        "created_at": "2026-12-20T05:24:18.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T06:24:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134520243225829865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2126567308810215424",
+              "start": 3,
+              "username": "Ouroboros_035"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134520243225829865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134259424315466122",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ouroboros_035: 我想屠中国精神科医生有没有懂的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126567308810215424",
+        "conversation_id": "2134259424315466122",
+        "created_at": "2026-12-19T12:07:54.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T13:07:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134259424315466122"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134259424315466122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 8092,
+          "like_count": 267,
+          "quote_count": 5,
+          "reply_count": 40,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "我想屠中国精神科医生有没有懂的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134520243225829865",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1375,
+          "following_count": 1608,
+          "like_count": 35829,
+          "listed_count": 1,
+          "media_count": 523,
+          "tweet_count": 6378
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T06:45:01.000Z",
+        "description": "将失而不还",
+        "id": "2126567308810215424",
+        "is_identity_verified": false,
+        "location": "愚人船",
+        "most_recent_tweet_id": "2134518526690181453",
+        "name": "林情2.0",
+        "pinned_tweet_id": "2133077346710159602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126567308810215424/1795848763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129471316633763840/juE3mrET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 175,
+          "like_count": 865,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 86
+        },
+        "url": "",
+        "username": "Ouroboros_035",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

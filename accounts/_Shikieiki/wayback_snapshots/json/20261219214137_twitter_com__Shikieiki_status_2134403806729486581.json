@@ -1,0 +1,396 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134324509415276544"
+      ],
+      "media_source_tweet_id": [
+        "2134332947570581555"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      }
+    ],
+    "conversation_id": "2134403806729486581",
+    "created_at": "2026-12-19T21:41:37.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T22:41:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134403806729486581"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 20,
+          "tag": "攻殻機動隊"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "807255243842953216",
+          "start": 3,
+          "username": "mutsu_XXXX"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XT3yQrwyEs",
+          "end": 50,
+          "expanded_url": "https://x.com/mutsu_XXXX/status/2134332947570581555/photo/1",
+          "media_key": "3_2134324509415276544",
+          "start": 27,
+          "url": "https://t.co/XT3yQrwyEs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134403806729486581",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2134324509415276544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 138
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134332947570581555",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mutsu_XXXX: 少佐 \n#攻殻機動隊 https://t.co/XT3yQrwyEs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2134324509415276544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ6k1UsbgAAN-BO.jpg",
+        "width": 699
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134324509415276544"
+          ],
+          "media_source_tweet_id": [
+            "2134332947570581555"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2134403806729486581",
+        "created_at": "2026-12-19T21:41:37.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T22:41:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134403806729486581"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 20,
+              "tag": "攻殻機動隊"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "807255243842953216",
+              "start": 3,
+              "username": "mutsu_XXXX"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XT3yQrwyEs",
+              "end": 50,
+              "expanded_url": "https://x.com/mutsu_XXXX/status/2134332947570581555/photo/1",
+              "media_key": "3_2134324509415276544",
+              "start": 27,
+              "url": "https://t.co/XT3yQrwyEs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134403806729486581",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134324509415276544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 138
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134332947570581555",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mutsu_XXXX: 少佐 \n#攻殻機動隊 https://t.co/XT3yQrwyEs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134324509415276544"
+          ]
+        },
+        "author_id": "807255243842953216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2134332947570581555",
+        "created_at": "2026-12-19T17:00:03.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T18:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134332947570581555"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 4,
+              "tag": "攻殻機動隊"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XT3yQrwyEs",
+              "end": 34,
+              "expanded_url": "https://x.com/mutsu_XXXX/status/2134332947570581555/photo/1",
+              "media_key": "3_2134324509415276544",
+              "start": 11,
+              "url": "https://t.co/XT3yQrwyEs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134332947570581555",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134324509415276544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 3994,
+          "like_count": 693,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "少佐 \n#攻殻機動隊 https://t.co/XT3yQrwyEs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134403817580212619",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1371,
+          "following_count": 1605,
+          "like_count": 35796,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6355
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-09T16:07:03.000Z",
+        "description": "絵、映画が好きです",
+        "id": "807255243842953216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134332947570581555",
+        "name": "むつ",
+        "pinned_tweet_id": "1225080318484287488",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1715640391037542400/3SQ_y_Vl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23579,
+          "following_count": 492,
+          "like_count": 52787,
+          "listed_count": 210,
+          "media_count": 1899,
+          "tweet_count": 11601
+        },
+        "url": "",
+        "username": "mutsu_XXXX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

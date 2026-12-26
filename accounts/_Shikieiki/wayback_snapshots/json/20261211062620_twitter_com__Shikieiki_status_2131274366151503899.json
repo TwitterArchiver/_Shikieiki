@@ -1,0 +1,483 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131006293309857793"
+      ],
+      "media_source_tweet_id": [
+        "2131006305431351761"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2131274366151503899",
+    "created_at": "2026-12-11T06:26:20.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T07:26:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131274366151503899"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 13,
+          "tag": "madoka_magica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1767704005575090176",
+          "start": 3,
+          "username": "jiye_P1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4sIxG95dsO",
+          "end": 51,
+          "expanded_url": "https://x.com/jiye_P1/status/2131006305431351761/photo/1",
+          "media_key": "3_2131006293309857793",
+          "start": 28,
+          "url": "https://t.co/4sIxG95dsO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131274366151503899",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2131006293309857793"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 359
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131006305431351761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiye_P1: #madoka_magica https://t.co/4sIxG95dsO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1356,
+        "media_key": "3_2131006293309857793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLa7ubbIAEnbzk.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131006293309857793"
+          ],
+          "media_source_tweet_id": [
+            "2131006305431351761"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2131274366151503899",
+        "created_at": "2026-12-11T06:26:20.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:26:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131274366151503899"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 13,
+              "tag": "madoka_magica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1767704005575090176",
+              "start": 3,
+              "username": "jiye_P1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4sIxG95dsO",
+              "end": 51,
+              "expanded_url": "https://x.com/jiye_P1/status/2131006305431351761/photo/1",
+              "media_key": "3_2131006293309857793",
+              "start": 28,
+              "url": "https://t.co/4sIxG95dsO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131274366151503899",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131006293309857793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 359
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131006305431351761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiye_P1: #madoka_magica https://t.co/4sIxG95dsO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131006293309857793"
+          ]
+        },
+        "author_id": "1767704005575090176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2131006305431351761",
+        "created_at": "2026-12-10T12:41:10.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T13:41:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131006305431351761"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 0,
+              "tag": "madoka_magica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4sIxG95dsO",
+              "end": 38,
+              "expanded_url": "https://x.com/jiye_P1/status/2131006305431351761/photo/1",
+              "media_key": "3_2131006293309857793",
+              "start": 15,
+              "url": "https://t.co/4sIxG95dsO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131006305431351761",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2131006293309857793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 431,
+          "impression_count": 29293,
+          "like_count": 3599,
+          "quote_count": 3,
+          "reply_count": 6,
+          "retweet_count": 359
+        },
+        "reply_settings": "everyone",
+        "text": "#madoka_magica https://t.co/4sIxG95dsO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2131274366151503899",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 1452,
+          "like_count": 34366,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5912
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-13T00:07:45.000Z",
+        "description": "上海cp33见！( ´͈ ᵕ ͈ )੭₎₎",
+        "id": "1767704005575090176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131169976321200627",
+        "name": "脊也",
+        "pinned_tweet_id": "2115075115033767951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1767704005575090176/1794999705",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985582524727238656/TuMQ_JKu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13237,
+          "following_count": 521,
+          "like_count": 1670,
+          "listed_count": 48,
+          "media_count": 47,
+          "tweet_count": 202
+        },
+        "url": "",
+        "username": "jiye_P1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

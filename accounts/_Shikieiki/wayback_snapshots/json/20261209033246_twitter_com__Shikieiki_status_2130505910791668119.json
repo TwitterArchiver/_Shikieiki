@@ -1,0 +1,507 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1418276436410920960",
+          "name": "Pixiv Fanbox"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1418276436410920960",
+          "name": "Pixiv Fanbox"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "id": "1196446161223028736",
+          "name": "Social media"
+        }
+      }
+    ],
+    "conversation_id": "2130505910791668119",
+    "created_at": "2026-12-09T03:32:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T04:32:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130505910791668119"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "106250445",
+          "start": 3,
+          "username": "higayukari"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130505910791668119",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130462286120886510",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @higayukari: ✨🍏【支援サイト更新_支援者限定】🍏✨\n\n📢過去作品の楽屋裏的な記事です✨\n\n今回は『なのはForce』より色指定_リインフォースツヴァイ（青制服）の色指定表です！\n\n制服＆ネクタイははやてとお揃いです✨\n\n🔽 FANBOX 🔽\nhttps://…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 765,
+        "media_key": "3_2130461656094547968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDrlqsbIAAwAZx.jpg",
+        "width": 765
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418276436410920960",
+              "name": "Pixiv Fanbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418276436410920960",
+              "name": "Pixiv Fanbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2130505910791668119",
+        "created_at": "2026-12-09T03:32:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T04:32:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130505910791668119"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "106250445",
+              "start": 3,
+              "username": "higayukari"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130505910791668119",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130462286120886510",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @higayukari: ✨🍏【支援サイト更新_支援者限定】🍏✨\n\n📢過去作品の楽屋裏的な記事です✨\n\n今回は『なのはForce』より色指定_リインフォースツヴァイ（青制服）の色指定表です！\n\n制服＆ネクタイははやてとお揃いです✨\n\n🔽 FANBOX 🔽\nhttps://…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130461656094547968"
+          ]
+        },
+        "author_id": "106250445",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418276436410920960",
+              "name": "Pixiv Fanbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1418325812932014086",
+              "name": "Fantia"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418276436410920960",
+              "name": "Pixiv Fanbox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1418325812932014086",
+              "name": "Fantia"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          }
+        ],
+        "conversation_id": "2130462286120886510",
+        "created_at": "2026-12-09T00:39:25.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130462286120886510"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "fanbox.cc/@higayukari/po…",
+              "end": 138,
+              "expanded_url": "https://www.fanbox.cc/@higayukari/posts/13073740",
+              "start": 115,
+              "unwound_url": "https://higayukari.fanbox.cc/posts/13073740",
+              "url": "https://t.co/tDrCuYvNnN"
+            },
+            {
+              "description": "緋賀ゆかり・FANTIA-りんごのもり-の投稿詳細",
+              "display_url": "fantia.jp/posts/4364962",
+              "end": 174,
+              "expanded_url": "https://fantia.jp/posts/4364962",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2130462290667532288/pBSNZdjc?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130462290667532288/pBSNZdjc?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 151,
+              "status": 200,
+              "title": "【支援者様限定公開】 826_【そうさくの楽屋裏！】色指定_リインフォースツヴァイ（青制服） - 緋賀ゆかり・FANTIA-りんごのもり- (緋賀ゆかり)の投稿｜ファンティア[Fantia]",
+              "unwound_url": "https://fantia.jp/posts/4364962",
+              "url": "https://t.co/CsM1usVf3w"
+            },
+            {
+              "display_url": "pic.x.com/bFABYdbJgK",
+              "end": 198,
+              "expanded_url": "https://x.com/higayukari/status/2130462286120886510/photo/1",
+              "media_key": "3_2130461656094547968",
+              "start": 175,
+              "url": "https://t.co/bFABYdbJgK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130462286120886510",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130461656094547968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "fanbox.cc/@higayukari/po…",
+                "end": 138,
+                "expanded_url": "https://www.fanbox.cc/@higayukari/posts/13073740",
+                "start": 115,
+                "url": "https://t.co/dxjg1uwSvS"
+              },
+              {
+                "display_url": "fantia.jp/posts/4364962",
+                "end": 174,
+                "expanded_url": "https://fantia.jp/posts/4364962",
+                "start": 151,
+                "url": "https://t.co/qAoQq0QAeH"
+              }
+            ]
+          },
+          "text": "✨🍏【支援サイト更新_支援者限定】🍏✨\n\n📢過去作品の楽屋裏的な記事です✨\n\n今回は『なのはForce』より色指定_リインフォースツヴァイ（青制服）の色指定表です！\n\n制服＆ネクタイははやてとお揃いです✨\n\n🔽 FANBOX 🔽\nhttps://t.co/dxjg1uwSvS\n\n🔽 Fantia 🔽\nhttps://t.co/qAoQq0QAeH\n\n※他、検索にてよろしくお願いします"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2121,
+          "like_count": 77,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "✨🍏【支援サイト更新_支援者限定】🍏✨\n\n📢過去作品の楽屋裏的な記事です✨\n\n今回は『なのはForce』より色指定_リインフォースツヴァイ（青制服）の色指定表です！\n\n制服＆ネクタイははやてとお揃いです✨\n\n🔽 FANBOX 🔽\nhttps://t.co/tDrCuYvNnN\n\n🔽 Fantia 🔽\nhttps://t.co/CsM1usVf3w https://t.co/bFABYdbJgK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130505910791668119",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1355,
+          "following_count": 1417,
+          "like_count": 33961,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5803
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-18T23:52:09.000Z",
+        "description": "漫画家_イラストレーター🍎コミカライズ２作連載中・KADOKAWA『マジカル☆エクスプローラー』#マジエク ・TOブックス『元貴族令嬢で未婚の母ですが、娘たちが可愛すぎて冒険者業も苦になりません』🍏まとめ→https://t.co/xIY7PxKtHq 同人→@higayukari2nd🌟他、ゲーム原画等",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 53,
+                "start": 48,
+                "tag": "マジエク"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 144,
+                "start": 130,
+                "username": "higayukari2nd"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lit.link/higayukari",
+                "end": 126,
+                "expanded_url": "http://lit.link/higayukari",
+                "start": 103,
+                "url": "https://t.co/xIY7PxKtHq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mekapen.blog116.fc2.com",
+                "end": 23,
+                "expanded_url": "http://mekapen.blog116.fc2.com",
+                "start": 0,
+                "url": "https://t.co/nj3zaw7i6L"
+              }
+            ]
+          }
+        },
+        "id": "106250445",
+        "is_identity_verified": false,
+        "location": "お仕事等の問い合わせ先→https://x.gd/XZW95",
+        "most_recent_tweet_id": "2130501512543793238",
+        "name": "緋賀ゆかり🍎マジエク４巻発売中＋TVアニメ放送中🧣＆元むす連載中",
+        "pinned_tweet_id": "2125148841481539908",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/106250445/1696284312",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107839256941236225/bSiPhl2i_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58631,
+          "following_count": 24298,
+          "like_count": 10221,
+          "listed_count": 1279,
+          "media_count": 4103,
+          "tweet_count": 25689
+        },
+        "url": "https://t.co/nj3zaw7i6L",
+        "username": "higayukari",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

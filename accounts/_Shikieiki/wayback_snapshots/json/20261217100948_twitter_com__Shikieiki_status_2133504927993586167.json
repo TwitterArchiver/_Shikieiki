@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133502522778374144"
+      ],
+      "media_source_tweet_id": [
+        "2133502527912149016"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Drinks",
+          "id": "834828264786898945",
+          "name": "Drinks"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drink Experience",
+          "id": "1006278636842782720",
+          "name": "Drink Experience"
+        }
+      }
+    ],
+    "conversation_id": "2133504927993586167",
+    "created_at": "2026-12-17T10:09:48.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T11:09:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133504927993586167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1366777785356705795",
+          "start": 3,
+          "username": "gyosite"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mTpxXKDY5N",
+          "end": 63,
+          "expanded_url": "https://x.com/gyosite/status/2133502527912149016/photo/1",
+          "media_key": "3_2133502522778374144",
+          "start": 40,
+          "url": "https://t.co/mTpxXKDY5N"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133504927993586167",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2133502522778374144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133502527912149016",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gyosite: なんだか強いお酒を飲んだみた〜〜〜〜い♡♡\n\n※パロ https://t.co/mTpxXKDY5N"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1406,
+        "media_key": "3_2133502522778374144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZu5PZ2a0AADMtW.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133502522778374144"
+          ],
+          "media_source_tweet_id": [
+            "2133502527912149016"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drink Experience",
+              "id": "1006278636842782720",
+              "name": "Drink Experience"
+            }
+          }
+        ],
+        "conversation_id": "2133504927993586167",
+        "created_at": "2026-12-17T10:09:48.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:09:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133504927993586167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1366777785356705795",
+              "start": 3,
+              "username": "gyosite"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mTpxXKDY5N",
+              "end": 63,
+              "expanded_url": "https://x.com/gyosite/status/2133502527912149016/photo/1",
+              "media_key": "3_2133502522778374144",
+              "start": 40,
+              "url": "https://t.co/mTpxXKDY5N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133504927993586167",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133502522778374144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133502527912149016",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gyosite: なんだか強いお酒を飲んだみた〜〜〜〜い♡♡\n\n※パロ https://t.co/mTpxXKDY5N"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133502522778374144"
+          ]
+        },
+        "author_id": "1366777785356705795",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drink Experience",
+              "id": "1006278636842782720",
+              "name": "Drink Experience"
+            }
+          }
+        ],
+        "conversation_id": "2133502527912149016",
+        "created_at": "2026-12-17T10:00:15.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:00:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133502527912149016"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mTpxXKDY5N",
+              "end": 50,
+              "expanded_url": "https://x.com/gyosite/status/2133502527912149016/photo/1",
+              "media_key": "3_2133502522778374144",
+              "start": 27,
+              "url": "https://t.co/mTpxXKDY5N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133502527912149016",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133502522778374144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 629,
+          "like_count": 82,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "なんだか強いお酒を飲んだみた〜〜〜〜い♡♡\n\n※パロ https://t.co/mTpxXKDY5N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133504927993586167",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 1561,
+          "like_count": 35211,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6173
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-02T15:50:03.000Z",
+        "description": "お気軽にまぶしと呼んでください！スタァライトのお絵描き【イラスト、デザインのご依頼はDMください！】skeb→ https://t.co/VSjR0nqjYG つなぐ→ https://t.co/dbzEDujqws お仕事募集中(1月納期◯2月納期△)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@gyosite",
+                "end": 79,
+                "expanded_url": "https://skeb.jp/@gyosite",
+                "start": 56,
+                "url": "https://t.co/VSjR0nqjYG"
+              },
+              {
+                "display_url": "tsunagu.cloud/users/gyosite",
+                "end": 108,
+                "expanded_url": "https://tsunagu.cloud/users/gyosite",
+                "start": 85,
+                "url": "https://t.co/dbzEDujqws"
+              }
+            ]
+          }
+        },
+        "id": "1366777785356705795",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133502527912149016",
+        "name": "底眩(まぶし)",
+        "pinned_tweet_id": "1977745728152740093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1366777785356705795/1778726133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1906898084522864640/I_tEOeML_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8848,
+          "following_count": 46,
+          "like_count": 60347,
+          "listed_count": 72,
+          "media_count": 1609,
+          "tweet_count": 17164
+        },
+        "url": "",
+        "username": "gyosite",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

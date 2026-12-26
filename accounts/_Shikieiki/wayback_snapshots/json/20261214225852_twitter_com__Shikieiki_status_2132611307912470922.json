@@ -1,0 +1,501 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132366820846018560"
+      ],
+      "media_source_tweet_id": [
+        "2132366827066163411"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2132611307912470922",
+    "created_at": "2026-12-14T22:58:52.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T23:58:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132611307912470922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2020724272071942144",
+          "start": 3,
+          "username": "mn_chi_7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0dxctIo6Rz",
+          "end": 51,
+          "expanded_url": "https://x.com/mn_chi_7/status/2132366827066163411/photo/1",
+          "media_key": "3_2132366820846018560",
+          "start": 28,
+          "url": "https://t.co/0dxctIo6Rz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132611307912470922",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2132366820846018560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 197
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132366827066163411",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mn_chi_7: 鹿目まどかを描きましたよ😉 https://t.co/0dxctIo6Rz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2132366820846018560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZewU2dbIAABdUd.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132366820846018560"
+          ],
+          "media_source_tweet_id": [
+            "2132366827066163411"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132611307912470922",
+        "created_at": "2026-12-14T22:58:52.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T23:58:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132611307912470922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2020724272071942144",
+              "start": 3,
+              "username": "mn_chi_7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0dxctIo6Rz",
+              "end": 51,
+              "expanded_url": "https://x.com/mn_chi_7/status/2132366827066163411/photo/1",
+              "media_key": "3_2132366820846018560",
+              "start": 28,
+              "url": "https://t.co/0dxctIo6Rz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132611307912470922",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132366820846018560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 197
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132366827066163411",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mn_chi_7: 鹿目まどかを描きましたよ😉 https://t.co/0dxctIo6Rz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132366820846018560"
+          ]
+        },
+        "author_id": "2020724272071942144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132366827066163411",
+        "created_at": "2026-12-14T06:47:23.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T07:47:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132366827066163411"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0dxctIo6Rz",
+              "end": 37,
+              "expanded_url": "https://x.com/mn_chi_7/status/2132366827066163411/photo/1",
+              "media_key": "3_2132366820846018560",
+              "start": 14,
+              "url": "https://t.co/0dxctIo6Rz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132366827066163411",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132366820846018560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 102,
+          "impression_count": 8272,
+          "like_count": 1439,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 197
+        },
+        "reply_settings": "everyone",
+        "text": "鹿目まどかを描きましたよ😉 https://t.co/0dxctIo6Rz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2132611317169324066",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1515,
+          "like_count": 34725,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6044
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-09T05:00:21.000Z",
+        "description": "少女ばかり描いているオタクです。よろしくお願いします。🌱絵のご依頼はskebからご検討ください▶︎https://t.co/HXpTn89zEc",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@mn_chi_7",
+                "end": 72,
+                "expanded_url": "https://skeb.jp/@mn_chi_7",
+                "start": 49,
+                "url": "https://t.co/HXpTn89zEc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/4421859",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/4421859",
+                "start": 0,
+                "url": "https://t.co/HtZLYkyfw2"
+              }
+            ]
+          }
+        },
+        "id": "2020724272071942144",
+        "is_identity_verified": false,
+        "location": "絵の使用・転載等はお断り致します",
+        "most_recent_tweet_id": "2132366827066163411",
+        "name": "わんまる7",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2020724272071942144/1788609119",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2020726105494409216/TpuUn9f3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1878,
+          "following_count": 26,
+          "like_count": 2187,
+          "listed_count": 10,
+          "media_count": 153,
+          "tweet_count": 459
+        },
+        "url": "https://t.co/HtZLYkyfw2",
+        "username": "mn_chi_7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

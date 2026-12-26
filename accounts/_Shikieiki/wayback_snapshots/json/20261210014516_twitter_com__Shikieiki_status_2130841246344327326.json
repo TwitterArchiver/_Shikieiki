@@ -1,0 +1,545 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130714502455017472"
+      ],
+      "media_source_tweet_id": [
+        "2130714513569943980"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2130841246344327326",
+    "created_at": "2026-12-10T01:45:16.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T02:45:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130841246344327326"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 28,
+          "tag": "スタァライト"
+        },
+        {
+          "end": 51,
+          "start": 36,
+          "tag": "RevueStarlight"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1342386916361039872",
+          "start": 3,
+          "username": "JeLLY0006"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/51MMQ7ReXM",
+          "end": 75,
+          "expanded_url": "https://x.com/JeLLY0006/status/2130714513569943980/photo/1",
+          "media_key": "3_2130714502455017472",
+          "start": 52,
+          "url": "https://t.co/51MMQ7ReXM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130841246344327326",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130714502455017472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 232
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130714513569943980",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JeLLY0006: みんなを守らなきゃ…\n-\n#スタァライト #RevueStarlight https://t.co/51MMQ7ReXM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3840,
+        "media_key": "3_2130714502455017472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZHRjQyawAALKBU.jpg",
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130714502455017472"
+          ],
+          "media_source_tweet_id": [
+            "2130714513569943980"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130841246344327326",
+        "created_at": "2026-12-10T01:45:16.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T02:45:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130841246344327326"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 28,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 51,
+              "start": 36,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1342386916361039872",
+              "start": 3,
+              "username": "JeLLY0006"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/51MMQ7ReXM",
+              "end": 75,
+              "expanded_url": "https://x.com/JeLLY0006/status/2130714513569943980/photo/1",
+              "media_key": "3_2130714502455017472",
+              "start": 52,
+              "url": "https://t.co/51MMQ7ReXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130841246344327326",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130714502455017472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 232
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130714513569943980",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JeLLY0006: みんなを守らなきゃ…\n-\n#スタァライト #RevueStarlight https://t.co/51MMQ7ReXM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130714502455017472"
+          ]
+        },
+        "author_id": "1342386916361039872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130714513569943980",
+        "created_at": "2026-12-09T17:21:41.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:21:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130714513569943980"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 13,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 36,
+              "start": 21,
+              "tag": "RevueStarlight"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/51MMQ7ReXM",
+              "end": 60,
+              "expanded_url": "https://x.com/JeLLY0006/status/2130714513569943980/photo/1",
+              "media_key": "3_2130714502455017472",
+              "start": 37,
+              "url": "https://t.co/51MMQ7ReXM"
+            },
+            {
+              "display_url": "x.com/hanbaagaakunka…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/hanbaagaakunkan/status/2130713966947266684",
+              "start": 61,
+              "url": "https://t.co/Hfme7z5nEU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130714513569943980",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130714502455017472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 8503,
+          "like_count": 1022,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 232
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130713966947266684",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "みんなを守らなきゃ…\n-\n#スタァライト #RevueStarlight https://t.co/51MMQ7ReXM https://t.co/Hfme7z5nEU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130841246344327326",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1356,
+          "following_count": 1437,
+          "like_count": 34168,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5861
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-25T08:29:24.000Z",
+        "description": "Email: jelly6lly@gamil.com \nHK｜者厘/Jelly｜イラストレーター\n無断使用・転載禁止",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jelly6lly.wixsite.com/jelly0006",
+                "end": 23,
+                "expanded_url": "https://jelly6lly.wixsite.com/jelly0006",
+                "start": 0,
+                "url": "https://t.co/4mQAo3hUaX"
+              }
+            ]
+          }
+        },
+        "id": "1342386916361039872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130739143563251778",
+        "name": "者厘🐕✏️お仕事募集中",
+        "pinned_tweet_id": "1806308319684096265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1342386916361039872/1774273939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099399943933026304/KNdwQWuJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 976,
+          "following_count": 420,
+          "like_count": 7900,
+          "listed_count": 6,
+          "media_count": 181,
+          "tweet_count": 489
+        },
+        "url": "https://t.co/4mQAo3hUaX",
+        "username": "JeLLY0006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

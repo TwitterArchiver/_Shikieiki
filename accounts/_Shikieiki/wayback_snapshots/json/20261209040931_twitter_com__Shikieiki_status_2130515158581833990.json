@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130228112462069760"
+      ],
+      "media_source_tweet_id": [
+        "2130228118208258468"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2130515158581833990",
+    "created_at": "2026-12-09T04:09:31.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T05:09:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130515158581833990"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1913981491006275585",
+          "start": 3,
+          "username": "Kuro_usa_x2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QNcHrgMVHk",
+          "end": 95,
+          "expanded_url": "https://x.com/Kuro_usa_x2/status/2130228118208258468/photo/1",
+          "media_key": "3_2130228112462069760",
+          "start": 72,
+          "url": "https://t.co/QNcHrgMVHk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130515158581833990",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130228112462069760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130228118208258468",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Kuro_usa_x2: レイヤーあるある\n大量の武器が家にある。\n\nまどか・ほむら・杏子・悪魔ほむら\nの 武器がございます💁🏻‍♀️ https://t.co/QNcHrgMVHk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130228112462069760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAXLo3aQAAa6NA.jpg",
+        "width": 947
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130228112453689344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAXLo1aYAAy7XR.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130228112462069760"
+          ],
+          "media_source_tweet_id": [
+            "2130228118208258468"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2130515158581833990",
+        "created_at": "2026-12-09T04:09:31.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T05:09:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130515158581833990"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1913981491006275585",
+              "start": 3,
+              "username": "Kuro_usa_x2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QNcHrgMVHk",
+              "end": 95,
+              "expanded_url": "https://x.com/Kuro_usa_x2/status/2130228118208258468/photo/1",
+              "media_key": "3_2130228112462069760",
+              "start": 72,
+              "url": "https://t.co/QNcHrgMVHk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130515158581833990",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130228112462069760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130228118208258468",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Kuro_usa_x2: レイヤーあるある\n大量の武器が家にある。\n\nまどか・ほむら・杏子・悪魔ほむら\nの 武器がございます💁🏻‍♀️ https://t.co/QNcHrgMVHk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130228112462069760",
+            "3_2130228112453689344"
+          ]
+        },
+        "author_id": "1913981491006275585",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2130228118208258468",
+        "created_at": "2026-12-08T09:08:55.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:08:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130228118208258468"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QNcHrgMVHk",
+              "end": 78,
+              "expanded_url": "https://x.com/Kuro_usa_x2/status/2130228118208258468/photo/1",
+              "media_key": "3_2130228112462069760",
+              "start": 55,
+              "url": "https://t.co/QNcHrgMVHk"
+            },
+            {
+              "display_url": "pic.x.com/QNcHrgMVHk",
+              "end": 78,
+              "expanded_url": "https://x.com/Kuro_usa_x2/status/2130228118208258468/photo/2",
+              "media_key": "3_2130228112453689344",
+              "start": 55,
+              "url": "https://t.co/QNcHrgMVHk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130228118208258468",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130228112462069760"
+          },
+          {
+            "media_key": "3_2130228112453689344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 7679,
+          "like_count": 614,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "レイヤーあるある\n大量の武器が家にある。\n\nまどか・ほむら・杏子・悪魔ほむら\nの 武器がございます💁🏻‍♀️ https://t.co/QNcHrgMVHk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130515158581833990",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1355,
+          "following_count": 1425,
+          "like_count": 34060,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5830
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-20T15:42:19.000Z",
+        "description": "🖤 Cosplayer × 被写体 │ まどマギ │ ダンロン\n💉 看護学生 @_kuro_usa_x3\n2025.05.18~",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 52,
+                "start": 39,
+                "username": "_kuro_usa_x3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/kuro_usa_x2",
+                "end": 23,
+                "expanded_url": "https://lit.link/kuro_usa_x2",
+                "start": 0,
+                "url": "https://t.co/cOuRMThQ1X"
+              }
+            ]
+          }
+        },
+        "id": "1913981491006275585",
+        "is_identity_verified": false,
+        "location": "関西中心 20⤴︎",
+        "most_recent_tweet_id": "2130330929390559450",
+        "name": "黒うさぎᕱᕱྀི",
+        "pinned_tweet_id": "2098405525721641161",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913981491006275585/1786797406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074523706681143296/YmjyfHAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2323,
+          "following_count": 1233,
+          "like_count": 14882,
+          "listed_count": 31,
+          "media_count": 134,
+          "tweet_count": 803
+        },
+        "url": "https://t.co/cOuRMThQ1X",
+        "username": "Kuro_usa_x2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

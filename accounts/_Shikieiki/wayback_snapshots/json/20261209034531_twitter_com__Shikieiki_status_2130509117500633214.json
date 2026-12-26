@@ -1,0 +1,483 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130284802029109248"
+      ],
+      "media_source_tweet_id": [
+        "2130284984674271629"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2130509117500633214",
+    "created_at": "2026-12-09T03:45:31.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T04:45:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130509117500633214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "787267793125150721",
+          "start": 3,
+          "username": "akira_akiramero"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DQN0p0iaA1",
+          "end": 93,
+          "expanded_url": "https://x.com/akira_akiramero/status/2130284984674271629/video/1",
+          "media_key": "13_2130284802029109248",
+          "start": 70,
+          "url": "https://t.co/DQN0p0iaA1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130509117500633214",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2130284802029109248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 995
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130284984674271629",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @akira_akiramero: ワルプルギスの廻天でやっぱ一番最初の闘いが胸熱でしたよね！\n魔法少女は殴り合ってこそ魔法少女！！ https://t.co/DQN0p0iaA1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25054,
+        "height": 2160,
+        "media_key": "13_2130284802029109248",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130284802029109248/img/xcPUe9kXS-OEaH7x.jpg",
+        "public_metrics": {
+          "view_count": 84659
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/pl/EJQYGW4tBiEjAjiI.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/vid/avc1/474x360/SWmowmjV0GoeGdFp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/vid/avc1/950x720/Cqf9j43PP2q6oEA6.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/vid/avc1/1426x1080/IqFq-AN_anjgWqpT.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/vid/avc1/2854x2160/79-ZgZZd5gK5-9yc.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130284802029109248/vid/avc1/356x270/6P6XkM2h96-aKMxJ.mp4"
+          }
+        ],
+        "width": 2854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130284802029109248"
+          ],
+          "media_source_tweet_id": [
+            "2130284984674271629"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2130509117500633214",
+        "created_at": "2026-12-09T03:45:31.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T04:45:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130509117500633214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "787267793125150721",
+              "start": 3,
+              "username": "akira_akiramero"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DQN0p0iaA1",
+              "end": 93,
+              "expanded_url": "https://x.com/akira_akiramero/status/2130284984674271629/video/1",
+              "media_key": "13_2130284802029109248",
+              "start": 70,
+              "url": "https://t.co/DQN0p0iaA1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130509117500633214",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2130284802029109248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 995
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130284984674271629",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @akira_akiramero: ワルプルギスの廻天でやっぱ一番最初の闘いが胸熱でしたよね！\n魔法少女は殴り合ってこそ魔法少女！！ https://t.co/DQN0p0iaA1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130284802029109248"
+          ]
+        },
+        "author_id": "787267793125150721",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2130284984674271629",
+        "created_at": "2026-12-08T12:54:53.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T13:54:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130284984674271629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DQN0p0iaA1",
+              "end": 72,
+              "expanded_url": "https://x.com/akira_akiramero/status/2130284984674271629/video/1",
+              "media_key": "13_2130284802029109248",
+              "start": 49,
+              "url": "https://t.co/DQN0p0iaA1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130284984674271629",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2130284802029109248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 966,
+          "impression_count": 191542,
+          "like_count": 4012,
+          "quote_count": 142,
+          "reply_count": 50,
+          "retweet_count": 996
+        },
+        "reply_settings": "everyone",
+        "text": "ワルプルギスの廻天でやっぱ一番最初の闘いが胸熱でしたよね！\n魔法少女は殴り合ってこそ魔法少女！！ https://t.co/DQN0p0iaA1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130509117500633214",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1355,
+          "following_count": 1417,
+          "like_count": 34009,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5808
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-15T12:24:03.000Z",
+        "description": "嫁に隠れてパチンコを打つ男🦈「打っていこうと思うん だ？」の人🐊\nギャンブル嫌いな嫁にGPSつけられても抜け道探しながら実践してます\nYouTubeで嫁に隠れて打つ動画配信中 登録者様7,000名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCoa5o…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCoa5o3si-AIaor6blUEvDZA",
+                "start": 0,
+                "url": "https://t.co/PvNxwiqSlF"
+              }
+            ]
+          }
+        },
+        "id": "787267793125150721",
+        "is_identity_verified": true,
+        "location": "小遣い30k(昼飯+スマホ代込み)、嫁に内緒なのでスマホ編集",
+        "most_recent_tweet_id": "2130508598505828543",
+        "name": "あきらあきらめろ【嫁に隠れてｽﾛｯﾄﾊﾟﾁﾝｺ日記】",
+        "pinned_tweet_id": "2108127450173788166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/787267793125150721/1758942117",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1524241760196898816/tBtRSOFN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14666,
+          "following_count": 6173,
+          "like_count": 280521,
+          "listed_count": 28,
+          "media_count": 9556,
+          "tweet_count": 75283
+        },
+        "url": "https://t.co/PvNxwiqSlF",
+        "username": "akira_akiramero",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

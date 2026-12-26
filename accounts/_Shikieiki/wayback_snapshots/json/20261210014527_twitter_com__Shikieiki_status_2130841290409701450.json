@@ -1,0 +1,426 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2130841290409701450",
+    "created_at": "2026-12-10T01:45:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T02:45:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130841290409701450"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 136,
+          "start": 125,
+          "tag": "レヴュースタァライト"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1160090121040830464",
+          "start": 3,
+          "username": "hanbaagaakunkan"
+        },
+        {
+          "end": 90,
+          "id": "1342386916361039872",
+          "start": 80,
+          "username": "JeLLY0006"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130841290409701450",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 82
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130713966947266684",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hanbaagaakunkan: 初めての99期聖翔祭、\n思うままに描いた。\nまた繰り返せたらいいな、あの日の輝きを。\n—————————\n後續版本→ @JeLLY0006 \n借了jelly的線稿來上色了.....！簡直是所向無敵的神構圖。\n#レヴュースタァライト #ス…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130713959892410368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZHRDrlaYAAycLa.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2130841290409701450",
+        "created_at": "2026-12-10T01:45:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T02:45:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130841290409701450"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 136,
+              "start": 125,
+              "tag": "レヴュースタァライト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1160090121040830464",
+              "start": 3,
+              "username": "hanbaagaakunkan"
+            },
+            {
+              "end": 90,
+              "id": "1342386916361039872",
+              "start": 80,
+              "username": "JeLLY0006"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130841290409701450",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130713966947266684",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hanbaagaakunkan: 初めての99期聖翔祭、\n思うままに描いた。\nまた繰り返せたらいいな、あの日の輝きを。\n—————————\n後續版本→ @JeLLY0006 \n借了jelly的線稿來上色了.....！簡直是所向無敵的神構圖。\n#レヴュースタァライト #ス…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130713959892410368"
+          ]
+        },
+        "author_id": "1160090121040830464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130713966947266684",
+        "created_at": "2026-12-09T17:19:31.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:19:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130713966947266684"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 115,
+              "start": 104,
+              "tag": "レヴュースタァライト"
+            },
+            {
+              "end": 123,
+              "start": 116,
+              "tag": "スタァライト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 69,
+              "id": "1342386916361039872",
+              "start": 59,
+              "username": "JeLLY0006"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FbW98sBCzu",
+              "end": 147,
+              "expanded_url": "https://x.com/hanbaagaakunkan/status/2130713966947266684/photo/1",
+              "media_key": "3_2130713959892410368",
+              "start": 124,
+              "url": "https://t.co/FbW98sBCzu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130713966947266684",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130713959892410368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 10809,
+          "like_count": 309,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 82
+        },
+        "reply_settings": "everyone",
+        "text": "初めての99期聖翔祭、\n思うままに描いた。\nまた繰り返せたらいいな、あの日の輝きを。\n—————————\n後續版本→ @JeLLY0006 \n借了jelly的線稿來上色了.....！簡直是所向無敵的神構圖。\n#レヴュースタァライト #スタァライト https://t.co/FbW98sBCzu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130841290409701450",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1356,
+          "following_count": 1438,
+          "like_count": 34169,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5862
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-10T07:26:53.000Z",
+        "description": "18↑//ツキです🇭🇰🌙🚺//絵を描いてます//i:Dai//表垢\n@tsuki_hbgkk//ご依頼、ご連絡はDMまでお願いします/\n委託開放/COMMS OPEN",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 34,
+                "username": "tsuki_hbgkk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/tsukiii_iii",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/tsukiii_iii",
+                "start": 0,
+                "url": "https://t.co/SIIwL4z2Wc"
+              }
+            ]
+          }
+        },
+        "id": "1160090121040830464",
+        "is_identity_verified": false,
+        "location": "翻訳はご自由にどうぞ🤝転載ヤメロ😘AI❌❌❌",
+        "most_recent_tweet_id": "2130715174646726659",
+        "name": "tsukiiiiii❄️RG34 R21-22",
+        "pinned_tweet_id": "2075222769311297804",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1160090121040830464/1757683796",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039394438645235712/kwsgJgIa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8186,
+          "following_count": 953,
+          "like_count": 145418,
+          "listed_count": 27,
+          "media_count": 3921,
+          "tweet_count": 33232
+        },
+        "url": "https://t.co/SIIwL4z2Wc",
+        "username": "hanbaagaakunkan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-25T08:29:24.000Z",
+        "description": "Email: jelly6lly@gamil.com \nHK｜者厘/Jelly｜イラストレーター\n無断使用・転載禁止",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jelly6lly.wixsite.com/jelly0006",
+                "end": 23,
+                "expanded_url": "https://jelly6lly.wixsite.com/jelly0006",
+                "start": 0,
+                "url": "https://t.co/4mQAo3hUaX"
+              }
+            ]
+          }
+        },
+        "id": "1342386916361039872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130739143563251778",
+        "name": "者厘🐕✏️お仕事募集中",
+        "pinned_tweet_id": "1806308319684096265",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1342386916361039872/1774273939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099399943933026304/KNdwQWuJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 976,
+          "following_count": 420,
+          "like_count": 7900,
+          "listed_count": 6,
+          "media_count": 181,
+          "tweet_count": 489
+        },
+        "url": "https://t.co/4mQAo3hUaX",
+        "username": "JeLLY0006",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

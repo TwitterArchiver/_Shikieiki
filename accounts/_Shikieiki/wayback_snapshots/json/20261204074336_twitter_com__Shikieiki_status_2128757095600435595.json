@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128527363915022336"
+      ],
+      "media_source_tweet_id": [
+        "2128527369342513249"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2128757095600435595",
+    "created_at": "2026-12-04T07:43:36.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T08:43:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128757095600435595"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1805511807639097344",
+          "start": 3,
+          "username": "moXxgn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C5wdg1S59S",
+          "end": 42,
+          "expanded_url": "https://x.com/moXxgn/status/2128527369342513249/photo/1",
+          "media_key": "3_2128527363915022336",
+          "start": 19,
+          "url": "https://t.co/C5wdg1S59S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128757095600435595",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2128527363915022336"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 755
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128527369342513249",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @moXxgn: 토모에 마미 https://t.co/C5wdg1S59S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1988,
+        "media_key": "3_2128527363915022336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoMXCzagAAzHos.jpg",
+        "width": 1985
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128527363915022336"
+          ],
+          "media_source_tweet_id": [
+            "2128527369342513249"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2128757095600435595",
+        "created_at": "2026-12-04T07:43:36.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128757095600435595"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1805511807639097344",
+              "start": 3,
+              "username": "moXxgn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C5wdg1S59S",
+              "end": 42,
+              "expanded_url": "https://x.com/moXxgn/status/2128527369342513249/photo/1",
+              "media_key": "3_2128527363915022336",
+              "start": 19,
+              "url": "https://t.co/C5wdg1S59S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128757095600435595",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2128527363915022336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 755
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128527369342513249",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @moXxgn: 토모에 마미 https://t.co/C5wdg1S59S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128527363915022336"
+          ]
+        },
+        "author_id": "1805511807639097344",
+        "conversation_id": "2128527369342513249",
+        "created_at": "2026-12-03T16:30:45.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:30:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128527369342513249"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C5wdg1S59S",
+              "end": 30,
+              "expanded_url": "https://x.com/moXxgn/status/2128527369342513249/photo/1",
+              "media_key": "3_2128527363915022336",
+              "start": 7,
+              "url": "https://t.co/C5wdg1S59S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128527369342513249",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2128527363915022336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 402,
+          "impression_count": 35709,
+          "like_count": 4858,
+          "quote_count": 15,
+          "reply_count": 2,
+          "retweet_count": 755
+        },
+        "reply_settings": "everyone",
+        "text": "토모에 마미 https://t.co/C5wdg1S59S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128757095600435595",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1311,
+          "like_count": 33308,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5540
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-25T08:02:20.000Z",
+        "description": "장르계X",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/moXxgn",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/moXxgn",
+                "start": 0,
+                "url": "https://t.co/UOnroXZLJQ"
+              }
+            ]
+          }
+        },
+        "id": "1805511807639097344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128527369342513249",
+        "name": "몽",
+        "pinned_tweet_id": "2122161125274071258",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1970399167915724800/r4EWxOgS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4386,
+          "following_count": 35,
+          "like_count": 10123,
+          "listed_count": 14,
+          "media_count": 50,
+          "tweet_count": 747
+        },
+        "url": "https://t.co/UOnroXZLJQ",
+        "username": "moXxgn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

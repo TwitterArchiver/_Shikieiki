@@ -1,0 +1,446 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2128845172704485376"
+      ],
+      "media_source_tweet_id": [
+        "2128845264014467200"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2128955317799260442",
+    "created_at": "2026-12-04T20:51:16.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T21:51:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128955317799260442"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2064188671209934849",
+          "start": 3,
+          "username": "p17tapa1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DKMyecuBQ2",
+          "end": 37,
+          "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/1",
+          "media_key": "16_2128845172704485376",
+          "start": 14,
+          "url": "https://t.co/DKMyecuBQ2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128955317799260442",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2128845172704485376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128845264014467200",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @p17tapa1: https://t.co/DKMyecuBQ2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "16_2128845172704485376",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYstZ8zbIAA7xBY.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYstZ8zbIAA7xBY.mp4"
+          }
+        ],
+        "width": 640
+      },
+      {
+        "height": 800,
+        "media_key": "16_2128845193860497408",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYstbLnaQAAJSgP.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYstbLnaQAAJSgP.mp4"
+          }
+        ],
+        "width": 640
+      },
+      {
+        "height": 640,
+        "media_key": "16_2128845210201567232",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYstcIfbMAAFkTb.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYstcIfbMAAFkTb.mp4"
+          }
+        ],
+        "width": 640
+      },
+      {
+        "height": 768,
+        "media_key": "16_2128845227167526912",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYstdHsbMAAstNk.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYstdHsbMAAstNk.mp4"
+          }
+        ],
+        "width": 640
+      },
+      {
+        "height": 512,
+        "media_key": "16_2128845249749614592",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYsteb0agAADy3i.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYsteb0agAADy3i.mp4"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2128845172704485376"
+          ],
+          "media_source_tweet_id": [
+            "2128845264014467200"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2128955317799260442",
+        "created_at": "2026-12-04T20:51:16.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:51:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128955317799260442"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2064188671209934849",
+              "start": 3,
+              "username": "p17tapa1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 37,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/1",
+              "media_key": "16_2128845172704485376",
+              "start": 14,
+              "url": "https://t.co/DKMyecuBQ2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128955317799260442",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2128845172704485376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128845264014467200",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @p17tapa1: https://t.co/DKMyecuBQ2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2128845172704485376",
+            "16_2128845193860497408",
+            "16_2128845210201567232",
+            "16_2128845227167526912",
+            "16_2128845249749614592"
+          ]
+        },
+        "author_id": "2064188671209934849",
+        "conversation_id": "2128845264014467200",
+        "created_at": "2026-12-04T13:33:57.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T14:33:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128845264014467200"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 23,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/1",
+              "media_key": "16_2128845172704485376",
+              "start": 0,
+              "url": "https://t.co/DKMyecuBQ2"
+            },
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 23,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/2",
+              "media_key": "16_2128845193860497408",
+              "start": 0,
+              "url": "https://t.co/DKMyecuBQ2"
+            },
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 23,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/3",
+              "media_key": "16_2128845210201567232",
+              "start": 0,
+              "url": "https://t.co/DKMyecuBQ2"
+            },
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 23,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/4",
+              "media_key": "16_2128845227167526912",
+              "start": 0,
+              "url": "https://t.co/DKMyecuBQ2"
+            },
+            {
+              "display_url": "pic.x.com/DKMyecuBQ2",
+              "end": 23,
+              "expanded_url": "https://x.com/p17tapa1/status/2128845264014467200/photo/5",
+              "media_key": "16_2128845249749614592",
+              "start": 0,
+              "url": "https://t.co/DKMyecuBQ2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128845264014467200",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2128845172704485376"
+          },
+          {
+            "media_key": "16_2128845193860497408"
+          },
+          {
+            "media_key": "16_2128845210201567232"
+          },
+          {
+            "media_key": "16_2128845227167526912"
+          },
+          {
+            "media_key": "16_2128845249749614592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 3196,
+          "like_count": 183,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/DKMyecuBQ2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128955317799260442",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1343,
+          "following_count": 1336,
+          "like_count": 33527,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5601
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T03:32:58.000Z",
+        "description": "サブ垢→https://t.co/JbkByC24Jf\nTiktok→https://t.co/WnKoi7lmcG\nマシュマロ→https://t.co/hYaxd1cmTo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/pi7tapa1",
+                "end": 27,
+                "expanded_url": "https://x.com/pi7tapa1",
+                "start": 4,
+                "url": "https://t.co/JbkByC24Jf"
+              },
+              {
+                "display_url": "lite.tiktok.com/t/ZS9AUPRpLwLo…",
+                "end": 58,
+                "expanded_url": "https://lite.tiktok.com/t/ZS9AUPRpLwLos-IZecM/",
+                "start": 35,
+                "url": "https://t.co/WnKoi7lmcG"
+              },
+              {
+                "display_url": "marshmallow-qa.com/wsgz7vy51b9fc7…",
+                "end": 88,
+                "expanded_url": "https://marshmallow-qa.com/wsgz7vy51b9fc7g?t=paF7pe&utm_medium=url_text&utm_source=promotion",
+                "start": 65,
+                "url": "https://t.co/hYaxd1cmTo"
+              }
+            ]
+          }
+        },
+        "id": "2064188671209934849",
+        "is_identity_verified": false,
+        "location": "自作発言、転載、AI禁止 ",
+        "most_recent_tweet_id": "2128845264014467200",
+        "name": "pinatapai",
+        "pinned_tweet_id": "2124497714104938545",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064188671209934849/1795444189",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093345657461620736/to2LO2NT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1100,
+          "following_count": 0,
+          "like_count": 5646,
+          "listed_count": 4,
+          "media_count": 98,
+          "tweet_count": 153
+        },
+        "url": "",
+        "username": "p17tapa1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

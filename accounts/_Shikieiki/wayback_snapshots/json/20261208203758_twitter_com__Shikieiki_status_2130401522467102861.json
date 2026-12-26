@@ -1,0 +1,544 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2130017014970478592"
+      ],
+      "media_source_tweet_id": [
+        "2130017038181753233"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Japanese voice actress and singer",
+          "id": "1070721107232092160",
+          "name": "Yukari Tamura"
+        }
+      },
+      {
+        "domain": {
+          "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+          "id": "56",
+          "name": "Actor"
+        },
+        "entity": {
+          "description": "Japanese voice actress and singer",
+          "id": "1070721107232092160",
+          "name": "Yukari Tamura"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Japanese voice actress and singer",
+          "id": "1070721107232092160",
+          "name": "Yukari Tamura"
+        }
+      }
+    ],
+    "conversation_id": "2130401522467102861",
+    "created_at": "2026-12-08T20:37:58.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T21:37:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130401522467102861"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 26,
+          "tag": "なのは"
+        },
+        {
+          "end": 38,
+          "start": 31,
+          "tag": "グリッド模写"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "844624161142026240",
+          "start": 3,
+          "username": "asada_masao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MU05pt5Pxq",
+          "end": 62,
+          "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/video/1",
+          "media_key": "13_2130017014970478592",
+          "start": 39,
+          "url": "https://t.co/MU05pt5Pxq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130401522467102861",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2130017014970478592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130017038181753233",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @asada_masao: 田村ゆかりです\n\n#なのは\n#グリッド模写 https://t.co/MU05pt5Pxq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60000,
+        "height": 508,
+        "media_key": "13_2130017014970478592",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130017014970478592/img/0JizydzxeFLcTa-i.jpg",
+        "public_metrics": {
+          "view_count": 266
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130017014970478592/vid/avc1/320x450/-sPi5NjBqaF5uqho.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2130017014970478592/vid/avc1/360x508/e2etn3dviwx3B59l.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2130017014970478592/pl/P0e7k37N8nnCtv61.m3u8"
+          }
+        ],
+        "width": 360
+      },
+      {
+        "height": 1414,
+        "media_key": "3_2130017025179500545",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9XMvdbwAEJzAV.jpg",
+        "width": 1000
+      },
+      {
+        "height": 1414,
+        "media_key": "3_2130017029541572608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9XM_tbsAAVmTd.jpg",
+        "width": 1000
+      },
+      {
+        "height": 1414,
+        "media_key": "3_2130017034285232129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY9XNRYaMAEdYrU.jpg",
+        "width": 1000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130017014970478592"
+          ],
+          "media_source_tweet_id": [
+            "2130017038181753233"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          }
+        ],
+        "conversation_id": "2130401522467102861",
+        "created_at": "2026-12-08T20:37:58.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:37:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130401522467102861"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 26,
+              "tag": "なのは"
+            },
+            {
+              "end": 38,
+              "start": 31,
+              "tag": "グリッド模写"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "844624161142026240",
+              "start": 3,
+              "username": "asada_masao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MU05pt5Pxq",
+              "end": 62,
+              "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/video/1",
+              "media_key": "13_2130017014970478592",
+              "start": 39,
+              "url": "https://t.co/MU05pt5Pxq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130401522467102861",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2130017014970478592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130017038181753233",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @asada_masao: 田村ゆかりです\n\n#なのは\n#グリッド模写 https://t.co/MU05pt5Pxq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2130017014970478592",
+            "3_2130017025179500545",
+            "3_2130017029541572608",
+            "3_2130017034285232129"
+          ]
+        },
+        "author_id": "844624161142026240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Japanese voice actress and singer",
+              "id": "1070721107232092160",
+              "name": "Yukari Tamura"
+            }
+          }
+        ],
+        "conversation_id": "2130017038181753233",
+        "created_at": "2026-12-07T19:10:10.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T20:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130017038181753233"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 9,
+              "tag": "なのは"
+            },
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "グリッド模写"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MU05pt5Pxq",
+              "end": 45,
+              "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/video/1",
+              "media_key": "13_2130017014970478592",
+              "start": 22,
+              "url": "https://t.co/MU05pt5Pxq"
+            },
+            {
+              "display_url": "pic.x.com/MU05pt5Pxq",
+              "end": 45,
+              "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/photo/2",
+              "media_key": "3_2130017025179500545",
+              "start": 22,
+              "url": "https://t.co/MU05pt5Pxq"
+            },
+            {
+              "display_url": "pic.x.com/MU05pt5Pxq",
+              "end": 45,
+              "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/photo/3",
+              "media_key": "3_2130017029541572608",
+              "start": 22,
+              "url": "https://t.co/MU05pt5Pxq"
+            },
+            {
+              "display_url": "pic.x.com/MU05pt5Pxq",
+              "end": 45,
+              "expanded_url": "https://x.com/asada_masao/status/2130017038181753233/photo/4",
+              "media_key": "3_2130017034285232129",
+              "start": 22,
+              "url": "https://t.co/MU05pt5Pxq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130017038181753233",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2130017014970478592"
+          },
+          {
+            "media_key": "3_2130017025179500545"
+          },
+          {
+            "media_key": "3_2130017029541572608"
+          },
+          {
+            "media_key": "3_2130017034285232129"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 874,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "田村ゆかりです\n\n#なのは\n#グリッド模写 https://t.co/MU05pt5Pxq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130401522467102861",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1354,
+          "following_count": 1404,
+          "like_count": 33919,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5785
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-22T18:57:47.000Z",
+        "description": "ガンダムや女の子の\nイラストを描いてます\n\n主に\nグリッド模写です\n\nYouTubeに\nゲーム配信とメイキング動画\nアップしてます\n\nよろしくお願いします☺️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCB8gM…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCB8gMp7jvyL6xGLhgTXIrDg?si=II3mfDlqfpPdzjvH",
+                "start": 0,
+                "url": "https://t.co/wHkkDITDbj"
+              }
+            ]
+          }
+        },
+        "id": "844624161142026240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130389812528218320",
+        "name": "朝田雅央",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/844624161142026240/1796399388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128879454009352192/GjP4PMpY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3537,
+          "following_count": 3301,
+          "like_count": 7814,
+          "listed_count": 37,
+          "media_count": 7708,
+          "tweet_count": 12468
+        },
+        "url": "https://t.co/wHkkDITDbj",
+        "username": "asada_masao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

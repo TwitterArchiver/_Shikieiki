@@ -1,0 +1,463 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129288054947168256"
+      ],
+      "media_source_tweet_id": [
+        "2129288060894675122"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2129403714884808821",
+    "created_at": "2026-12-06T02:33:02.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T03:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129403714884808821"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1628352185611476993",
+          "start": 3,
+          "username": "ririkaruhokkape"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/3Qk5gb6qsI",
+          "end": 74,
+          "expanded_url": "https://x.com/ririkaruhokkape/status/2129288060894675122/photo/1",
+          "media_key": "3_2129288054947168256",
+          "start": 51,
+          "url": "https://t.co/3Qk5gb6qsI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129403714884808821",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2129288054947168256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 48
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129288060894675122",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ririkaruhokkape: 絵チャで描いたものですー！！！\n本当に楽しかった…！！！！ https://t.co/3Qk5gb6qsI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1025,
+        "media_key": "3_2129288054947168256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYzANFubwAA_1pY.jpg",
+        "width": 1027
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129288054947168256"
+          ],
+          "media_source_tweet_id": [
+            "2129288060894675122"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2129403714884808821",
+        "created_at": "2026-12-06T02:33:02.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129403714884808821"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1628352185611476993",
+              "start": 3,
+              "username": "ririkaruhokkape"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Qk5gb6qsI",
+              "end": 74,
+              "expanded_url": "https://x.com/ririkaruhokkape/status/2129288060894675122/photo/1",
+              "media_key": "3_2129288054947168256",
+              "start": 51,
+              "url": "https://t.co/3Qk5gb6qsI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129403714884808821",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129288054947168256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129288060894675122",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ririkaruhokkape: 絵チャで描いたものですー！！！\n本当に楽しかった…！！！！ https://t.co/3Qk5gb6qsI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129288054947168256"
+          ]
+        },
+        "author_id": "1628352185611476993",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2129288060894675122",
+        "created_at": "2026-12-05T18:53:28.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T19:53:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129288060894675122"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3Qk5gb6qsI",
+              "end": 53,
+              "expanded_url": "https://x.com/ririkaruhokkape/status/2129288060894675122/photo/1",
+              "media_key": "3_2129288054947168256",
+              "start": 30,
+              "url": "https://t.co/3Qk5gb6qsI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129288060894675122",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129288054947168256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 2258,
+          "like_count": 213,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "絵チャで描いたものですー！！！\n本当に楽しかった…！！！！ https://t.co/3Qk5gb6qsI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129403714884808821",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1345,
+          "following_count": 1355,
+          "like_count": 33707,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5677
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-22T11:14:05.000Z",
+        "description": "リリカルなのは大好きなリリカルJKです！！18↑\nクロノ君のグッズが出て嬉しい！！！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ibispaint.com/artist1/162835…",
+                "end": 23,
+                "expanded_url": "https://ibispaint.com/artist1/1628352185611476993/",
+                "start": 0,
+                "url": "https://t.co/F29SqiocAL"
+              }
+            ]
+          }
+        },
+        "id": "1628352185611476993",
+        "is_identity_verified": false,
+        "location": "ミッドチルダ極北地区 ベルカ自治領",
+        "most_recent_tweet_id": "2129290550054633936",
+        "name": "ホットカーペット",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1628352185611476993/1777904202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1679755728754733056/d3gP66mg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 583,
+          "following_count": 591,
+          "like_count": 108093,
+          "listed_count": 10,
+          "media_count": 420,
+          "tweet_count": 7638
+        },
+        "url": "https://t.co/F29SqiocAL",
+        "username": "ririkaruhokkape",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

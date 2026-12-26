@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134256189202718720"
+      ],
+      "media_source_tweet_id": [
+        "2134256234228543555"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2134561160317776151",
+    "created_at": "2026-12-20T08:06:53.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T09:06:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134561160317776151"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2113117150840008704",
+          "start": 3,
+          "username": "ne1yqe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/gMnb6X56YE",
+          "end": 43,
+          "expanded_url": "https://x.com/ne1yqe/status/2134256234228543555/photo/1",
+          "media_key": "3_2134256189202718720",
+          "start": 20,
+          "url": "https://t.co/gMnb6X56YE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134561160317776151",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2134256189202718720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1047
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134256234228543555",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ne1yqe: ほむさや\n\n💎 https://t.co/gMnb6X56YE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2480,
+        "media_key": "3_2134256189202718720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ5mskEbYAA5WFV.jpg",
+        "width": 3508
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134256189202718720"
+          ],
+          "media_source_tweet_id": [
+            "2134256234228543555"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2134561160317776151",
+        "created_at": "2026-12-20T08:06:53.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T09:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134561160317776151"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2113117150840008704",
+              "start": 3,
+              "username": "ne1yqe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gMnb6X56YE",
+              "end": 43,
+              "expanded_url": "https://x.com/ne1yqe/status/2134256234228543555/photo/1",
+              "media_key": "3_2134256189202718720",
+              "start": 20,
+              "url": "https://t.co/gMnb6X56YE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134561160317776151",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134256189202718720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1047
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134256234228543555",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ne1yqe: ほむさや\n\n💎 https://t.co/gMnb6X56YE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134256189202718720"
+          ]
+        },
+        "author_id": "2113117150840008704",
+        "conversation_id": "2134256234228543555",
+        "created_at": "2026-12-19T11:55:13.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T12:55:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134256234228543555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gMnb6X56YE",
+              "end": 31,
+              "expanded_url": "https://x.com/ne1yqe/status/2134256234228543555/photo/1",
+              "media_key": "3_2134256189202718720",
+              "start": 8,
+              "url": "https://t.co/gMnb6X56YE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134256234228543555",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134256189202718720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1135,
+          "impression_count": 65607,
+          "like_count": 7121,
+          "quote_count": 19,
+          "reply_count": 19,
+          "retweet_count": 1047
+        },
+        "reply_settings": "everyone",
+        "text": "ほむさや\n\n💎 https://t.co/gMnb6X56YE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134561160317776151",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1375,
+          "following_count": 1610,
+          "like_count": 35875,
+          "listed_count": 1,
+          "media_count": 523,
+          "tweet_count": 6393
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-22T03:57:35.000Z",
+        "description": "辺境のほむさや垢\nフォロー失礼します\n (🎀+🦎+🧜‍♀️)",
+        "id": "2113117150840008704",
+        "is_identity_verified": false,
+        "location": "AI学習禁止🚫, 18⬆️",
+        "most_recent_tweet_id": "2134517196345020448",
+        "name": "トカゲまんじゅう",
+        "pinned_tweet_id": "2122636977367650733",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113117735056273408/OUDMMSdn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 27,
+          "like_count": 974,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 889
+        },
+        "url": "",
+        "username": "ne1yqe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

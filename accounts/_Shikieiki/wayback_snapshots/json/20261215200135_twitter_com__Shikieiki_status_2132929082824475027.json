@@ -1,0 +1,558 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132787793994952704"
+      ],
+      "media_source_tweet_id": [
+        "2132788726204096598"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2132929082824475027",
+    "created_at": "2026-12-15T20:01:35.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T21:01:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132929082824475027"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 28,
+          "start": 17,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 34,
+          "start": 29,
+          "tag": "まどマギ"
+        },
+        {
+          "end": 45,
+          "start": 35,
+          "tag": "ワルプルギスの廻天"
+        },
+        {
+          "end": 50,
+          "start": 46,
+          "tag": "마마마"
+        },
+        {
+          "end": 62,
+          "start": 51,
+          "tag": "마법소녀마도카마기카"
+        },
+        {
+          "end": 86,
+          "start": 63,
+          "tag": "PuellaMagiMadokaMagica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2024452096716918786",
+          "start": 3,
+          "username": "NOHO_145"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MctHTEecIC",
+          "end": 110,
+          "expanded_url": "https://x.com/NOHO_145/status/2132788726204096598/photo/1",
+          "media_key": "3_2132787793994952704",
+          "start": 87,
+          "url": "https://t.co/MctHTEecIC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132929082824475027",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2132787793994952704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132788726204096598",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NOHO_145: 🦎\n\n#魔法少女まどかマギカ #まどマギ\n#ワルプルギスの廻天\n#마마마 #마법소녀마도카마기카 #PuellaMagiMadokaMagica https://t.co/MctHTEecIC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2132787793994952704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkvMtpbsAAgACo.jpg",
+        "width": 1186
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132787793994952704"
+          ],
+          "media_source_tweet_id": [
+            "2132788726204096598"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132929082824475027",
+        "created_at": "2026-12-15T20:01:35.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T21:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132929082824475027"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 17,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 34,
+              "start": 29,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 45,
+              "start": 35,
+              "tag": "ワルプルギスの廻天"
+            },
+            {
+              "end": 50,
+              "start": 46,
+              "tag": "마마마"
+            },
+            {
+              "end": 62,
+              "start": 51,
+              "tag": "마법소녀마도카마기카"
+            },
+            {
+              "end": 86,
+              "start": 63,
+              "tag": "PuellaMagiMadokaMagica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2024452096716918786",
+              "start": 3,
+              "username": "NOHO_145"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MctHTEecIC",
+              "end": 110,
+              "expanded_url": "https://x.com/NOHO_145/status/2132788726204096598/photo/1",
+              "media_key": "3_2132787793994952704",
+              "start": 87,
+              "url": "https://t.co/MctHTEecIC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132929082824475027",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2132787793994952704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132788726204096598",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NOHO_145: 🦎\n\n#魔法少女まどかマギカ #まどマギ\n#ワルプルギスの廻天\n#마마마 #마법소녀마도카마기카 #PuellaMagiMadokaMagica https://t.co/MctHTEecIC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132787793994952704"
+          ]
+        },
+        "author_id": "2024452096716918786",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2132788726204096598",
+        "created_at": "2026-12-15T10:43:52.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T11:43:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132788726204096598"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 3,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "まどマギ"
+            },
+            {
+              "end": 31,
+              "start": 21,
+              "tag": "ワルプルギスの廻天"
+            },
+            {
+              "end": 36,
+              "start": 32,
+              "tag": "마마마"
+            },
+            {
+              "end": 48,
+              "start": 37,
+              "tag": "마법소녀마도카마기카"
+            },
+            {
+              "end": 72,
+              "start": 49,
+              "tag": "PuellaMagiMadokaMagica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MctHTEecIC",
+              "end": 96,
+              "expanded_url": "https://x.com/NOHO_145/status/2132788726204096598/photo/1",
+              "media_key": "3_2132787793994952704",
+              "start": 73,
+              "url": "https://t.co/MctHTEecIC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132788726204096598",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2132787793994952704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 1654,
+          "like_count": 240,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "🦎\n\n#魔法少女まどかマギカ #まどマギ\n#ワルプルギスの廻天\n#마마마 #마법소녀마도카마기카 #PuellaMagiMadokaMagica https://t.co/MctHTEecIC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2132929082824475027",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1527,
+          "like_count": 34800,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6063
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T11:53:05.000Z",
+        "description": "",
+        "id": "2024452096716918786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132791155859632358",
+        "name": "NOHO",
+        "pinned_tweet_id": "2070452006704337175",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024452096716918786/1782483679",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024453237978648577/jjc4xKyP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 34,
+          "like_count": 4286,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "NOHO_145",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

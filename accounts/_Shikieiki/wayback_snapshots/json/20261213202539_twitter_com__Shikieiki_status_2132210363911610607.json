@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131970409570689027"
+      ],
+      "media_source_tweet_id": [
+        "2131970419255390559"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2132210363911610607",
+    "created_at": "2026-12-13T20:25:39.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T21:25:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132210363911610607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1005831466356359173",
+          "start": 3,
+          "username": "niyane"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ze5oOhL4o7",
+          "end": 35,
+          "expanded_url": "https://x.com/niyane/status/2131970419255390559/video/1",
+          "media_key": "13_2131970409570689027",
+          "start": 12,
+          "url": "https://t.co/ze5oOhL4o7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132210363911610607",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2131970409570689027"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 300
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131970419255390559",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @niyane: https://t.co/ze5oOhL4o7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5013,
+        "height": 786,
+        "media_key": "13_2131970409570689027",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131970409570689027/img/qAuGfk1S9UYeq599.jpg",
+        "public_metrics": {
+          "view_count": 3741
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131970409570689027/vid/avc1/320x428/ymQk09l_-JVU5CbJ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131970409570689027/vid/avc1/480x642/2FchtxYxOp3CCkEB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131970409570689027/vid/avc1/586x786/bHLvfN7KWimsb6oG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131970409570689027/pl/vPEiP_IYQ2ZPVVGt.m3u8"
+          }
+        ],
+        "width": 586
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131970409570689027"
+          ],
+          "media_source_tweet_id": [
+            "2131970419255390559"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2132210363911610607",
+        "created_at": "2026-12-13T20:25:39.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T21:25:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132210363911610607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1005831466356359173",
+              "start": 3,
+              "username": "niyane"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ze5oOhL4o7",
+              "end": 35,
+              "expanded_url": "https://x.com/niyane/status/2131970419255390559/video/1",
+              "media_key": "13_2131970409570689027",
+              "start": 12,
+              "url": "https://t.co/ze5oOhL4o7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132210363911610607",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2131970409570689027"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 300
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131970419255390559",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @niyane: https://t.co/ze5oOhL4o7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131970409570689027"
+          ]
+        },
+        "author_id": "1005831466356359173",
+        "conversation_id": "2131970419255390559",
+        "created_at": "2026-12-13T04:32:12.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T05:32:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131970419255390559"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ze5oOhL4o7",
+              "end": 23,
+              "expanded_url": "https://x.com/niyane/status/2131970419255390559/video/1",
+              "media_key": "13_2131970409570689027",
+              "start": 0,
+              "url": "https://t.co/ze5oOhL4o7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131970419255390559",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2131970409570689027"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 108,
+          "impression_count": 15960,
+          "like_count": 1539,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 300
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/ze5oOhL4o7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2132210363911610607",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1364,
+          "following_count": 1502,
+          "like_count": 34639,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6020
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-10T15:18:03.000Z",
+        "description": "",
+        "id": "1005831466356359173",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132075031731880046",
+        "name": "C109 1日目(火) 東ア-71ab",
+        "pinned_tweet_id": "2131680906771628323",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1005831466356359173/1774013529",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115330832525398016/X2DoLUHI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31900,
+          "following_count": 46,
+          "like_count": 20855,
+          "listed_count": 206,
+          "media_count": 348,
+          "tweet_count": 701
+        },
+        "url": "",
+        "username": "niyane",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

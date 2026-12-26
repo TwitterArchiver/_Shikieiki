@@ -1,0 +1,512 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128517018848829440"
+      ],
+      "media_source_tweet_id": [
+        "2128517027291926568"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2128559146232594883",
+    "created_at": "2026-12-03T18:37:01.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T19:37:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128559146232594883"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 15,
+          "tag": "まどマギ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1619236593096880128",
+          "start": 3,
+          "username": "SABU_4242"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/o7AsO33Y0L",
+          "end": 44,
+          "expanded_url": "https://x.com/SABU_4242/status/2128517027291926568/photo/1",
+          "media_key": "3_2128517018848829440",
+          "start": 21,
+          "url": "https://t.co/o7AsO33Y0L"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128559146232594883",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2128517018848829440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128517027291926568",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SABU_4242: #まどマギ https://t.co/o7AsO33Y0L"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2047,
+        "media_key": "3_2128517018848829440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoC84bboAAzIWl.jpg",
+        "width": 2436
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128517018848829440"
+          ],
+          "media_source_tweet_id": [
+            "2128517027291926568"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2128559146232594883",
+        "created_at": "2026-12-03T18:37:01.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:37:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128559146232594883"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 15,
+              "tag": "まどマギ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1619236593096880128",
+              "start": 3,
+              "username": "SABU_4242"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7AsO33Y0L",
+              "end": 44,
+              "expanded_url": "https://x.com/SABU_4242/status/2128517027291926568/photo/1",
+              "media_key": "3_2128517018848829440",
+              "start": 21,
+              "url": "https://t.co/o7AsO33Y0L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128559146232594883",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128517018848829440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128517027291926568",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SABU_4242: #まどマギ https://t.co/o7AsO33Y0L"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128517018848829440"
+          ]
+        },
+        "author_id": "1619236593096880128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2128517027291926568",
+        "created_at": "2026-12-03T15:49:39.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128517027291926568"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "まどマギ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o7AsO33Y0L",
+              "end": 29,
+              "expanded_url": "https://x.com/SABU_4242/status/2128517027291926568/photo/1",
+              "media_key": "3_2128517018848829440",
+              "start": 6,
+              "url": "https://t.co/o7AsO33Y0L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128517027291926568",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2128517018848829440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 923,
+          "like_count": 136,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "#まどマギ https://t.co/o7AsO33Y0L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2128559146232594883",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1342,
+          "following_count": 1297,
+          "like_count": 33253,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5518
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-28T07:31:12.000Z",
+        "description": "💀 | 🔕 | 그림 백업계 | ᴄᴀɴᴏɴ×ᴏᴄ(夢/드림)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "crepe.cm/ko/@SABU_4242",
+                "end": 23,
+                "expanded_url": "https://crepe.cm/ko/@SABU_4242",
+                "start": 0,
+                "url": "https://t.co/TjExPNv96c"
+              }
+            ]
+          }
+        },
+        "id": "1619236593096880128",
+        "is_identity_verified": false,
+        "location": "i 홍라님 h 모피도나 님 ⓒ ♡",
+        "most_recent_tweet_id": "2128517027291926568",
+        "name": "໊",
+        "pinned_tweet_id": "2085742782640009315",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1619236593096880128/1793121579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124120958885830656/Sx9-nTL4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1033,
+          "following_count": 0,
+          "like_count": 32,
+          "listed_count": 4,
+          "media_count": 244,
+          "tweet_count": 247
+        },
+        "url": "https://t.co/TjExPNv96c",
+        "username": "SABU_4242",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

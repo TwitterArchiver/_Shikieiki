@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2128929878091416053",
+    "created_at": "2026-12-05T05:49:32.000Z",
+    "display_text_range": [
+      7,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T06:49:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129090775640416609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2125163250828607489",
+          "start": 0,
+          "username": "rk4xe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129090775640416609",
+    "in_reply_to_user_id": "2125163250828607489",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129086253425639427",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rk4xe 没列哦"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2129086253425639427].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2129086253425639427",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2129086253425639427"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2128929878091416053",
+        "created_at": "2026-12-05T05:49:32.000Z",
+        "display_text_range": [
+          7,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T06:49:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129090775640416609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2125163250828607489",
+              "start": 0,
+              "username": "rk4xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129090775640416609",
+        "in_reply_to_user_id": "2125163250828607489",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129086253425639427",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rk4xe 没列哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129090775640416609",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1344,
+          "following_count": 1344,
+          "like_count": 33651,
+          "listed_count": 1,
+          "media_count": 519,
+          "tweet_count": 5646
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-24T09:43:28.000Z",
+        "description": "巧克力/桥克力💊都回 17岁身高163 体重80斤 生理男取向男爱好男 \n不提供渠道不要问我感受我所有的东西都是正规医院购买按医嘱用药\n锁推啦₌᳐･֊･₌᳐੭",
+        "id": "2125163250828607489",
+        "is_identity_verified": false,
+        "location": "距离你1.7公里",
+        "most_recent_tweet_id": "2128838541799256468",
+        "name": "蔡徐坤爱od",
+        "pinned_tweet_id": "2128465329047380022",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125163250828607489/1795532582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125819816984645632/4kxekixd_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 439,
+          "like_count": 1154,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 667
+        },
+        "url": "",
+        "username": "rk4xe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1545953705274523648"
+      ],
+      "media_source_tweet_id": [
+        "1545953738053111813"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "conversation_id": "2133656738985558174",
+    "created_at": "2026-12-17T20:13:02.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T21:13:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133656738985558174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1539321118518964224",
+          "start": 3,
+          "username": "goreacc20"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2HPdMPIVO1",
+          "end": 38,
+          "expanded_url": "https://x.com/goreacc20/status/1545953738053111813/video/1",
+          "media_key": "7_1545953705274523648",
+          "start": 15,
+          "url": "https://t.co/2HPdMPIVO1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133656738985558174",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "7_1545953705274523648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 277
+    },
+    "referenced_tweets": [
+      {
+        "id": "1545953738053111813",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @goreacc20: https://t.co/2HPdMPIVO1"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28187,
+        "height": 1280,
+        "media_key": "7_1545953705274523648",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1545953705274523648/pu/img/sX9ee48b03iJGL8C.jpg",
+        "public_metrics": {
+          "view_count": 45639
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1545953705274523648/pu/vid/320x568/WGfJTuHBEXEzDInD.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1545953705274523648/pu/vid/480x852/G93YGmyBiUcQV-Q6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1545953705274523648/pu/vid/720x1280/hcFu8XLI2Ykj8fEF.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1545953705274523648/pu/pl/cSGjm6n8kXnLKpih.m3u8?tag=12&v=6bb"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1545953705274523648"
+          ],
+          "media_source_tweet_id": [
+            "1545953738053111813"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "conversation_id": "2133656738985558174",
+        "created_at": "2026-12-17T20:13:02.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T21:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133656738985558174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1539321118518964224",
+              "start": 3,
+              "username": "goreacc20"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2HPdMPIVO1",
+              "end": 38,
+              "expanded_url": "https://x.com/goreacc20/status/1545953738053111813/video/1",
+              "media_key": "7_1545953705274523648",
+              "start": 15,
+              "url": "https://t.co/2HPdMPIVO1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133656738985558174",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1545953705274523648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 277
+        },
+        "referenced_tweets": [
+          {
+            "id": "1545953738053111813",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @goreacc20: https://t.co/2HPdMPIVO1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1545953705274523648"
+          ]
+        },
+        "author_id": "1539321118518964224",
+        "conversation_id": "1545953738053111813",
+        "created_at": "2022-07-10T02:11:08.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2022-07-10T02:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1545953738053111813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2HPdMPIVO1",
+              "end": 23,
+              "expanded_url": "https://x.com/goreacc20/status/1545953738053111813/video/1",
+              "media_key": "7_1545953705274523648",
+              "start": 0,
+              "url": "https://t.co/2HPdMPIVO1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1545953738053111813",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "7_1545953705274523648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 238,
+          "impression_count": 0,
+          "like_count": 1478,
+          "quote_count": 65,
+          "reply_count": 21,
+          "retweet_count": 277
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/2HPdMPIVO1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133656738985558174",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1366,
+          "following_count": 1585,
+          "like_count": 35408,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6241
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-21T18:55:39.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "non-tw.⠀",
+                "end": 23,
+                "expanded_url": "http://non-tw.xn--6ii/",
+                "start": 0,
+                "url": "https://t.co/qn77Q45d5b"
+              }
+            ]
+          }
+        },
+        "id": "1539321118518964224",
+        "is_identity_verified": false,
+        "location": "#goretwt",
+        "most_recent_tweet_id": "1552301289324924928",
+        "name": "ؘ",
+        "pinned_tweet_id": "1544834808731385858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1539321118518964224/1655929084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1539703848855633920/PWC6HaEy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2166,
+          "following_count": 0,
+          "like_count": 32,
+          "listed_count": 4,
+          "media_count": 19,
+          "tweet_count": 54
+        },
+        "url": "https://t.co/qn77Q45d5b",
+        "username": "goreacc20",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

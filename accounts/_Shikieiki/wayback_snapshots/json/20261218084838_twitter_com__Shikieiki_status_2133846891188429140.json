@@ -1,0 +1,538 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133633605767192576"
+      ],
+      "media_source_tweet_id": [
+        "2133633634032926973"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2133846891188429140",
+    "created_at": "2026-12-18T08:48:38.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T09:48:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133846891188429140"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 33,
+          "start": 20,
+          "tag": "MadokaMagica"
+        },
+        {
+          "end": 41,
+          "start": 34,
+          "tag": "Madoka"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1997349646491156481",
+          "start": 3,
+          "username": "Teru55i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2zqSU5oDxd",
+          "end": 65,
+          "expanded_url": "https://x.com/Teru55i/status/2133633634032926973/photo/1",
+          "media_key": "3_2133633605767192576",
+          "start": 42,
+          "url": "https://t.co/2zqSU5oDxd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133846891188429140",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2133633605767192576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 111
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133633634032926973",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Teru55i: 💜💙💛🩷❤️\n#MadokaMagica #Madoka https://t.co/2zqSU5oDxd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2133633605767192576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwwdcCW4AAGQi3.jpg",
+        "width": 1350
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133633605767192576"
+          ],
+          "media_source_tweet_id": [
+            "2133633634032926973"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2133846891188429140",
+        "created_at": "2026-12-18T08:48:38.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T09:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133846891188429140"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 20,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 41,
+              "start": 34,
+              "tag": "Madoka"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1997349646491156481",
+              "start": 3,
+              "username": "Teru55i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2zqSU5oDxd",
+              "end": 65,
+              "expanded_url": "https://x.com/Teru55i/status/2133633634032926973/photo/1",
+              "media_key": "3_2133633605767192576",
+              "start": 42,
+              "url": "https://t.co/2zqSU5oDxd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133846891188429140",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2133633605767192576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 111
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133633634032926973",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Teru55i: 💜💙💛🩷❤️\n#MadokaMagica #Madoka https://t.co/2zqSU5oDxd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133633605767192576"
+          ]
+        },
+        "author_id": "1997349646491156481",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2133633634032926973",
+        "created_at": "2026-12-17T18:41:14.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:41:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133633634032926973"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 7,
+              "tag": "MadokaMagica"
+            },
+            {
+              "end": 28,
+              "start": 21,
+              "tag": "Madoka"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2zqSU5oDxd",
+              "end": 52,
+              "expanded_url": "https://x.com/Teru55i/status/2133633634032926973/photo/1",
+              "media_key": "3_2133633605767192576",
+              "start": 29,
+              "url": "https://t.co/2zqSU5oDxd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133633634032926973",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2133633605767192576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 70,
+          "impression_count": 4024,
+          "like_count": 722,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 111
+        },
+        "reply_settings": "everyone",
+        "text": "💜💙💛🩷❤️\n#MadokaMagica #Madoka https://t.co/2zqSU5oDxd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133846907650728413",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1367,
+          "following_count": 1589,
+          "like_count": 35519,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6255
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-06T16:57:40.000Z",
+        "description": "【AI学習禁止 無断転載禁止】no reupload, pfp ok\n¹⁸↑￤FA Account￤cms/oc 𒁷@Ryu55ei",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Ryu55ei"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/teru55i",
+                "end": 23,
+                "expanded_url": "https://vgen.co/teru55i",
+                "start": 0,
+                "url": "https://t.co/eMuFyVJd2p"
+              }
+            ]
+          }
+        },
+        "id": "1997349646491156481",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133633634032926973",
+        "name": "͏ ͏ ͏",
+        "pinned_tweet_id": "2078269172430090581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997349646491156481/1784333262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078270443178385408/W_CcTNY-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 458,
+          "like_count": 13161,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 1088
+        },
+        "url": "https://t.co/eMuFyVJd2p",
+        "username": "Teru55i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

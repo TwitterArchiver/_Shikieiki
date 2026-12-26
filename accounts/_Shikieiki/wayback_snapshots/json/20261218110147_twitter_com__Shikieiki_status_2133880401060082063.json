@@ -1,0 +1,382 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133652697450455040"
+      ],
+      "media_source_tweet_id": [
+        "2133652799397179589"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2133880401060082063",
+    "created_at": "2026-12-18T11:01:47.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:01:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133880401060082063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1168637213250334721",
+          "start": 3,
+          "username": "philosophymeme0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aOU57gJ9fC",
+          "end": 44,
+          "expanded_url": "https://x.com/philosophymeme0/status/2133652799397179589/video/1",
+          "media_key": "13_2133652697450455040",
+          "start": 21,
+          "url": "https://t.co/aOU57gJ9fC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133880401060082063",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2133652697450455040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 950
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133652799397179589",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @philosophymeme0: https://t.co/aOU57gJ9fC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 55966,
+        "height": 1144,
+        "media_key": "13_2133652697450455040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133652697450455040/img/nISR5rlT3IuNkqs3.jpg",
+        "public_metrics": {
+          "view_count": 577855
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133652697450455040/pl/8tJVWFI7WCxC50PX.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133652697450455040/vid/avc1/320x338/Hum5IueUHi2TRXsS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133652697450455040/vid/avc1/720x762/jVFT7I33xAL9VNne.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133652697450455040/vid/avc1/1080x1144/XFwOzaltxyr4WQKS.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133652697450455040/vid/avc1/480x508/oEDqf_TZ7fr1USsb.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133652697450455040"
+          ],
+          "media_source_tweet_id": [
+            "2133652799397179589"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133880401060082063",
+        "created_at": "2026-12-18T11:01:47.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:01:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133880401060082063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1168637213250334721",
+              "start": 3,
+              "username": "philosophymeme0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aOU57gJ9fC",
+              "end": 44,
+              "expanded_url": "https://x.com/philosophymeme0/status/2133652799397179589/video/1",
+              "media_key": "13_2133652697450455040",
+              "start": 21,
+              "url": "https://t.co/aOU57gJ9fC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133880401060082063",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2133652697450455040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 950
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133652799397179589",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @philosophymeme0: https://t.co/aOU57gJ9fC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133652697450455040"
+          ]
+        },
+        "author_id": "1168637213250334721",
+        "conversation_id": "2133652799397179589",
+        "created_at": "2026-12-17T19:57:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T20:57:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133652799397179589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aOU57gJ9fC",
+              "end": 23,
+              "expanded_url": "https://x.com/philosophymeme0/status/2133652799397179589/video/1",
+              "media_key": "13_2133652697450455040",
+              "start": 0,
+              "url": "https://t.co/aOU57gJ9fC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133652799397179589",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2133652697450455040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2533,
+          "impression_count": 1125024,
+          "like_count": 12470,
+          "quote_count": 81,
+          "reply_count": 92,
+          "retweet_count": 950
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/aOU57gJ9fC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133880401060082063",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1589,
+          "like_count": 35585,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6274
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-02T21:30:07.000Z",
+        "description": "(ノﾟ∀ﾟ)ノ⌒･*:.｡. .｡.:*･゜ﾟ･*☆\nadmin. @algaraabia",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 34,
+                "username": "algaraabia"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/philosophy_shi…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/philosophy_shitposting?igsh=aGZ0ZnB0c211bHAw",
+                "start": 0,
+                "url": "https://t.co/KAkHBy6zcB"
+              }
+            ]
+          }
+        },
+        "id": "1168637213250334721",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133731453150314676",
+        "name": "philosophy memes 🔗",
+        "pinned_tweet_id": "2093146981031973142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1168637213250334721/1757228293",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1964582232930082816/I6ajwTUd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 236301,
+          "following_count": 48,
+          "like_count": 1356,
+          "listed_count": 557,
+          "media_count": 2914,
+          "tweet_count": 2939
+        },
+        "url": "https://t.co/KAkHBy6zcB",
+        "username": "philosophymeme0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

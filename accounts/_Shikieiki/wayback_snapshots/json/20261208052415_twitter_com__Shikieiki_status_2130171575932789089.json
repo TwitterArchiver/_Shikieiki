@@ -1,0 +1,466 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130091857325473792"
+      ],
+      "media_source_tweet_id": [
+        "2130091862027288943"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2130171575932789089",
+    "created_at": "2026-12-08T05:24:15.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T06:24:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130171575932789089"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 22,
+          "tag": "pmmm"
+        },
+        {
+          "end": 41,
+          "start": 28,
+          "tag": "madokamagica"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1260467103397748737",
+          "start": 3,
+          "username": "enzavelim"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BN9RM4KAmT",
+          "end": 65,
+          "expanded_url": "https://x.com/enzavelim/status/2130091862027288943/photo/1",
+          "media_key": "3_2130091857325473792",
+          "start": 42,
+          "url": "https://t.co/BN9RM4KAmT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130171575932789089",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2130091857325473792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 330
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130091862027288943",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @enzavelim: cycles\n#pmmm #madokamagica https://t.co/BN9RM4KAmT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1398,
+        "media_key": "3_2130091857325473792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY-bQi7WQAAg-fn.jpg",
+        "width": 1762
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130091857325473792"
+          ],
+          "media_source_tweet_id": [
+            "2130091862027288943"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2130171575932789089",
+        "created_at": "2026-12-08T05:24:15.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T06:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130171575932789089"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 22,
+              "tag": "pmmm"
+            },
+            {
+              "end": 41,
+              "start": 28,
+              "tag": "madokamagica"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1260467103397748737",
+              "start": 3,
+              "username": "enzavelim"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BN9RM4KAmT",
+              "end": 65,
+              "expanded_url": "https://x.com/enzavelim/status/2130091862027288943/photo/1",
+              "media_key": "3_2130091857325473792",
+              "start": 42,
+              "url": "https://t.co/BN9RM4KAmT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130171575932789089",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130091857325473792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 330
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130091862027288943",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @enzavelim: cycles\n#pmmm #madokamagica https://t.co/BN9RM4KAmT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130091857325473792"
+          ]
+        },
+        "author_id": "1260467103397748737",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2130091862027288943",
+        "created_at": "2026-12-08T00:07:29.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130091862027288943"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 7,
+              "tag": "pmmm"
+            },
+            {
+              "end": 26,
+              "start": 13,
+              "tag": "madokamagica"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BN9RM4KAmT",
+              "end": 50,
+              "expanded_url": "https://x.com/enzavelim/status/2130091862027288943/photo/1",
+              "media_key": "3_2130091857325473792",
+              "start": 27,
+              "url": "https://t.co/BN9RM4KAmT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130091862027288943",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130091857325473792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 126,
+          "impression_count": 5472,
+          "like_count": 1353,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 330
+        },
+        "reply_settings": "everyone",
+        "text": "cycles\n#pmmm #madokamagica https://t.co/BN9RM4KAmT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130171575932789089",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 1386,
+          "like_count": 33877,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5761
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T07:09:19.000Z",
+        "description": "",
+        "id": "1260467103397748737",
+        "is_identity_verified": false,
+        "location": "🇧🇷 20, he/him",
+        "most_recent_tweet_id": "2130091862027288943",
+        "name": "avelãa",
+        "pinned_tweet_id": "2102733902679089334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260467103397748737/1793565560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993143683462422528/Fc5BL6TQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 512,
+          "following_count": 1294,
+          "like_count": 52865,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "enzavelim",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130285983501549568"
+      ],
+      "media_source_tweet_id": [
+        "2130287890110587251"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544274442051584",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+          "id": "1017115427795681281",
+          "name": "Shojo Kageki Revue Starlight"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      }
+    ],
+    "conversation_id": "2130510139631542518",
+    "created_at": "2026-12-09T03:49:34.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T04:49:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130510139631542518"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 28,
+          "tag": "スタァライト"
+        },
+        {
+          "end": 42,
+          "start": 37,
+          "tag": "露崎真昼"
+        },
+        {
+          "end": 48,
+          "start": 43,
+          "tag": "愛城華恋"
+        },
+        {
+          "end": 55,
+          "start": 49,
+          "tag": "神楽ひかり"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "882062678155448321",
+          "start": 3,
+          "username": "NAIVE1919810"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8nRyHq28rY",
+          "end": 79,
+          "expanded_url": "https://x.com/NAIVE1919810/status/2130287890110587251/photo/1",
+          "media_key": "3_2130285983501549568",
+          "start": 56,
+          "url": "https://t.co/8nRyHq28rY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130510139631542518",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130285983501549568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 102
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130287890110587251",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NAIVE1919810: 👑✨⚾\n在北方重聚\n＃スタァライト \n＃露崎真昼\n＃愛城華恋\n＃神楽ひかり https://t.co/8nRyHq28rY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1409,
+        "media_key": "3_2130285983501549568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZBL0LSagAA43f_.jpg",
+        "width": 2505
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130285983501549568"
+          ],
+          "media_source_tweet_id": [
+            "2130287890110587251"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130510139631542518",
+        "created_at": "2026-12-09T03:49:34.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T04:49:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130510139631542518"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 28,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 42,
+              "start": 37,
+              "tag": "露崎真昼"
+            },
+            {
+              "end": 48,
+              "start": 43,
+              "tag": "愛城華恋"
+            },
+            {
+              "end": 55,
+              "start": 49,
+              "tag": "神楽ひかり"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "882062678155448321",
+              "start": 3,
+              "username": "NAIVE1919810"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8nRyHq28rY",
+              "end": 79,
+              "expanded_url": "https://x.com/NAIVE1919810/status/2130287890110587251/photo/1",
+              "media_key": "3_2130285983501549568",
+              "start": 56,
+              "url": "https://t.co/8nRyHq28rY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130510139631542518",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130285983501549568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 102
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130287890110587251",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NAIVE1919810: 👑✨⚾\n在北方重聚\n＃スタァライト \n＃露崎真昼\n＃愛城華恋\n＃神楽ひかり https://t.co/8nRyHq28rY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130285983501549568"
+          ]
+        },
+        "author_id": "882062678155448321",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1017115427795681281",
+              "name": "Shojo Kageki Revue Starlight"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2130287890110587251",
+        "created_at": "2026-12-08T13:06:26.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:06:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130287890110587251"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 10,
+              "tag": "スタァライト"
+            },
+            {
+              "end": 24,
+              "start": 19,
+              "tag": "露崎真昼"
+            },
+            {
+              "end": 30,
+              "start": 25,
+              "tag": "愛城華恋"
+            },
+            {
+              "end": 37,
+              "start": 31,
+              "tag": "神楽ひかり"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8nRyHq28rY",
+              "end": 61,
+              "expanded_url": "https://x.com/NAIVE1919810/status/2130287890110587251/photo/1",
+              "media_key": "3_2130285983501549568",
+              "start": 38,
+              "url": "https://t.co/8nRyHq28rY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130287890110587251",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130285983501549568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 3387,
+          "like_count": 433,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 102
+        },
+        "reply_settings": "everyone",
+        "text": "👑✨⚾\n在北方重聚\n＃スタァライト \n＃露崎真昼\n＃愛城華恋\n＃神楽ひかり https://t.co/8nRyHq28rY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130510139631542518",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1355,
+          "following_count": 1420,
+          "like_count": 34022,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5814
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-04T02:25:05.000Z",
+        "description": "业余画手，日日精进中/一般哲学爱好者/终极杂食人",
+        "id": "882062678155448321",
+        "is_identity_verified": false,
+        "location": "fake plastic earth",
+        "most_recent_tweet_id": "2130369104737612093",
+        "name": "🍀Hatsushimo🍅",
+        "pinned_tweet_id": "1999830751307788416",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/882062678155448321/1796754404",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122739840450203648/-z8IDnUz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 605,
+          "following_count": 1367,
+          "like_count": 30384,
+          "listed_count": 2,
+          "media_count": 589,
+          "tweet_count": 9402
+        },
+        "url": "",
+        "username": "NAIVE1919810",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

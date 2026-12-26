@@ -1,0 +1,690 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839543165002506240",
+          "name": "Anime"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1435403922835841029",
+          "name": "Ghost in the Shell"
+        }
+      }
+    ],
+    "conversation_id": "2133884978970992966",
+    "created_at": "2026-12-18T11:19:59.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:19:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133884978970992966"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 27,
+          "start": 22,
+          "tag": "30MP"
+        },
+        {
+          "end": 125,
+          "start": 119,
+          "tag": "攻殻機動隊"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1684446877096484864",
+          "start": 3,
+          "username": "thegitsofficial"
+        }
+      ],
+      "urls": [
+        {
+          "description": "BANDAI SPIRITSのキャラクタープラモデルブランド「30 MINUTES PREFERENCE」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子とフチコマのプラモデルが発売。",
+          "display_url": "theghostintheshell.jp/products/the-g…",
+          "end": 117,
+          "expanded_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+          "images": [
+            {
+              "height": 1500,
+              "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=orig",
+              "width": 1500
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 94,
+          "status": 200,
+          "title": "BANDAI SPIRITSより、『攻殻機動隊 THE GHOST IN THE SHELL』のプラモデルが登場！ | 【公式】攻殻機動隊グローバルサイト",
+          "unwound_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+          "url": "https://t.co/WSRguD45a6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133884978970992966",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 92
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133747787934425268",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @thegitsofficial: 「#30MP」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子、フチコマが12月19日（土）発売！\n\nhttps://t.co/WSRguD45a6\n\n#攻殻機動隊 #ghostinthesh…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 947,
+        "media_key": "3_2133747494094069760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyYCnHbYAAbbXu.jpg",
+        "width": 1500
+      },
+      {
+        "height": 949,
+        "media_key": "3_2133747513371045888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyYDu7asAADSQ2.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1500,
+        "media_key": "3_2133747540772413441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyYFVAaYAE4bQm.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1500,
+        "media_key": "3_2133747562243039232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyYGk_aIAAhWFu.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2133884978970992966",
+        "created_at": "2026-12-18T11:19:59.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:19:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133884978970992966"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 22,
+              "tag": "30MP"
+            },
+            {
+              "end": 125,
+              "start": 119,
+              "tag": "攻殻機動隊"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1684446877096484864",
+              "start": 3,
+              "username": "thegitsofficial"
+            }
+          ],
+          "urls": [
+            {
+              "description": "BANDAI SPIRITSのキャラクタープラモデルブランド「30 MINUTES PREFERENCE」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子とフチコマのプラモデルが発売。",
+              "display_url": "theghostintheshell.jp/products/the-g…",
+              "end": 117,
+              "expanded_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+              "images": [
+                {
+                  "height": 1500,
+                  "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 94,
+              "status": 200,
+              "title": "BANDAI SPIRITSより、『攻殻機動隊 THE GHOST IN THE SHELL』のプラモデルが登場！ | 【公式】攻殻機動隊グローバルサイト",
+              "unwound_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+              "url": "https://t.co/WSRguD45a6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133884978970992966",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133747787934425268",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @thegitsofficial: 「#30MP」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子、フチコマが12月19日（土）発売！\n\nhttps://t.co/WSRguD45a6\n\n#攻殻機動隊 #ghostinthesh…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133747494094069760",
+            "3_2133747513371045888",
+            "3_2133747540772413441",
+            "3_2133747562243039232"
+          ]
+        },
+        "author_id": "1684446877096484864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839543165002506240",
+              "name": "Anime"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1435403922835841029",
+              "name": "Ghost in the Shell"
+            }
+          }
+        ],
+        "conversation_id": "2133747787934425268",
+        "created_at": "2026-12-18T02:14:50.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T03:14:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133747787934425268"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 1,
+              "tag": "30MP"
+            },
+            {
+              "end": 104,
+              "start": 98,
+              "tag": "攻殻機動隊"
+            },
+            {
+              "end": 121,
+              "start": 105,
+              "tag": "ghostintheshell"
+            },
+            {
+              "end": 141,
+              "start": 122,
+              "tag": "theghostintheshell"
+            }
+          ],
+          "urls": [
+            {
+              "description": "BANDAI SPIRITSのキャラクタープラモデルブランド「30 MINUTES PREFERENCE」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子とフチコマのプラモデルが発売。",
+              "display_url": "theghostintheshell.jp/products/the-g…",
+              "end": 96,
+              "expanded_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+              "images": [
+                {
+                  "height": 1500,
+                  "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2133747796851511296/VajTs4B9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 73,
+              "status": 200,
+              "title": "BANDAI SPIRITSより、『攻殻機動隊 THE GHOST IN THE SHELL』のプラモデルが登場！ | 【公式】攻殻機動隊グローバルサイト",
+              "unwound_url": "https://theghostintheshell.jp/products/the-ghost-in-the-shell-bandai-spirits",
+              "url": "https://t.co/WSRguD45a6"
+            },
+            {
+              "display_url": "pic.x.com/FnqE2EXIHG",
+              "end": 165,
+              "expanded_url": "https://x.com/thegitsofficial/status/2133747787934425268/photo/1",
+              "media_key": "3_2133747494094069760",
+              "start": 142,
+              "url": "https://t.co/FnqE2EXIHG"
+            },
+            {
+              "display_url": "pic.x.com/FnqE2EXIHG",
+              "end": 165,
+              "expanded_url": "https://x.com/thegitsofficial/status/2133747787934425268/photo/2",
+              "media_key": "3_2133747513371045888",
+              "start": 142,
+              "url": "https://t.co/FnqE2EXIHG"
+            },
+            {
+              "display_url": "pic.x.com/FnqE2EXIHG",
+              "end": 165,
+              "expanded_url": "https://x.com/thegitsofficial/status/2133747787934425268/photo/3",
+              "media_key": "3_2133747540772413441",
+              "start": 142,
+              "url": "https://t.co/FnqE2EXIHG"
+            },
+            {
+              "display_url": "pic.x.com/FnqE2EXIHG",
+              "end": 165,
+              "expanded_url": "https://x.com/thegitsofficial/status/2133747787934425268/photo/4",
+              "media_key": "3_2133747562243039232",
+              "start": 142,
+              "url": "https://t.co/FnqE2EXIHG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133747787934425268",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133747494094069760"
+          },
+          {
+            "media_key": "3_2133747513371045888"
+          },
+          {
+            "media_key": "3_2133747540772413441"
+          },
+          {
+            "media_key": "3_2133747562243039232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 15776,
+          "like_count": 627,
+          "quote_count": 6,
+          "reply_count": 0,
+          "retweet_count": 92
+        },
+        "reply_settings": "everyone",
+        "text": "「#30MP」より、TVアニメ最新作『攻殻機動隊 THE GHOST IN THE SHELL』の草薙素子、フチコマが12月19日（土）発売！\n\nhttps://t.co/WSRguD45a6\n\n#攻殻機動隊 #ghostintheshell #theghostintheshell https://t.co/FnqE2EXIHG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133884978970992966",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1589,
+          "like_count": 35601,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6280
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1572838277757153280/usumaD5B_bigger.jpg",
+          "description": "ヤングマガジン編集部",
+          "url": "https://twitter.com/magazine_young",
+          "user_id": [
+            "533035000"
+          ]
+        },
+        "created_at": "2023-07-27T06:13:45.000Z",
+        "description": "『攻殻機動隊』公式アカウントです。攻殻機動隊シリーズに関する諸情報を発信していきます。 This is the official account of “Ghost in the Shell.” #攻殻機動隊 #ghostintheshell",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 104,
+                "start": 98,
+                "tag": "攻殻機動隊"
+              },
+              {
+                "end": 121,
+                "start": 105,
+                "tag": "ghostintheshell"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "theghostintheshell.jp",
+                "end": 23,
+                "expanded_url": "https://theghostintheshell.jp/",
+                "start": 0,
+                "url": "https://t.co/O7OrQwXytB"
+              }
+            ]
+          }
+        },
+        "id": "1684446877096484864",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133871416990929238",
+        "name": "攻殻機動隊【公式】GHOST IN THE SHELL official",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684446877096484864/1709256298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1763374838532685824/qCCJ-2A7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 107107,
+          "following_count": 4,
+          "like_count": 26,
+          "listed_count": 445,
+          "media_count": 1611,
+          "tweet_count": 4793
+        },
+        "url": "https://t.co/O7OrQwXytB",
+        "username": "thegitsofficial",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

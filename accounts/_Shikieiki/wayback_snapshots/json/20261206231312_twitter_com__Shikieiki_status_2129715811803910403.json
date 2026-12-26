@@ -1,0 +1,575 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120903875511402496"
+      ],
+      "media_source_tweet_id": [
+        "2120903881458864360"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2129715811803910403",
+    "created_at": "2026-12-06T23:13:12.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T00:13:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129715811803910403"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "850518885325393921",
+          "start": 3,
+          "username": "un_nm5sy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nfD5ZGFB36",
+          "end": 131,
+          "expanded_url": "https://x.com/un_nm5sy/status/2120903881458864360/photo/1",
+          "media_key": "3_2120903875511402496",
+          "start": 108,
+          "url": "https://t.co/nfD5ZGFB36"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129715811803910403",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2120903875511402496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1505
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120903881458864360",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @un_nm5sy: 廻天中ちょこちょこある画面奥のまどかに正対するさやかの構図、さやかにとってのまどかは何ですか？って繰り返してたのかなぁ　まどかは親友なのか、恐ろしい魔女なのか、魔法少女達の神様なのかって https://t.co/nfD5ZGFB36"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1700,
+        "media_key": "3_2120903875511402496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW721nabQAAyUed.jpg",
+        "width": 1394
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120903875511402496"
+          ],
+          "media_source_tweet_id": [
+            "2120903881458864360"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2129715811803910403",
+        "created_at": "2026-12-06T23:13:12.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:13:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129715811803910403"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "850518885325393921",
+              "start": 3,
+              "username": "un_nm5sy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nfD5ZGFB36",
+              "end": 131,
+              "expanded_url": "https://x.com/un_nm5sy/status/2120903881458864360/photo/1",
+              "media_key": "3_2120903875511402496",
+              "start": 108,
+              "url": "https://t.co/nfD5ZGFB36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129715811803910403",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120903875511402496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1505
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120903881458864360",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @un_nm5sy: 廻天中ちょこちょこある画面奥のまどかに正対するさやかの構図、さやかにとってのまどかは何ですか？って繰り返してたのかなぁ　まどかは親友なのか、恐ろしい魔女なのか、魔法少女達の神様なのかって https://t.co/nfD5ZGFB36"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120903875511402496"
+          ]
+        },
+        "author_id": "850518885325393921",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2120903881458864360",
+        "created_at": "2026-11-12T15:37:44.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120903881458864360"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nfD5ZGFB36",
+              "end": 117,
+              "expanded_url": "https://x.com/un_nm5sy/status/2120903881458864360/photo/1",
+              "media_key": "3_2120903875511402496",
+              "start": 94,
+              "url": "https://t.co/nfD5ZGFB36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120903881458864360",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120903875511402496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2889,
+          "impression_count": 563778,
+          "like_count": 17182,
+          "quote_count": 15,
+          "reply_count": 9,
+          "retweet_count": 1505
+        },
+        "reply_settings": "everyone",
+        "text": "廻天中ちょこちょこある画面奥のまどかに正対するさやかの構図、さやかにとってのまどかは何ですか？って繰り返してたのかなぁ　まどかは親友なのか、恐ろしい魔女なのか、魔法少女達の神様なのかって https://t.co/nfD5ZGFB36"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2129715811803910403",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1347,
+          "following_count": 1372,
+          "like_count": 33796,
+          "listed_count": 1,
+          "media_count": 520,
+          "tweet_count": 5718
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-04-08T01:21:18.000Z",
+        "description": "さやか(まどさや)村の民 絵柄を探して旅するうるさい雑多。現在ご依頼受付停止中です ■お題箱→https://t.co/e7v9mOiJbn ■xfolio→https://t.co/gxo1c9aUu9 ※ 無断転載・使用禁止※",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "odaibako.net/u/un_nm5sy",
+                "end": 70,
+                "expanded_url": "https://odaibako.net/u/un_nm5sy",
+                "start": 47,
+                "url": "https://t.co/e7v9mOiJbn"
+              },
+              {
+                "display_url": "xfolio.jp/portfolio/toki…",
+                "end": 102,
+                "expanded_url": "https://xfolio.jp/portfolio/tokizu_un_nm5sy",
+                "start": 79,
+                "url": "https://t.co/gxo1c9aUu9"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/33415745",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/33415745",
+                "start": 0,
+                "url": "https://t.co/sL0rAYkS1o"
+              }
+            ]
+          }
+        },
+        "id": "850518885325393921",
+        "is_identity_verified": false,
+        "location": "しゅっしんち:イッシュ",
+        "most_recent_tweet_id": "2129584368897450214",
+        "name": "ときづ",
+        "pinned_tweet_id": "2129530254167613785",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/850518885325393921/1672221734",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1816887785787392002/ckpJT9Tp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15839,
+          "following_count": 91,
+          "like_count": 19397,
+          "listed_count": 125,
+          "media_count": 747,
+          "tweet_count": 13430
+        },
+        "url": "https://t.co/sL0rAYkS1o",
+        "username": "un_nm5sy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

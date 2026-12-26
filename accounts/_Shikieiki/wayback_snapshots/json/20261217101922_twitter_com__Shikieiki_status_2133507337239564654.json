@@ -1,0 +1,500 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2053347432780750848"
+      ],
+      "media_source_tweet_id": [
+        "2053347446529614227"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Drawing and sketching",
+          "id": "847869251595542528",
+          "name": "Drawing & illustration"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Visual Arts",
+          "id": "1046577790353428480",
+          "name": "Visual arts"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1265660441822281728",
+          "name": "Art"
+        }
+      }
+    ],
+    "conversation_id": "2133507337239564654",
+    "created_at": "2026-12-17T10:19:22.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T11:19:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133507337239564654"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "少女革命ウテナ"
+        },
+        {
+          "end": 66,
+          "start": 43,
+          "tag": "RevolutionaryGirlUtena"
+        },
+        {
+          "end": 72,
+          "start": 67,
+          "tag": "イラスト"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1432741846745190403",
+          "start": 3,
+          "username": "yTmumj9ZzoBEJmQ"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wIrX67s14i",
+          "end": 96,
+          "expanded_url": "https://x.com/yTmumj9ZzoBEJmQ/status/2053347446529614227/photo/1",
+          "media_key": "3_2053347432780750848",
+          "start": 73,
+          "url": "https://t.co/wIrX67s14i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133507337239564654",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2053347432780750848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2367
+    },
+    "referenced_tweets": [
+      {
+        "id": "2053347446529614227",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yTmumj9ZzoBEJmQ: 永遠の名作\n经典永流传\n\n#少女革命ウテナ #RevolutionaryGirlUtena #イラスト https://t.co/wIrX67s14i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1417,
+        "media_key": "3_2053347432780750848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HH70nGtbYAASlAl.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2053347432780750848"
+          ],
+          "media_source_tweet_id": [
+            "2053347446529614227"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2133507337239564654",
+        "created_at": "2026-12-17T10:19:22.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:19:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133507337239564654"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "少女革命ウテナ"
+            },
+            {
+              "end": 66,
+              "start": 43,
+              "tag": "RevolutionaryGirlUtena"
+            },
+            {
+              "end": 72,
+              "start": 67,
+              "tag": "イラスト"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1432741846745190403",
+              "start": 3,
+              "username": "yTmumj9ZzoBEJmQ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wIrX67s14i",
+              "end": 96,
+              "expanded_url": "https://x.com/yTmumj9ZzoBEJmQ/status/2053347446529614227/photo/1",
+              "media_key": "3_2053347432780750848",
+              "start": 73,
+              "url": "https://t.co/wIrX67s14i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133507337239564654",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2053347432780750848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2367
+        },
+        "referenced_tweets": [
+          {
+            "id": "2053347446529614227",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yTmumj9ZzoBEJmQ: 永遠の名作\n经典永流传\n\n#少女革命ウテナ #RevolutionaryGirlUtena #イラスト https://t.co/wIrX67s14i"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2053347432780750848"
+          ]
+        },
+        "author_id": "1432741846745190403",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Drawing and sketching",
+              "id": "847869251595542528",
+              "name": "Drawing & illustration"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Visual Arts",
+              "id": "1046577790353428480",
+              "name": "Visual arts"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          }
+        ],
+        "conversation_id": "2053347446529614227",
+        "created_at": "2026-05-10T05:32:35.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-05-10T06:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2053347446529614227"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 13,
+              "tag": "少女革命ウテナ"
+            },
+            {
+              "end": 45,
+              "start": 22,
+              "tag": "RevolutionaryGirlUtena"
+            },
+            {
+              "end": 51,
+              "start": 46,
+              "tag": "イラスト"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wIrX67s14i",
+              "end": 75,
+              "expanded_url": "https://x.com/yTmumj9ZzoBEJmQ/status/2053347446529614227/photo/1",
+              "media_key": "3_2053347432780750848",
+              "start": 52,
+              "url": "https://t.co/wIrX67s14i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2053347446529614227",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2053347432780750848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 992,
+          "impression_count": 164039,
+          "like_count": 10922,
+          "quote_count": 16,
+          "reply_count": 3,
+          "retweet_count": 2367
+        },
+        "reply_settings": "everyone",
+        "text": "永遠の名作\n经典永流传\n\n#少女革命ウテナ #RevolutionaryGirlUtena #イラスト https://t.co/wIrX67s14i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2133507337239564654",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 1566,
+          "like_count": 35223,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6180
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-31T16:27:38.000Z",
+        "description": "日本で漫画連載中 百合 OC  漫画作画依頼受付中 中文、日本語🉑 AI🚫\n仕事ご依頼はk016a1608@gmail.com\nmhs：浪晴鸥沙",
+        "id": "1432741846745190403",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133447603555799123",
+        "name": "鴎 （浪晴鸥沙）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1432741846745190403/1766909521",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1491104163492933632/VweSzh9L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4661,
+          "following_count": 11,
+          "like_count": 31,
+          "listed_count": 15,
+          "media_count": 104,
+          "tweet_count": 148
+        },
+        "url": "",
+        "username": "yTmumj9ZzoBEJmQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

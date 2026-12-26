@@ -1,0 +1,572 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2095488535344418816"
+      ],
+      "media_source_tweet_id": [
+        "2095488540692070793"
+      ]
+    },
+    "author_id": "1448206950903255040",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10047721771",
+          "name": "魔法少女まどか☆マギカ"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1074757527995277313",
+          "name": "Entertainment franchises"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1208935442483011584",
+          "name": "Puella Magi Madoka Magica"
+        }
+      }
+    ],
+    "conversation_id": "2130913891005890951",
+    "created_at": "2026-12-10T06:33:56.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T07:33:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130913891005890951"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 21,
+          "tag": "魔法少女まどかマギカ"
+        },
+        {
+          "end": 39,
+          "start": 33,
+          "tag": "美樹さやか"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1878498021736144897",
+          "start": 3,
+          "username": "natsunomomo0123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8472txT8RQ",
+          "end": 63,
+          "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/1",
+          "media_key": "3_2095488535344418816",
+          "start": 40,
+          "url": "https://t.co/8472txT8RQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130913891005890951",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2095488535344418816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095488540692070793",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @natsunomomo0123: #魔法少女まどかマギカ\n#美樹さやか https://t.co/8472txT8RQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2095488535344418816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSruHQbkAAaFlS.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2095488535382126592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSruHZa8AAe708.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2095488535382179840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSruHZbwAA_Qo3.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1194,
+        "media_key": "3_2095488535352766464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRSruHSa8AAL5gl.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095488535344418816"
+          ],
+          "media_source_tweet_id": [
+            "2095488540692070793"
+          ]
+        },
+        "author_id": "1448206950903255040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2130913891005890951",
+        "created_at": "2026-12-10T06:33:56.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:33:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130913891005890951"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 21,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 39,
+              "start": 33,
+              "tag": "美樹さやか"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1878498021736144897",
+              "start": 3,
+              "username": "natsunomomo0123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8472txT8RQ",
+              "end": 63,
+              "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/1",
+              "media_key": "3_2095488535344418816",
+              "start": 40,
+              "url": "https://t.co/8472txT8RQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130913891005890951",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2095488535344418816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095488540692070793",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @natsunomomo0123: #魔法少女まどかマギカ\n#美樹さやか https://t.co/8472txT8RQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2095488535344418816",
+            "3_2095488535382126592",
+            "3_2095488535382179840",
+            "3_2095488535352766464"
+          ]
+        },
+        "author_id": "1878498021736144897",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10047721771",
+              "name": "魔法少女まどか☆マギカ"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1208935442483011584",
+              "name": "Puella Magi Madoka Magica"
+            }
+          }
+        ],
+        "conversation_id": "2095488540692070793",
+        "created_at": "2026-09-03T12:26:15.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T13:26:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095488540692070793"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "魔法少女まどかマギカ"
+            },
+            {
+              "end": 18,
+              "start": 12,
+              "tag": "美樹さやか"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8472txT8RQ",
+              "end": 42,
+              "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/1",
+              "media_key": "3_2095488535344418816",
+              "start": 19,
+              "url": "https://t.co/8472txT8RQ"
+            },
+            {
+              "display_url": "pic.x.com/8472txT8RQ",
+              "end": 42,
+              "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/2",
+              "media_key": "3_2095488535382126592",
+              "start": 19,
+              "url": "https://t.co/8472txT8RQ"
+            },
+            {
+              "display_url": "pic.x.com/8472txT8RQ",
+              "end": 42,
+              "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/3",
+              "media_key": "3_2095488535382179840",
+              "start": 19,
+              "url": "https://t.co/8472txT8RQ"
+            },
+            {
+              "display_url": "pic.x.com/8472txT8RQ",
+              "end": 42,
+              "expanded_url": "https://x.com/natsunomomo0123/status/2095488540692070793/photo/4",
+              "media_key": "3_2095488535352766464",
+              "start": 19,
+              "url": "https://t.co/8472txT8RQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095488540692070793",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2095488535344418816"
+          },
+          {
+            "media_key": "3_2095488535382126592"
+          },
+          {
+            "media_key": "3_2095488535382179840"
+          },
+          {
+            "media_key": "3_2095488535352766464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 817,
+          "like_count": 78,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "#魔法少女まどかマギカ\n#美樹さやか https://t.co/8472txT8RQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CI",
+              "full_name": "Côte d'Ivoire",
+              "geo": {
+                "coordinates": [
+                  -5.0,
+                  8.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2130913891005890951",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1357,
+          "following_count": 1440,
+          "like_count": 34205,
+          "listed_count": 1,
+          "media_count": 521,
+          "tweet_count": 5869
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-12T17:43:36.000Z",
+        "description": "中文OK👌日本語/EN勉强中!(＾ω＾)\nAI学習禁止·無断転載禁止🚫\nまどマギ雜食注意‼️",
+        "id": "1878498021736144897",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130858145237062100",
+        "name": "夏野桃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878498021736144897/1796870646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130854774799319040/KVAsE2l8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 7,
+          "like_count": 6,
+          "listed_count": 1,
+          "media_count": 34,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "natsunomomo0123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

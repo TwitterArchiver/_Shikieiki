@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1448206950903255040",
+    "conversation_id": "2134041315700858913",
+    "created_at": "2026-12-18T21:41:12.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T22:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134041315700858913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "291705154",
+          "start": 3,
+          "username": "Lion_Fate_love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134041315700858913",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133737080979357895",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lion_Fate_love: よし！今日も頑張れる！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448206950903255040",
+        "conversation_id": "2134041315700858913",
+        "created_at": "2026-12-18T21:41:12.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T22:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134041315700858913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "291705154",
+              "start": 3,
+              "username": "Lion_Fate_love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134041315700858913",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133737080979357895",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lion_Fate_love: よし！今日も頑張れる！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "291705154",
+        "conversation_id": "2133737080979357895",
+        "created_at": "2026-12-18T01:32:17.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T02:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133737080979357895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/san_pon/status…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/san_pon/status/2133572747477516325",
+              "start": 12,
+              "url": "https://t.co/V4QeU3pfco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133737080979357895",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 630,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133572747477516325",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "よし！今日も頑張れる！ https://t.co/V4QeU3pfco"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T08:40:27.000Z",
+        "description": "因为魔法少女，就是可以实现梦想和希望的\n爱@octoTvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 21,
+                "username": "octoTvT"
+              }
+            ]
+          }
+        },
+        "id": "1448206950903255040",
+        "is_identity_verified": false,
+        "location": "彼岸",
+        "most_recent_tweet_id": "2134041315700858913",
+        "name": "Shikieiki Yamaxanadu",
+        "pinned_tweet_id": "2059997003745288239",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448206950903255040/1672820400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449781801912840192/JG7qKb04_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1368,
+          "following_count": 1598,
+          "like_count": 35688,
+          "listed_count": 1,
+          "media_count": 522,
+          "tweet_count": 6318
+        },
+        "url": "",
+        "username": "_Shikieiki",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-02T13:50:04.000Z",
+        "description": "職業⁑ゲームクリエイター。好きな事を呟く用の垢です！フェイトの事と趣味の事を呟いて楽しんでます！",
+        "id": "291705154",
+        "is_identity_verified": false,
+        "location": "アルハザード",
+        "most_recent_tweet_id": "2133957145653866935",
+        "name": "リオン＠フェイト・テスタロッサ",
+        "pinned_tweet_id": "2060280758607241444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/291705154/1561964885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1764659004641546240/NtGkAAEx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1388,
+          "following_count": 1405,
+          "like_count": 57566,
+          "listed_count": 28,
+          "media_count": 6720,
+          "tweet_count": 64730
+        },
+        "url": "",
+        "username": "Lion_Fate_love",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
